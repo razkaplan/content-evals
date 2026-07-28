@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 6,
+      "evidence": "",
+      "fix": "The intro says the first draft 'failed all four gate conditions' but the gate is not defined until five sections later, and the results table stops at Round 1 = 8.01, which is below the stated 9.0 mean floor. Say in the results section whether the version I am reading cleared the gate, and if it shipped at 8.01, say that outright."
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "This reached me through a LinkedIn thread about synthetic users, but the artifact is a marketing-copy reviewer. Add one line stating whether the persona-panel method is claimed to transfer to user research at all, or explicitly that it is not, so research readers know within the first screen whether it is their problem."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "One scoring round is about 410,000 tokens across six subagents and roughly two minutes of wall clock, since the personas run in parallel. Round zero costs about 722,000 because it scores the decoy too.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 6,
+      "evidence": "",
+      "fix": "The 'systematic review of 182 papers' links to a Reddit thread, not the review, and the NNG position is paraphrased with no link at all. Cite the actual review (authors, venue, year) and link the NNG article you are agreeing with."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "When the loop passes, it re-scores the original draft blind with a fresh panel. If the original now scores higher than it did in round zero, the graders drifted and the pass does not count.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "The addressee is a content writer ('A writer operates it'), but the vocabulary is methods vocabulary and it is circulating among researchers. Add a two-sentence note aimed at the research reader saying what, if anything, in this instrument is meant to survive contact with participant research."
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "My biggest doubt is the one the piece raises and then drops: 'Test-retest reliability, which I had not measured.' Move it into 'What I still have not proven' with a concrete protocol, the way you did for the golden set: same draft, same config, three independent runs, report the SD of the weighted mean and the per-persona spread."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Self-preference bias has no control here. Claude writes the rewrite and Claude grades it. That is the one bias isolation cannot fix, because the models are not independent.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 5,
+      "evidence": "",
+      "fix": "The next step asked of me is a git clone plus a copy into ~/.claude/skills/, before I have seen a single raw output. Put one complete rendered scorecard, personas and complaints included, directly in the README so I can judge the instrument without installing it."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "Simulated readers are not readers.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Position bias and anchoring are treated as the same thing: isolation is credited as 'the control on position and anchoring effects, because there is no first score for a second score to anchor on.' That handles cross-round anchoring, not within-prompt position effects. State whether survey item order and persona order are randomized per run, or say plainly that position bias is uncontrolled."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "'Multiply by the number of rounds' leaves the only number I need undefined. Say how many rounds a typical draft takes to clear the gate, and how many rounds this post took, so a reader can compute a total instead of a unit cost."
+    },
+    {
+      "q": "T6",
+      "score": 7,
+      "evidence": "",
+      "fix": "The last link in the chain is honor-system: 'Thresholds live in a config frozen before the first round, and lowering one to reach a pass voids the run' has no enforcer, since the author owns the file. Say what technically prevents it, e.g. score.py checks a config hash committed before round zero and refuses to report a pass on a mismatch, or concede it is a convention, not a control."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly disagree: the limitations get more words than the install does. The one passage that reads like product copy is the bare 'python3 scripts/slopcheck.py draft.md' with no explanation of what slopcheck checks or how it relates to the panel. Either explain it in one line or cut it."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "It replaces the first review round, the one where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first one of these I have read where the author put the limit in section three in their own words instead of at the bottom under duress, and admitting mid-mechanism that self-preference has no control is more honesty than the vendor decks I get forwarded ever manage. It still slips in the places that matter to me: it calls a simulated persona 'her' and reports 'her real doubt' as a finding, the 182-paper review is cited to a Reddit thread, and it names test-retest reliability as unmeasured and then leaves it out of the unproven list.",
+  "would_forward_to": "The VP who forwarded me the synthetic-user deck last quarter, with the 'Fixing the grader' and 'What I still have not proven' sections marked, as the standard any such claim has to meet before I will look at it. Not to my research team as a tool to adopt, because it is a copy-review instrument with no reliability measurement and I am not handing them something that reports a number I cannot reproduce twice.",
+  "variant": "candidate"
+}

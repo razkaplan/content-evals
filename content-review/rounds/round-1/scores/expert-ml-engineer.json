@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Say in one line whether the decoy construction survives outside prose. My judge scores extracted fields against a document; 'specifics stripped, main point buried' has no analogue there, and if the answer is 'perturb one field value per record' then say that so I can port it instead of guessing."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "one round zero costs about **722,000 tokens across 13 scoring subagents and runs in about two minutes** of wall clock, because the personas run in parallel",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Name and link the '182 papers' systematic review. An uncited paper-count is the exact move I discount, and it sits two paragraphs from the NN/g cite that is named, which makes the unnamed one look worse."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points, the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 9,
+      "evidence": "Judge models exhibit verbosity bias, position bias, leniency bias, and self-preference bias, which is the tendency to rate their own output higher.",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "The real check is a golden set: ten drafts two humans have already ranked, scored blind, reported as rank correlation. I have not run it.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "I chose absolute anyway, because a per-question floor is the thing that catches \"admired but not acted on\" and pairwise gives you one number with no dimensions in it. That is a real tradeoff and I may have chosen wrong.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 6,
+      "evidence": "",
+      "fix": "The ask is 'drop it in ~/.claude/skills/ and point it at a draft', which I will not do because I do not write marketing drafts. Add a five-line spec of the decoy check as a standalone procedure (how the degraded copy is generated, what gets degraded, what gap threshold and why 2.5) so I can implement it against my own judge without adopting the skill."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy. Same topic, same length, specifics stripped, main point buried. The panel is never told either version exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Self-preference is named and then left alone. The same model family appears to write the rewrite and score it, which is the one bias that structurally cannot be fixed by isolation or reverse-keying. State which model drafts, which rewrites, and which grades, and if they are the same, run the control: score one human-written and one model-rewritten draft of matched quality and report the gap."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "The 722k tokens is for round zero only. Report tokens and wall clock for a full loop to a pass on this post (how many rounds it took, total tokens, dollars at the model price you used), because round zero times four is the number that decides whether I run this weekly."
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "Thresholds live in a config file frozen before the first round, and lowering one to reach a pass voids the run.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly disagree, but the residue is the structure: the tool's own first draft is the only dataset, so every number is a self-demo. Score one draft you did not write and did not rewrite, and report that panel's findings alongside, so the methodology has a case that is not also the launch."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This does not predict conversion and a passing score is not evidence anyone will click anything.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The decoy in round zero is the first calibration trick I have read this year that I want to steal outright, and the fact that the author names the pairwise tradeoff and says he may have chosen wrong buys him more credit than the whole results table does. What stops me short is self-preference: he lists it by name in one paragraph and then never comes back to it, even though the same model appears to be writing, rewriting, and grading, which is the one hole none of his four mechanisms plugs.",
+  "would_forward_to": "The colleague who ran the perturbation test that caught my length-proxy judge. I would send it with the decoy paragraph and the 'what I still have not proven' section flagged, and tell him to ignore the content-marketing framing. Not to anyone deciding whether to trust a judge pipeline, because the self-preference gap is unaddressed and the only dataset is the post grading itself.",
+  "variant": "candidate"
+}

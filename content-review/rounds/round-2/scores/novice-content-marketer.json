@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "It replaces the first review round, the one where three colleagues tell you contradictory things.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Every number in the piece comes from grading this same blog post, but the opening promises 'blog posts, landing pages, launch emails, docs, one-pagers.' Show one short before/after on a landing page or a launch email, with the persona complaint that caused the change."
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The phrase 'a systematic review of 182 papers' links to a reddit.com/r/userexperience thread, not to the review. Link the actual paper and name its authors, or relabel the link as 'a reddit thread discussing a systematic review of 182 papers.'"
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "The 'Fixing the grader' section is six bolded paragraphs I had to read straight through on a phone. Make it a two-column table, bias on the left and the control on the right, with one sentence per row, and keep only the decoy and the drift audit as prose."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "'410,000 tokens across six subagents' and 'test-retest reliability' and 'n of 1' are not words I can repeat to my manager. Replace the token count with wall-clock minutes plus 'no extra bill on a Claude subscription', and say 'does it give the same answer twice' instead of test-retest reliability."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "The results table stops at Round 1 with a weighted mean of 8.01, which still fails all four gate conditions the piece just defined. State whether this post ever cleared 9.0, and in which round, or say plainly that it shipped without passing and why."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "That is a real tradeoff and I may have chosen wrong.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 6,
+      "evidence": "",
+      "fix": "'about five minutes if you already have Claude Code' assumes I have it. Add one line before the git clone saying what Claude Code is, which paid Claude plan it needs, and link the install page, so I can tell in ten seconds whether the five minutes applies to me."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "One persona who hated it gets averaged away by five who liked it.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 9,
+      "evidence": "Self-preference bias has no control here.",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "'Multiply by the number of rounds' leaves me unable to answer the only question I care about, which is how long this takes end to end. Give a typical full run, for example 'most drafts take three to four rounds, about twenty minutes of wall clock and one afternoon of your attention.'"
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "It mostly does not read like a launch post, but the 'What it is' paragraph is a feature spec ('six weighted reader personas plus a control, writes a 20-question survey'). Rewrite that paragraph as what happens to my draft from my side, and keep the component list for the repo README."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The line about three colleagues telling you contradictory things is my last two weeks, so I read the whole thing on my couch even though it is far too long for a phone. What stopped me from being sold is that the only draft it has ever been shown to work on is the draft I am reading, and that draft scored 8.01 and still failed the bar the author set two sections earlier.",
+  "would_forward_to": "My manager, who owns our review cycle, with the 'replaces the first review round' line pulled into the message, because that is the argument I want to make and I cannot make it in my own words yet. Not the founder or head of demand gen, because the first thing either of them would ask is whether it works on landing pages and emails, and the piece has no answer for that.",
+  "variant": "candidate"
+}

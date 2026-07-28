@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "The sentence 'Round 2 is the useful one.' made me stop and re-read the whole paragraph to work out why a score going down is useful. Put the reason in that same sentence: 'Round 2 is the useful one because it caught a rewrite that got worse, which I would otherwise have shipped.'"
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "It replaces the first review round, the one where three colleagues tell you contradictory things.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Every number is about the scoring machinery (7.28, 3.77, 410,000 tokens) and none is about the writing. Show one actual sentence from the draft before and after a persona complaint, so I can see what 'better' looked like on the page."
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "The 'What I have not proven' section spends three sub-headed paragraphs on repeatability, human agreement, and pairwise vs absolute scoring. That is written for a researcher. Cut it to two sentences and link the rest, or move it below 'Running it'."
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move 'What one run costs' up, directly after 'What it is'. Time, cost, and who operates it is the thing I need to decide anything, and it sits seventh out of nine sections, after two sections of scorecards."
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "'six weighted reader personas plus a control' is in the second section and I do not know what is being weighted or what a 'control' is here. Add the clause: 'weighted by how much of your real audience each persona stands for'. Same for 'subagents', which is never explained anywhere."
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "My biggest doubt is whether a score actually settles an argument with a stakeholder, which is the only reason I would use this. Add two sentences on what happened when a scorecard met a real reviewer: did anyone's conflicting note get dropped because of it, or did they argue with the number too?"
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Self-preference has no control here. Claude writes the rewrite and Claude grades it. Isolation cannot fix that, because the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 6,
+      "evidence": "",
+      "fix": "State the prerequisites right above the 'git clone' block: that I need Claude Code installed and a subscription, and roughly how long that setup takes. Right now the subscription line lives in a different section and the install block just assumes I already have '~/.claude/skills'."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. Nielsen Norman Group's position is the right one: synthetic users are useful for desk research and hypothesis generation, not for final decisions.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Position bias is named in the list of four biases and then never mentioned again. Either say what controls it, or say plainly that it is uncontrolled the way the self-preference paragraph does. Right now I counted four biases named and only two controls that are claimed to work."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Give the wall clock for a whole run, not one round. The loop caps at five rounds plus a decoy round, so 'roughly two minutes' per round tells me nothing about what an evening with this actually costs me. Say the total for a typical run."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly it does not read like an announcement, but the 'Running it' section with 'git clone' and the repo URL is the one place it tips. Move the install commands to a single footer link so the piece stays a methodology piece all the way through."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "What it does is catch, in minutes, the failure modes a real review cycle catches in a week. It replaces the first review round, the one where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The opening described my exact last week, and the fact that the author published a post his own tool failed is the only reason I believe any of it. But it never says what an eval actually is in words I could repeat to my manager, and by the time I hit 'weighted personas', 'subagents' and 'n of 1' I was reading someone else's post over their shoulder.",
+  "would_forward_to": "My manager, the one reviewer above me, because the 'loudest opinion in the review thread' line is the argument I have been failing to make about our review process. Not to the founder or head of demand gen, because the first thing either would ask is what a subagent is and I could not answer.",
+  "variant": "candidate"
+}

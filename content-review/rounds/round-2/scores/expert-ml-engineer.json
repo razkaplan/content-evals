@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "The controls are transferable but the framing is entirely marketing copy. Add one paragraph applying the decoy check to a non-content judge (e.g. a field-extraction grader: degrade the reference answer by dropping one field, require the same 2.5 point separation) so the piece is about judge calibration, not about blog posts."
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": "The personas are described as 'six weighted reader personas' and the top gate is a 'weighted mean', but the weights are never given. Publish the six weights and how they were set."
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The 3.77 decoy gap is a single sample from the document being sold. Run the decoy check on five unrelated drafts and report the gap distribution (min/median/max), so I can see whether 2.5 is a threshold or a coincidence."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "When the loop passes, it re-scores the original draft blind with a fresh panel. If the original now scores higher than it did in round zero, the graders drifted and the pass does not count.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "I chose absolute anyway, because a per-question floor is what catches \"admired but not acted on\" and pairwise gives you one number with no dimensions in it. That is a real tradeoff and I may have chosen wrong.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 5,
+      "evidence": "",
+      "fix": "The asked-for next step is a git clone of a Claude Code skill for marketing drafts, which is not a step I take. Give the decoy check as a standalone 20 line recipe (degrade function, gap threshold, halt condition) that I can drop into an existing judge without installing the skill."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Three of the four gates are paired with what they catch, but the weighted mean at 9.0 is not. State what the mean floor catches that the per-persona 8.5 floor and the per-question 8.0 floor do not already catch, or drop it."
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "The scoping is honest but the load-bearing citation is a Reddit thread standing in for a systematic review of 182 papers. Cite the review itself (authors, venue, year, DOI) and link the paper, not r/userexperience."
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Two of the four bias controls are mislabeled. Isolation from round numbers and prior scores is a carryover/anchoring control, not a position bias control (position bias is order within a prompt). Either rename it, or add a real position control (randomize survey item order and the order drafts are presented in round zero) and say so. Same for verbosity: a word ceiling on the rewriter constrains the writer, it does not show the grader is indifferent to length. Report a length-perturbation test (pad the same draft 30 percent with neutral prose, show the score delta)."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "The first draft scored 7.28 and failed all four gate conditions.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly methodology, but one paragraph breaks character: 'If you are approving rather than running, the pilot is one draft that already went through your normal review.' That is a sales motion in a methods piece. Cut it or move it to the repo README."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "The decoy proves the panel separates a good draft from a sabotaged one. It does not prove the panel agrees with human readers or can rank two competent drafts.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare piece where the author names the biases, names the pairwise tradeoff instead of pretending absolute scoring was obvious, and admits the one bias he cannot control, and the decoy in round zero is a calibration trick I am going to steal for my extraction judge. What stops me short is that the two weakest controls are the ones labeled most confidently: isolation is sold as a position bias control when it is really a carryover control, and the word ceiling constrains the writer rather than demonstrating anything about the grader, and 'Scoring and the gate are Python, so they cannot be argued out of a verdict' oversells arithmetic performed on numbers a model produced.",
+  "would_forward_to": "The two people on my team who own the judge prompts, with the note to read the 'Fixing the grader' and 'What I still have not proven' sections and ignore the marketing framing. I would not forward it as a tool to adopt, because there is no human-agreement number in it yet; I would forward it as the decoy-and-drift-audit idea plus the cleanest statement of the absolute-vs-pairwise tradeoff I have read this year.",
+  "variant": "candidate"
+}

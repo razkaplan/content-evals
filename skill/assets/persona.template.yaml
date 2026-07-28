@@ -28,6 +28,9 @@ vocabulary: ["<their words>", "<not yours>"]
 resents: ["<vendor words they visibly dislike>"]
 
 decides: <recommends | approves | neither, and to whom>
+next_step: <the ONE action this specific persona would take if the content fully worked. Not the
+  author's desired action: theirs. "approve a pilot with one writer", "steal the mechanism and
+  rebuild it", "stop objecting when it comes up", "install it tonight". C12 scores THIS.>
 
 evidence:                    # 3 verbatim quotes from research.md, with URLs
   - quote: "<verbatim from a real forum, review, or thread>"

@@ -57,10 +57,28 @@ Scored on the anchors above. Higher is better for the content on all 12.
 | C9 | Objection handling | The biggest doubt I had while reading was addressed, not sidestepped. |
 | C10 | Honesty | It felt like it was being straight with me, including about limits and tradeoffs. |
 | C11 | Memorability | Tomorrow I could tell a colleague the main point without looking at it again. |
-| C12 | Action intent | I would take the next step it asks of me. |
+| C12 | Action intent | I would take **my** next step, the one named in my persona file. |
 
 C12 carries its own floor in the gate (mean >= 9.0). Content the panel likes but would not act on
 has not achieved the goal, and averaging lets that hide.
+
+### C12 is per-persona, and getting this wrong makes the gate unreachable
+
+Every persona has a different next step, so C12 must read each persona's `next_step` field rather
+than naming one universal action. The buyer approves a pilot, they do not run a CLI. The expert
+borrows a mechanism, they may never adopt the tool. The skeptic stops objecting. The modal reader
+installs it.
+
+Phrasing C12 as one concrete action (`"I would install this and run it on my own draft"`) caps the
+personas for whom that action is nonsensical, and the cap is arithmetic, not editorial. Measured on
+a real run: three personas holding 0.48 of the weight were structurally stuck at 4 to 6 on an
+install-shaped C12, which put the weighted ceiling near 8.1 against a 9.0 floor. No rewrite could
+have passed. Four rounds were spent discovering that.
+
+**Compatibility check before locking the instrument.** For each persona, write its `next_step` and
+confirm that a perfect version of this content could plausibly earn a 9. If it could not, either the
+persona does not belong on this panel, or the goal is wrong for this audience. Resolve it here, at
+zero cost, rather than at round 3.
 
 ## Writing the 8 custom items
 

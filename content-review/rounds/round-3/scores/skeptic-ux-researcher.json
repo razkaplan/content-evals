@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 5,
+      "evidence": "",
+      "fix": "State whether this works when the 'audience' is eight internal stakeholders rather than a market segment. The persona-research step assumes a public audience it can research; for a research memo, a PRD, or a readout deck there is nothing to scrape, and the piece never says whether that makes the instrument inapplicable."
+    },
+    {
+      "q": "C3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Disclose the six persona weights and how they were set. Every headline number in the post is a weighted mean, the gate condition is a weighted mean, and the weights are the one input never shown; a reader cannot tell whether 7.28 versus 8.01 reflects the draft or the weighting."
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Cite the systematic review itself with authors, venue, and year instead of linking a Reddit thread titled after it. I cannot forward a post to a VP where the load-bearing external evidence resolves to r/userexperience, and the NN/g position is paraphrased with no link at all."
+    },
+    {
+      "q": "C5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Name the decoy check as a known-groups validity test and say so. Scoring a deliberately degraded copy against the real one is a decades-old psychometric move; presenting it as a novel invention made me trust the rest of the methodology less, whereas naming the precedent would have made me trust it more."
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "Tag each of the three findings in 'What it found in this post' with the round it came from. The section opens with a three-row round table, then three bolded findings float free of it, so I could not tell whether the TODO catch and the credibility score of 4.62 were round 0 or round 2 results without re-reading."
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "The decoy shows the panel separates good from sabotaged. It does not show the panel agrees with human readers.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "**Self-preference has no control here.** Claude writes the rewrite and Claude grades it. Isolation cannot fix that, because the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 4,
+      "evidence": "",
+      "fix": "Show one worked example on something that is not marketing copy, with its scorecard: a research readout, an internal memo, a PRD. Everything demonstrated is a launch post graded by its own author, so the only run I can picture doing is the one already done, and I have no reason to spend two commands and 400k tokens reproducing it."
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": "Say how the decoy is produced and whether the degradation recipe is fixed across runs. I can explain what the decoy is for, but the first question a colleague will ask is who writes the bad version, and if the author writes it by hand each time the 2.5 point threshold is not comparable between drafts."
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": "Say what the fourth floor catches. 'Each floor catches something an average hides' is followed by two illustrations for four conditions, so the next-step floor at 9.0 and the persona floor at 8.5 arrive unexplained and I can only name two with confidence."
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. Nielsen Norman Group's position is the right one: synthetic users are useful for desk research and hypothesis generation, not for final decisions.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Position bias is named in the list of four and then never controlled. The three controls given are leniency (decoy), anchoring (isolation), and verbosity (word ceiling); either state which mechanism addresses order effects, or move position bias down next to self-preference in the explicitly uncontrolled list where it belongs."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "Clarity, effort, and credibility all fell, and the weighted mean went backwards. The rewrite bought coverage with length, which is the exact failure the word ceiling is supposed to prevent and did not.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Move the install block and the repo link into a single footer. The clone-and-copy snippet, the 'Then point Claude at a draft' line, and a repo CTA planted in the middle of the evidence section are the only things making it read as a launch; the methodology sections do not need them adjacent."
+    },
+    {
+      "q": "T8",
+      "score": 7,
+      "evidence": "",
+      "fix": "Cut or qualify 'catch, in minutes, the failure modes a real review cycle catches in a week.' That is a human-agreement claim, and the post's own 'What I have not proven' section says human agreement is unmeasured; it is the one sentence a colleague would quote back at me if I forwarded this."
+    }
+  ],
+  "verbatim_reaction": "This is the first thing in this genre I have read that states the limit in its own words in the third section instead of in a footnote after the pitch, and then publishes a failing score rather than tuning the threshold until it passed. It still overclaims in one sentence, cites a Reddit thread where a systematic review should be, and never discloses the weights that every headline number depends on, so I would forward it with a paragraph of my own attached rather than clean.",
+  "would_forward_to": "The VP who sent me the synthetic-user vendor deck last quarter, and two peers in the research guild, with an explicit note that this is a copy-review instrument and not a research one. It is useful to me mainly as an example of how someone should talk about simulated panels: name the bias you did not control, publish the run that failed, and say what you have not proven. I would not forward it to my own team as something to adopt, because nothing here shows it works on the artifacts we actually write.",
+  "variant": "candidate"
+}

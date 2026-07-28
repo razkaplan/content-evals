@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "It replaces the first review round, the one where three colleagues tell you contradictory things.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Six of seven personas raised it. Credibility scored 4.62.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "Move 'What one run costs' and the 'A writer operates it' line above 'Fixing the grader'. I spent my first sixty seconds in grader-internals I will never operate before reaching the two facts that decide whether I approve this."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "Denominate the payoff in my units, not yours. Replace 'about 410,000 tokens across six subagents' as the headline cost figure with days or review rounds removed per piece: 'on an eleven-pieces-a-month calendar this removes one round of roughly N days.' Nowhere in this piece do the words cycle time, rounds per piece, or rework appear."
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "'A writer operates it' is asserted in five words directly after you told me it 'needs a terminal.' Show the writer's actual loop: the two commands they type, what lands in their editor, and where they read the complaint list without opening a repo. And name the owner: who on an eight-person team holds the frozen config and decides when a run is voided."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "The honest read is that every number here is a comparison between drafts, not an absolute quality claim.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 7,
+      "evidence": "",
+      "fix": "The approver path is one sentence buried in the cost section. Give it its own short section with a first-week plan: which draft to pick, who installs it, how many rounds to budget, and the one artifact I can put in front of my CMO afterwards. I am not going to install this on my own laptop and you should stop asking me to."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "Four conditions, all required: weighted mean at or above 9.0, every persona at or above 8.5, no single question below 8.0, and the \"would you take the next step\" question at or above 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 10,
+      "evidence": "It does not replace talking to customers.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 6,
+      "evidence": "",
+      "fix": "You tell me to 'Multiply by the number of rounds' and then show a table that stops at 8.01, below your own 9.0 gate. Say how many rounds this post actually took to pass and the total wall clock for the whole run. Right now the only documented run never cleared the bar, so I cannot tell if one piece costs ten minutes or an afternoon."
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "Thresholds live in a config frozen before the first round, and lowering one to reach a pass voids the run.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly it is not an announcement, but the tail turns into one: the repo URL appears twice and 'Running it' is a bare install block with no output shown. Replace that block with the actual console output of a failing gate, so the last thing I read is the method refusing a draft rather than a call to action."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This predicts nothing about conversion.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the most honest thing I have read about an AI tool this year, and the 'it does not replace talking to customers' line is the paragraph I would point my CMO at without editing it. What it never earns is the five words that decide it for me, 'A writer operates it,' because you told me two sections earlier that it needs a terminal and you never showed me one round from a writer's chair or said who on my team owns the config.",
+  "would_forward_to": "My managing editor, not my writers and not yet my CMO. She is the one who would have to run the pilot and she has the patience for the grader sections; my writers would stop at the word terminal, and I am not taking this to the CMO until I can tell her how many days it takes off a piece.",
+  "variant": "candidate"
+}

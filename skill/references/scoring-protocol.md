@@ -90,6 +90,31 @@ Run by `score.py` on every round. Each one that fires is printed in `scorecard.m
 | **Straight-lining** | for each persona: reverse-keyed raw score is not >= 7 while the mean of positive items is also >= 8 | That rater agreed with a claim and its negation, so it pattern-filled | Void that persona's round, re-score once, then report as unreliable |
 | **Variance** | per-persona standard deviation across items >= 0.8 | Uniform scores across 20 different dimensions is not a judgment | Flag in scorecard, weight the qualitative feedback over the number |
 | **Discriminant (control)** | weighted target mean minus control mean >= 1.5 | A non-target reader likes it as much as the target does, so it is agreeable rather than sharp | Report: content is generic; recommend narrowing before another round |
+| **Repeatability** (round 0 only) | same draft, same persona, scored twice: weighted means within 0.5 | The instrument does not return the same answer twice, so a round-to-round delta smaller than the spread means nothing | Report the spread; treat any improvement below it as noise |
+
+### Repeatability, and why it belongs here
+
+The first practitioner objection to any scoring instrument is not "is the rater real", it is **does
+it return the same answer twice**. Without it you cannot distinguish a +0.4 round from measurement
+noise, and the whole trajectory becomes decorative.
+
+Run it once in round 0: score the candidate twice with two fresh subagents per persona, and report
+the spread between the two weighted means. That number is the loop's noise floor. Any round-to-round
+gain smaller than it is not a gain, and `plateau_delta` should be set at or above it rather than
+left at the 0.3 default.
+
+This doubles round-0 cost. It is the single most useful thing to spend that budget on, because
+without it every later number is uninterpretable.
+
+### The limit of the decoy check
+
+Be precise about what discrimination proves. Beating a deliberately sabotaged draft by 2.5 points
+shows the panel separates good from bad. It does **not** show the panel agrees with human readers,
+or that it can rank two competent drafts. The stronger check, when the budget exists, is agreement
+against a golden set: take 10 drafts two humans have already ranked, score them blind, and report
+the rank correlation. Absolute scoring against anchors is weaker than pairwise comparison against a
+fixed reference draft, and a run that has not done the golden-set check should say so rather than
+implying calibration it has not earned.
 
 ## Reverse-key handling
 

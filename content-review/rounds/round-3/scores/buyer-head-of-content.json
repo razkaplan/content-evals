@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "It replaces the first review round, the one where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The load-bearing claim for me is \"catch, in minutes, the failure modes a real review cycle catches in a week\" and it has zero evidence behind it. Run the pilot you propose to me on one of your own pieces and report the overlap count: how many of the panel's complaints matched what the human reviewers actually wrote in the doc comments, out of how many total."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "I had to read 1,000 words of grader internals before reaching the two facts I needed to decide (two minutes, a writer runs it). Move \"What one run costs\" to immediately after \"What it is\" so an approver can stop reading at the 400-word mark."
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "The headings are plain and skimmable, but they are ordered for a builder, not an approver. \"What one run costs\" and \"A writer runs it: two commands\" sit at roughly 80 percent depth, which is past where I stop. Reorder to: what it is, what it costs and who runs it, what it does not do, then the grader mechanics."
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "The cost is denominated in tokens and subagents, which is not a unit I budget in. Restate the headline cost in my units: writer-minutes per draft and review rounds removed, e.g. \"two minutes of wall clock and one writer's attention, against roughly three days of reviewer calendar for the round it replaces.\" Keep the token figure as a parenthetical."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "You handled the terminal objection and the add-versus-replace objection. You did not handle the one that kills adoption on my team: a stakeholder who disagrees with the score. Add a paragraph saying the number never goes into the review thread, only the per-question fix text does, and say what an owner should do when someone disputes a 6.3."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "**Self-preference has no control here.** Claude writes the rewrite and Claude grades it. Isolation cannot fix that, because the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "A system that graded its own launch post as a pass would have told you nothing.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 4,
+      "evidence": "",
+      "fix": "The next step you ask of me is a git clone, and I am not the person who runs anything. My writers will not touch a terminal, and you tell me it needs one in the second sentence of \"What it is\" without ever resolving it. Name the owner: say that one ops-minded person on an 8-person marketing team runs it for everyone and returns a markdown scorecard, and that writers never open a terminal. Then give me that as the install instruction instead of the clone command."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either version exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "One persona who hated it gets averaged away by five who liked it. One dimension everybody failed disappears into nineteen they passed.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. Nielsen Norman Group's position is the right one: synthetic users are useful for desk research and hypothesis generation, not for final decisions.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 6,
+      "evidence": "",
+      "fix": "You name four biases and then tell me one of the controls demonstrably failed: \"which is the exact failure the word ceiling is supposed to prevent and did not.\" That is honest but it leaves the control broken on the page. Say what happens now: is the word ceiling enforced by the scorer as a hard reject, and did round 2 get flagged for exceeding it or did it pass anyway? Also say whether the decoy check runs only at round zero or at every round, because leniency drifts across rounds and a round-zero-only control does not catch that."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "\"It runs inside Claude Code, so for most people this comes out of a subscription rather than a metered API bill\" is the vaguest sentence in the piece and it is the one my finance conversation depends on. Name the plan and say whether a 722,000-token round zero fits inside it without hitting a usage cap, and how many drafts per month one seat covers."
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "The loop caps at five rounds and the thresholds are frozen in a config file, so lowering the bar to reach a pass voids the run.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly disagree, because a launch post does not publish its own failing grade. What still tilts it that way is the \"Running it\" section with the clone command plus a second repo link, sitting at the end like a CTA. Move the install block to a one-line footer link and the piece stops reading as an announcement at all."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "The decoy shows the panel separates good from sabotaged. It does not show the panel agrees with human readers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare piece where I could point my CMO at a single sentence and say \"no, it does not replace customer interviews, the author says so himself,\" and that alone makes it worth the read. But it is written for the person who runs it, not the person who approves it, and it never resolves the fact that it needs a terminal my writers will never open.",
+  "would_forward_to": "My content ops lead, the one person on the team who already lives in a terminal, with a note to try it on the last piece that went through review and tell me whether it found what our reviewers found. Not the CMO yet, because there is no cycle-time evidence in here at all, and I have been burned recommending something before I could put a number on the rounds it saved.",
+  "variant": "candidate"
+}

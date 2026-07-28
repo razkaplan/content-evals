@@ -1,0 +1,128 @@
+{
+  "persona_id": "control-enterprise-hr-director",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 3,
+      "evidence": "",
+      "fix": "Add a one-line 'who this is not for' in the opening, naming the two disqualifiers plainly: you need a terminal, and it is scoped to externally published marketing content. Right now I read the whole thing before working out it excludes internal comms."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "One scoring round is about **410,000 tokens across six subagents and roughly two minutes** of wall clock, since the personas run in parallel. Round zero costs about 722,000 because it scores the decoy too.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": "The decoy idea is the one thing here I could reuse, and it is buried in the middle. Lead with it, or at least say explicitly that the decoy test works on any review panel, including a human one."
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "Move 'What one run costs' and 'What it does not do' above 'Fixing the grader'. I spent most of my minute reading bias controls before I could find out whether I could even run this, which is the only question that decides whether the rest is worth reading."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 4,
+      "evidence": "",
+      "fix": "Reconcile 'A writer operates it' with 'Setup is a git clone and a copy into ~/.claude/skills/'. Those two sentences are in the same paragraph and they contradict each other. Say plainly whether the operator needs command-line skills, because no writer on my team has them."
+    },
+    {
+      "q": "C9",
+      "score": 5,
+      "evidence": "",
+      "fix": "Answer whether this works on a captive internal audience. Every persona example is a prospect who can close the tab. Say whether a panel approach means anything for an all-hands email or a policy update, where the reader has to read it and the goal is comprehension, not action."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "I chose absolute anyway, because a per-question floor is what catches \"admired but not acted on\" and pairwise gives you one number with no dimensions in it. That is a real tradeoff and I may have chosen wrong.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "Offer a path that is not an install. Publish the 20-question survey and the four gate conditions as a plain document I could hand to three human reviewers, because I have no terminal on my work laptop and never will."
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": "Say where 2.5 came from. The decoy gap threshold is the number the whole halt condition rests on and it arrives with no justification, unlike every other number in the piece."
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "Each floor catches something an average hides. One persona who hated it gets averaged away by five who liked it. One dimension everybody failed disappears into nineteen they passed.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": "You concede simulated readers are not readers, then every number in the piece comes from simulated readers. Add one sentence saying which of your own findings you would still believe if the panel were wrong about everything."
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": "You list a control per bias but only show one measurement that a control worked, the 3.77 decoy gap. Say what the drift audit and the reverse-keyed check actually returned on this post, or say they never fired."
+    },
+    {
+      "q": "T5",
+      "score": 6,
+      "evidence": "",
+      "fix": "Convert 410,000 tokens into money. Tokens are not a unit anyone in my job can approve. Give a dollar range per run or name the subscription tier it fits inside."
+    },
+    {
+      "q": "T6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Your table ends at 8.01 weighted mean and 6.46 action intent, both below the gate you defined one section earlier. Say whether this published post ever cleared its own 9.0 gate. If it did not, that is the strongest proof the eval can fail, and you left it on the floor."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Cut the two runnable commands from the closing section and leave the repo link alone. That code block is the only moment the piece stops being an argument and starts being a product page."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. Nielsen Norman Group's position is the right one: synthetic users are useful for desk research and hypothesis generation, not for final decisions. [...] This predicts nothing about conversion.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is unusually honest for something that ends in a link to its own repo, and the trick of grading a deliberately sabotaged copy alongside the real one is the first idea about reviewing writing I have wanted to steal in a long time. But it needs a terminal I do not have, it is built for marketing pages rather than the policy updates and all-hands emails I actually write, and its own scorecard stops at 8.01 against a 9.0 bar without ever saying whether it got there.",
+  "would_forward_to": "Nobody. I would mention the sabotaged-decoy idea out loud to our internal comms manager as a way to sanity-check our own review group, but I am not forwarding a piece that ends in shell commands to people who would read that as proof it is not for them.",
+  "variant": "candidate"
+}

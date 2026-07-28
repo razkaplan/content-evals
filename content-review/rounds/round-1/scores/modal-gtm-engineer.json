@@ -1,0 +1,128 @@
+{
+  "persona_id": "modal-gtm-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": "Label the first column of the round-zero table. Right now it stacks a weighted mean, a persona minimum, and three per-question means under one blank header, so I had to re-read to work out that 4.55 and 4.62 are question scores and not personas."
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": "Say what happens when the draft has more than one stakeholder. My actual pain is the approval thread with four reviewers, and the post describes a solo-writer loop; add one line on whether the scorecard is meant to go into the review thread as the tiebreaker."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "one round zero costs about 722,000 tokens across 13 scoring subagents and runs in about two minutes of wall clock, because the personas run in parallel",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": "Cite the systematic review. \"A systematic review of 182 papers reached the same conclusion\" has no author, year, or link, in a post whose own rule is that any high score needs a verbatim quote."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "When the loop passes, it re-scores the original draft blind with a fresh panel. If the original now scores a point higher than it did in round zero, the graders drifted and the pass does not count.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": "Cut the sentence \"Survey researchers have used this for decades\" and use the space to say how the six personas are actually constructed, which is the one step I have to take on faith."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": "Move the two standalone script commands up into \"What it is\" or add them as a one-line callout near the top. The only runnable thing in the post sits below 1,300 words of rationale, and on a skim I nearly missed it."
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": "Pick a side in the opening. \"Content teams never made that move. We still ship on the loudest opinion\" puts the author in the marketing camp, then the rest of the post talks subagents and isolation to the engineering camp; name the reader who sits in both, since that is who this is for."
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": "Name the circularity directly. Every number in the post comes from running the tool on the post about the tool; add one line acknowledging n=1 and self-referential, alongside the repeatability and human-agreement limits already listed."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Pairwise comparison against a fixed reference is more reliable than a 1 to 10 scale, and most people who build judge pipelines end up there. I chose absolute anyway, because a per-question floor is the thing that catches \"admired but not acted on\" and pairwise gives you one number with no dimensions in it. That is a real tradeoff and I may have chosen wrong.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "An eval that always passes is a compliance ritual with a number attached.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 8,
+      "evidence": "",
+      "fix": "Show one real scorecard, even a cropped screenshot or a ten-line excerpt of the JSON. I am being asked to install a thing whose entire output I have never seen, and the sample output is the cheapest possible thing to include."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points, the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "Four conditions, all required: weighted mean at or above 9.0, every persona at or above 8.5, no single question below 8.0, and the \"would you take the next step\" question at or above 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": "Explain how a persona is built and from what. The NN/g concession is handled well, but \"It researches your audience, builds six weighted reader personas\" is the exact step the synthetic-users critique targets, and it is one clause long; say what sources feed a persona file and what the weights are derived from."
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Map each named bias to the mechanism that counters it, and say what handles verbosity and self-preference. Position bias gets isolation, leniency gets the decoy, but rewrites get longer each round and the grader is the same model family that wrote the rewrite. Report draft word count next to the score for every round so a reader can see whether the gain tracked length."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Give the cost of a full loop to a pass, not just round zero. State how many rounds it took to get this post from 7.28 to clearing the gate, the total tokens across all rounds, and the dollar figure at whatever model was used. 722k tokens for round zero tells me nothing about the budget line I would have to defend."
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "Thresholds live in a config file frozen before the first round, and lowering one to reach a pass voids the run.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "The one thing that pulls it toward announcement is that every number is a self-run on this same post, which makes the results section function as a demo. Run the harness on a draft the author did not write and report those numbers instead."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "What it does is catch, in minutes, the failure modes a real review cycle catches in a week. It replaces the first review round, the one where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare methodology post that shows the run and the parts that broke, and the decoy calibration check is a mechanism I can rebuild without ever installing the skill, which is the highest compliment I have. What keeps it from being airtight is that every number comes from grading itself, and it never says what counters verbosity or self-preference bias when the rewrite and the grader are the same model.",
+  "would_forward_to": "Both my Slacks. The AI engineering one gets it for the decoy check and the drift audit as a general judge-calibration pattern, and the content marketing one gets it for the floors-not-averages argument. I would hold it back from the newsletter until there is a run on a draft the author did not write, because right now a skeptical reader can dismiss the whole results section as a self-demo.",
+  "variant": "candidate"
+}

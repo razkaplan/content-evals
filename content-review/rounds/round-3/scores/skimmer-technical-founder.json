@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "The piece scopes itself to \"the things a marketing team ships\" and \"If you are approving rather than running\". I am the writer, the approver and the only reviewer. Add one line naming the solo writer with no editor as the primary case, because that is the person who cannot calibrate their own draft."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "One scoring round is about **410,000 tokens across six subagents and roughly two minutes** of wall clock, since the personas run in parallel. Round zero costs about 722,000 because it scores the decoy too.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The load-bearing outside citation, \"a systematic review of 182 papers\", links to a reddit.com/r/userexperience thread. Link the actual review, with authors and venue. A Reddit permalink standing in for a systematic review is the one thing in the post I would not accept as evidence."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "The two things I came for, what it costs and how to run it, are at the bottom of a 1400-word page: cost at \"What one run costs\" and the install block at \"Running it\". Put the git clone line and \"about two minutes, 410k tokens, a writer runs it\" directly under the \"What it is\" heading, and leave the methodology below for people who scroll."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "**Self-preference has no control here.** Claude writes the rewrite and Claude grades it. Isolation cannot fix that, because the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "It has not cleared 9.0. The binding constraint is action intent, stuck near 6.3, and two of the six personas have structural reasons never to install a marketing tool no matter how the piece is written.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 7,
+      "evidence": "",
+      "fix": "After the clone and cp commands the instruction is \"Then point Claude at a draft.\" That is the one step I have to guess at. Print the literal invocation, the exact prompt or slash command and the one sentence of intent it expects, as a third line in the same code block."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either version exists. If the real draft does not beat the decoy by 2.5 points the loop halts",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Four biases are named (position, leniency, verbosity, self-preference) but only three get a paragraph. Position bias is never mentioned again. Either say what controls it (randomized question or persona order, and whether that is actually implemented) or list it alongside self-preference as uncontrolled. Also, the verbosity control is reported failing in the same post (\"the exact failure the word ceiling is supposed to prevent and did not\"), so say what the fix to the ceiling is."
+    },
+    {
+      "q": "T5",
+      "score": 9,
+      "evidence": "A writer runs it: two commands, and the scorecard lands as a markdown file next to the draft.",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "It mostly does not read as an announcement, but every number in it is about this post grading itself, which is the shape a launch post takes. Run it once on a draft the author did not write and report that scorecard too, so the methodology has a data point that is not self-referential."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "The decoy shows the panel separates good from sabotaged. It does not show the panel agrees with human readers. That needs a golden set: ten drafts two humans have ranked, scored blind, reported as rank correlation.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "It publishes a post that failed its own gate and prints the failing number, which is the only reason I believe any of the rest of it. I still had to scroll past a thousand words of methodology to find out it is two commands and two minutes, and the last instruction is 'point Claude at a draft', which is not an instruction.",
+  "would_forward_to": "My co-founder, because the decoy check is a mechanism I can say in one sentence: it secretly grades a sabotaged copy of your draft and halts if the panel cannot tell them apart. That is the part worth stealing whether or not we ever install this.",
+  "variant": "candidate"
+}

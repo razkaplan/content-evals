@@ -145,6 +145,7 @@ bounce_triggers:
   - "the word seamless"
 vocabulary: ["backpressure", "p99", "egress cost", "vendor lock-in"]
 decides: recommends to the VP, does not sign
+next_step: forwards it to the VP with a recommendation to trial it
 evidence:
   - quote: "we got burned when the rate limits turned out to be per-account not per-key"
     source: https://example.com/thread/123
@@ -181,4 +182,7 @@ Before round 0, confirm every item:
 - [ ] No persona is a restatement of another (if two produce the same objections in round 0, merge
       them and add a distinct slot)
 - [ ] Each persona has a concrete reason to stop reading
+- [ ] Each persona has a `next_step`, and a perfect version of this content could plausibly earn it
+      a 9 on C12. If not, the persona or the goal is wrong, and the gate is unreachable by
+      arithmetic rather than by quality
 - [ ] The user has seen the panel and had a chance to correct it

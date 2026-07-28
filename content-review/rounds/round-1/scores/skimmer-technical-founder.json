@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 9,
+      "evidence": "A Claude skill. You give it a draft and one sentence naming what you want the reader to do.",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "one round zero costs about **722,000 tokens across 13 scoring subagents and runs in about two minutes** of wall clock, because the personas run in parallel",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Link the raw round-zero scorecard for this post in the repo. You tell me the output is 'every persona's specific complaint with the quote that triggered it' but then hand me three findings you selected yourself. Publish the file so I can read all seven personas."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "The 'we' in 'We still ship on the loudest opinion in the review thread' is a content team with a review thread. I do not have one. Add one line for the solo case: what this does for a writer whose first review round currently does not exist at all, rather than one whose first review round is three contradictory colleagues."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "My biggest doubt is Goodhart, and the drift audit does not cover it: you rewrite from the panel's complaints until the panel is happy, so the draft gets rubric-shaped. The drift audit catches graders getting nicer. Name the check that catches text getting optimized for the survey rather than for readers, or say you do not have one."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "That is a real tradeoff and I may have chosen wrong.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points, the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "One persona who hated it gets averaged away by five who liked it. One dimension everybody failed disappears into nineteen they passed.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "You have the counter-evidence in your own post and you do not use it. 'The objection I prepared for was the wrong one' means a persona raised a doubt you had not planted. Connect that back to the synthetic-users section explicitly, because the version of the NN/g objection that actually bites is 'personas only reflect your own assumptions,' and a 5.47 you did not see coming is the only argument against it you have."
+    },
+    {
+      "q": "T4",
+      "score": 6,
+      "evidence": "",
+      "fix": "You name self-preference bias, then never handle it. Claude writes the rewrite and Claude grades the rewrite. Say which mechanism covers that, or admit it is uncovered. Same for verbosity bias, which appears in your list and in none of the five fixes. Map each named bias to the mechanism that catches it, in a two-column list."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "722k tokens is the cost of round zero, not of a run. The loop rewrites until it passes, so tell me tokens and wall clock for a full pass on this post (how many rounds it took), and put a dollar figure on it at current API pricing. Round zero cost tells me nothing about what I am signing up for."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly disagree, but the tail gives it away: 'Both scripts run standalone if you only want the linter and the scorer' is product-doc register, and 'What it found in this post' reads as a demo reel. Move the repo link, the install line and the bash block into a footer under the last section so the methodology is not bracketed by install copy."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "Second paragraph told me it scored its own draft 7.28 and failed all four gates, which bought it the rest of my commute. The decoy check is the one idea here I would actually steal, but nobody tells me what a full passing run costs and Claude is grading text Claude just rewrote, which is the bias it names and then walks past.",
+  "would_forward_to": "My co-founder, because the mechanism survives one sentence: score your draft against a deliberately sabotaged copy of itself, and if the panel cannot tell them apart its scores are worthless. That is a testing idea, not a writing tip, so it is the rare thing he will read.",
+  "variant": "candidate"
+}

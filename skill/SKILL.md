@@ -197,6 +197,11 @@ opener or a stronger kicker.
 
 ### 9. Loop, and know when to stop
 
+**Run the rounds unattended.** Score, rewrite, re-score, repeat, without pausing to ask whether to
+continue. The user asked for a draft that clears the gate, so deliver rounds until one of the stop
+conditions below fires. The only mid-loop interrupt is section 3's panel review and a validity
+blocker that halts round 0. Reporting a failing round and waiting for permission is not a result.
+
 Max **5 rounds**. Stop early and report honestly when:
 
 - The gate passes. Then re-score the **round-0 original** blind one last time. If it now scores

@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "It replaces the first review round, the one where three colleagues tell you contradictory things.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "When the loop passes, it re-scores the original draft blind with a fresh panel. If the original now scores a point higher than it did in round zero, the graders drifted and the pass does not count.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "The 'Fixing the grader' section is five bolded mechanisms in a row and it is where I started skimming on my phone. Cut it to three by folding 'Evidence obligations' into the decoy paragraph and dropping 'Reverse-keyed items' to a single clause, since neither one is something I could repeat back afterwards."
+    },
+    {
+      "q": "C7",
+      "score": 9,
+      "evidence": "## What it does not do",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "Replace 'reported as rank correlation' and 'golden set' with the plain-English version you already prove you can write, and cut 'wall clock' to just 'about two minutes'. Those three phrases are where the piece stops sounding like it was written for a writer."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "Add one sentence saying whether the scorecard is meant to be shown to the reviewers who disagree with each other, or kept private as a self-check. My actual doubt is whether this ends the stakeholder argument or just becomes a seventh opinion in the thread, and the post never says."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "That is a real tradeoff and I may have chosen wrong.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 6,
+      "evidence": "",
+      "fix": "Say how long setup takes for someone who has never touched `~/.claude/skills/`. Give two numbers: minutes to first run if Claude Code is already installed, and minutes if it is not. 'Needs someone comfortable with a terminal' tells me to go find an engineer, which means I will not try it this week."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points, the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "One persona who hated it gets averaged away by five who liked it. One dimension everybody failed disappears into nineteen they passed.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. Nielsen Norman Group's position is the right one: synthetic users are useful for desk research and hypothesis generation, not for final decisions.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Self-preference bias is named in the list and then never closed. Say what stops it when the same model family writes the rewrite and grades the rewrite, or move it down into 'What I still have not proven' next to repeatability. Right now it is listed as a known problem and quietly skipped, which is the one spot where the piece is less straight than the rest of it."
+    },
+    {
+      "q": "T5",
+      "score": 6,
+      "evidence": "",
+      "fix": "722,000 tokens means nothing to me. Convert it to a dollar figure at current pricing, and say how many rounds a typical draft takes to clear the gate, because 'two minutes' is one round zero and I have no idea whether a full pass is four minutes or forty."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly disagree, because the word count is method and there is a whole section on what has not been proven. The one place it tips is the ending: the repo link plus a bash block is the only moment I felt sold to instead of taught. Move the two `python3` commands into the repo README and leave one link line, and nothing in the piece reads as an announcement."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This does not predict conversion and a passing score is not evidence anyone will click anything.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The line about shipping on the loudest opinion in the review thread is my last nine days, and I have never seen anyone admit in public that their own post scored 7.28 and failed everything. Then it told me setup needs someone comfortable with a terminal and gave me a token count instead of a price, and I went from wanting to try it tonight to filing it under things I will ask about later.",
+  "would_forward_to": "My manager, with the first paragraph quoted, because it is the argument about our review process that I keep failing to make on my own. Not our head of demand gen, because she would hit the install folder and the bash block and decide it is an engineering toy that has nothing to do with her notes on my drafts.",
+  "variant": "candidate"
+}

@@ -1,0 +1,128 @@
+{
+  "persona_id": "modal-gtm-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "We still ship on the loudest opinion in the review thread.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Round 2 is the useful one. I fixed the two items the panel complained loudest about, and both jumped (the bias question by 1.69, the cost question by 0.69). Clarity, effort, and credibility all fell, and the weighted mean went backwards.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either version exists.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 9,
+      "evidence": "Why the obvious version fails",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "Self-preference has no control here. Claude writes the rewrite and Claude grades it. Isolation cannot fix that, because the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "That leaves publishing below its own gate with the scorecards attached, which is the honest option and also the argument. A system that graded its own launch post as a pass would have told you nothing.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "An eval that always passes is a compliance ritual with a number attached.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four. Here the gap was 3.77.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "weighted mean at or above 9.0, every persona at or above 8.5, no single question below 8.0, and the \"would you take the next step\" question at or above 9.0. Each floor catches something an average hides. One persona who hated it gets averaged away by five who liked it. One dimension everybody failed disappears into nineteen they passed.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "You name four biases (position, leniency, verbosity, self-preference) but the controls section only maps to three, and the one labeled for anchoring is not position bias. Either state the position-bias control explicitly (do you randomize survey item order and persona order per round? say so) or drop position bias from the named list so the count of biases matches the count of controls."
+    },
+    {
+      "q": "T5",
+      "score": 9,
+      "evidence": "One scoring round is about 410,000 tokens across six subagents and roughly two minutes of wall clock, since the personas run in parallel. Round zero costs about 722,000 because it scores the decoy too.",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "The loop caps at five rounds and the thresholds are frozen in a config file, so lowering the bar to reach a pass voids the run.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 2,
+      "evidence": "",
+      "fix": "The only announcement-shaped moment is the git clone plus cp block sitting mid-post under its own heading. Move it to a one-line repo link in the footer so the mechanism sections are what the reader lands on."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "The decoy shows the panel separates good from sabotaged. It does not show the panel agrees with human readers. That needs a golden set: ten drafts two humans have ranked, scored blind, reported as rank correlation.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare tool post where the interesting part, the round that went backwards and the bias with no control, is left in rather than sanded off, and the decoy check is a mechanism I can rebuild in my own harness this weekend whether or not I ever install the skill. One thing bugged me: a systematic review of 182 papers is cited to a Reddit thread rather than the paper, which is a sloppy link in a piece that is otherwise very careful about what it can and cannot prove.",
+  "would_forward_to": "Both of my Slacks and the newsletter. The AI engineering channel gets it for the decoy-as-calibration-control and the honest self-preference admission; the PMM channel gets it because it is the first content-quality argument I have seen that has a falsifiable gate instead of taste. I would forward with a note that the numbers are n of 1 and repeatability is unmeasured, which the author says himself.",
+  "variant": "candidate"
+}

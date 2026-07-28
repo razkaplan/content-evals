@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "one round zero costs about 722,000 tokens across 13 scoring subagents and runs in about two minutes of wall clock, because the personas run in parallel",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "When the loop passes, it re-scores the original draft blind with a fresh panel. If the original now scores a point higher than it did in round zero, the graders drifted and the pass does not count.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move the operator/time answer (\"A writer runs it. Setup is one-time and needs someone comfortable with a terminal\", two minutes wall clock) up into the \"What it is\" section. Right now it is buried in a bullet under \"What it found in this post\", which is the last place I would look for it, and I read three sections of bias theory before I learned whether anyone on my team could run this."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "Translate the result into cycle time at least once. The piece measures everything in tokens, subagents, and minutes of wall clock; I buy in days per piece and rounds per piece. Add one sentence like \"this removes the first review round, which on our team was three days and two rounds of rework per piece\" so the number I report upward is days saved, not tokens spent."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "Resolve the contradiction between \"A writer runs it\" and the \"Running it\" section, which is a GitHub clone, a path into ~/.claude/skills/, and two python3 commands. Either show the exact thing a writer types after setup, or name who does the setup and how long it takes them (\"one engineer, one afternoon, once\"). As written I cannot tell whether my writers operate this or whether I am buying an engineering dependency."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "The real check is a golden set: ten drafts two humans have already ranked, scored blind, reported as rank correlation. I have not run it.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 5,
+      "evidence": "",
+      "fix": "Give the approver a next step that is not installing software. The only ask is \"drop it in ~/.claude/skills/\", which I will never do. Add a pilot instruction I can hand to one writer: run it on one draft that already went through review last month, then compare the persona complaints line by line against what my three stakeholders actually said in that thread. That is a decision I can make in one week without touching a terminal."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy. Same topic, same length, specifics stripped, main point buried.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "One persona who hated it gets averaged away by five who liked it. One dimension everybody failed disappears into nineteen they passed.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. Nielsen Norman Group's position is the right one: synthetic users are useful for desk research and hypothesis generation, not for final decisions.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Map each named bias to the mechanism that handles it, and name the one that is unhandled. Four biases are listed (verbosity, position, leniency, self-preference) and five mechanisms follow, but nothing connects them. Verbosity bias in particular has no counter anywhere in the piece, and self-preference is not tested by the decoy, since a model judging prose from its own family will prefer both drafts for the same reasons. Say which of the four the decoy and the drift audit actually cover."
+    },
+    {
+      "q": "T5",
+      "score": 6,
+      "evidence": "",
+      "fix": "Put a dollar figure next to the 722,000 tokens, at a stated model and price, and give the cost of a full passing loop rather than round zero alone. Round zero of this post failed all four gates, so the number quoted is the cost of the cheapest possible run. Tell me how many rounds it typically takes to clear the gate and what the whole thing costs per piece, because I have to multiply it by eleven pieces a month."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "The only part that reads like an announcement is the \"Running it\" section, which opens with a repo link and an install path. Lead that section with what the output actually looks like (a sample scorecard row, one real persona complaint with its triggering quote) and push the clone-and-install lines to the end of it, so the piece closes on the artifact rather than the distribution."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This does not predict conversion and a passing score is not evidence anyone will click anything.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare piece that tells me what it cannot do before it tells me where to download it, and the section on what the author has not proven is the reason I would trust the rest of it. But it is written for the person who runs it, not the person who approves it, so I finished it knowing the token count and still not knowing what one piece costs in dollars or how many days it takes out of my review cycle.",
+  "would_forward_to": "My two senior writers, with a note to try it on one draft that already went through review and tell me whether the complaints match what our stakeholders actually said. Not my CMO yet, because the one sentence I would need for her (this removes N days per piece and does not replace customer interviews) only exists in half: the caveat paragraph is there and quotable, the cycle-time number is not.",
+  "variant": "candidate"
+}

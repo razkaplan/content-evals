@@ -1,0 +1,128 @@
+{
+  "persona_id": "control-enterprise-hr-director",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 3,
+      "evidence": "",
+      "fix": "Every example is a marketing blog post about itself. Add one internal-comms example with its personas named (e.g. a return-to-site policy update scored by a night-shift line operator, a plant manager, and an HRBP) so I can see whether this works on an audience that is my own employees rather than a market."
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "\"A systematic review of 182 papers reached the same conclusion\" has no author, year, or link. Name it and link it, the way the Nielsen Norman and r/LocalLLaMA references are at least attributable."
+    },
+    {
+      "q": "C5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Reverse-keyed items are old news to anyone who has run an employee engagement survey, and \"Survey researchers have used this for decades\" tells me nothing new. Replace that sentence with the actual reverse-keyed question used in this run and how many rounds it threw out."
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "Add a one-line \"who this is for\" under the title, stating that it requires a terminal and a Claude subscription, so a reader who has neither can stop after five seconds instead of reading 1,400 words to reach the install block."
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "The score table's first column has a blank header, so the reader has to infer that the rows mix an overall mean with individual question scores. Label it (\"Metric\") and mark which rows are per-question scores versus panel-wide."
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "\"13 scoring subagents\", \"722,000 tokens\", \"~/.claude/skills/\" and two python3 commands are the vocabulary of someone else's job. Give the cost in dollars and minutes of a person's time instead of tokens, and move the shell block behind a link."
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "My doubt was whether persona research works when the audience is a fixed, known population you already employ rather than a market you research off the web. Say explicitly whether you can hand it your own audience description instead of having it research one."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Three things, named because an unstated limit is worse than a known one.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "The ask is \"Drop it in `~/.claude/skills/`\" and run two python3 commands. I have no terminal on my work laptop and cannot install software on it. Offer a no-install path, or state in the first paragraph that a terminal is required so the ask matches the reader."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points, the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "One persona who hated it gets averaged away by five who liked it.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "\"722,000 tokens\" is not a cost I can evaluate. State the dollar figure per run at a named model price, so I know whether one round is 40 cents or 40 dollars before I ask anyone to try it."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 4,
+      "evidence": "",
+      "fix": "The piece is mostly method, but it opens with \"So I built the content version\", closes with a repo link and install commands, and the only draft ever scored is the one selling the tool. Score a draft you did not write and did not stand to gain from, and report that scorecard instead."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This does not predict conversion and a passing score is not evidence anyone will click anything.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is more honest than anything a vendor has sent me all year, and the section admitting what it has not proven is the reason I read to the end rather than skimming. But it is written for someone with a terminal and a marketing draft, and I have neither, so the whole thing landed as an interesting method I cannot use.",
+  "would_forward_to": "Nobody in HR. Possibly our comms agency contact, since they actually ship copy and have people who can install things, but I would not send it with a recommendation because I never saw it applied to anything other than the author's own post about the author's own tool.",
+  "variant": "candidate"
+}

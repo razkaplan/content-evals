@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Add one sentence saying which part transfers outside marketing content: state that the round-zero decoy and the per-question floor are drop-in controls for any LLM-judge harness, and that the persona layer is the content-specific part. Right now the whole thing reads as scoped to blog posts and landing pages, so an eval engineer has no reason to keep reading past 'for the things a marketing team ships'."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "I fixed the two items the panel complained loudest about, and both jumped (the bias question by 1.69, the cost question by 0.69).",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 9,
+      "evidence": "That needs a golden set: ten drafts two humans have ranked, scored blind, reported as rank correlation.",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "Self-preference has no control here. Claude writes the rewrite and Claude grades it. Isolation cannot fix that, because the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "The rewrite bought coverage with length, which is the exact failure the word ceiling is supposed to prevent and did not.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "An eval that always passes is a compliance ritual with a number attached.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 5,
+      "evidence": "",
+      "fix": "Give me a first run that does not require me to own a marketing draft. Ship a second entry point in the Running it block: a command that runs score.py plus the decoy check against a rubric and artifact I already have (say, judge outputs from my own pipeline), with the persona files swappable. As written, step one is 'point Claude at a draft' and I do not write drafts."
+    },
+    {
+      "q": "T1",
+      "score": 7,
+      "evidence": "",
+      "fix": "Say who produces the decoy and how its severity is held constant across runs. If Claude generates the degraded copy fresh each time, the 2.5-point separation threshold is measured against a sabotage of unknown and varying difficulty, which means the halt condition is not comparable between runs or between users. Either freeze a fixed decoy per draft type, or report the decoy generation prompt and the observed spread of the gap across repeats."
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "One persona who hated it gets averaged away by five who liked it. One dimension everybody failed disappears into nineteen they passed.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Link the actual systematic review, not a Reddit thread about it. The sentence 'A systematic review of 182 papers reached the same conclusion' points at reddit.com/r/userexperience. Cite the paper with authors and venue, or drop the number and say 'a thread summarizing recent work'. Citing Reddit as a systematic review costs you more credibility than the concession buys."
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Position bias is named in the list of four and then never controlled or admitted. The Fixing the grader section covers leniency (decoy), anchoring (isolation), and verbosity (word ceiling), and openly concedes self-preference. Add the missing line: either say the survey item order and persona order are randomized per run, or admit position bias has no control the same way you admitted self-preference does not. Naming a bias and silently dropping it is exactly the failure the self-preference paragraph exists to avoid."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Cost one full run, not one scoring round. You give 410k tokens per round and 722k for round zero, but the loop caps at five rounds and the rewrite step between rounds is never costed at all. State the total: round zero plus N rounds plus N rewrites, in tokens and wall clock, for a typical stopping point. I cannot budget from a per-round figure with an unpriced step in between."
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "A system that graded its own launch post as a pass would have told you nothing.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly disagree, but two things push toward announcement: the 'What it is' section opens with the install surface ('A Claude Code skill, so it needs a terminal') before the method, and the sentence 'If you are approving rather than running, the pilot is one draft that already went through your normal review' is buyer-enablement copy sitting inside a methodology section. Cut the pilot sentence to the repo README and the piece stops reading like a launch post anywhere."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "It replaces the first review round, the one where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first piece of this genre I have read where the author names the judge biases by name, controls three of them, and then flatly says the fourth has no control instead of hand-waving it, and the fact that round 2 went backwards is left in the table rather than quietly dropped. It loses me on two things I would raise immediately: position bias is listed and then never handled or admitted, and the decoy threshold of 2.5 is stated without saying how the decoy's difficulty is held constant, which makes the halt condition unfalsifiable across runs.",
+  "would_forward_to": "The colleague who owns our judge harness, with the Fixing the grader section and the What I have not proven section highlighted. The decoy-in-round-zero control and the honesty about self-preference are worth stealing even though we are pairwise and this is absolute. I would not forward it to our content team, because the install path assumes a terminal and the thing it grades is not what we ship.",
+  "variant": "candidate"
+}

@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 5,
+      "evidence": "",
+      "fix": "Say in the first two paragraphs which artifacts this is for. Right now 'content' could mean a landing page or a research readout, and I read the whole thing unsure whether a survey instrument or an interview guide is in scope. Name the artifact types explicitly (marketing posts, launch copy, docs) so I know whether to route it to comms and stop reading."
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Label the 3.77 decoy gap and the 7.28 mean as n of 1. Every number in the piece comes from a single document graded by the author's own instrument, and nothing says so. One line next to the table: 'all figures are from one run on one draft' would stop me discounting the whole section."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move the cost and operator figure out of the findings bullet and into 'Running it'. I went to 'Running it' looking for what a run costs me and found bash commands instead. The 722,000 tokens, two minutes, and 'a writer runs it' answer is buried three sections above, inside a paragraph about a TODO note."
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "I chose absolute anyway, because a per-question floor is the thing that catches \"admired but not acted on\" and pairwise gives you one number with no dimensions in it. That is a real tradeoff and I may have chosen wrong.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 5,
+      "evidence": "",
+      "fix": "Publish the full scorecard from this post's own run as a linked file in the repo, and link it from 'Running it'. You are asking me to install a terminal tool to see whether the instrument is any good. Let me read one complete output first, with all seven personas and all twenty items, and I will decide from that."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points, the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. Nielsen Norman Group's position is the right one: synthetic users are useful for desk research and hypothesis generation, not for final decisions.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Say which model writes the draft, which model writes the decoy, and which model grades, then state plainly whether they are the same. Self-preference bias and verbosity bias are both named in the piece and neither gets a countermeasure. If the grader and the author are the same model family, self-preference is untreated and belongs in 'What I still have not proven', not in the list of problems you say you fixed."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Convert 722,000 tokens into dollars at a stated model price, and report how many rounds this post took to reach a pass, not just round zero. Token counts are not a budget line, and 'about two minutes' for one round tells me nothing about a full loop."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Cut the install path and the two bash commands from the body and leave only the repo link, so the piece ends on the frozen-threshold argument instead of a call to action. The methodology is real, but the last thing I read is setup instructions, and that is the one part that reads like a launch post."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This does not predict conversion and a passing score is not evidence anyone will click anything.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first piece on simulated panels I have read this year that states the limit in paragraph three instead of paragraph thirty, cites the NN/g position against its own product, and then lists three things it has not proven including the one I would have led with. What keeps it from being clean is that it names self-preference and verbosity bias as known problems and then quietly never fixes either, while a section titled 'What it found in this post' hands me a synthetic reader's doubt scored to two decimal places as if it were a finding about a person.",
+  "would_forward_to": "The VP who sent me the synthetic-user vendor deck last quarter, as an example of how someone building in this space should talk about the limits. Not to my research team as a tool to adopt, because there is no human agreement check and the author says so himself.",
+  "variant": "candidate"
+}

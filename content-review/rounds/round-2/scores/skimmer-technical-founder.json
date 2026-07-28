@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "One scoring round is about **410,000 tokens across six subagents and roughly two minutes** of wall clock, since the personas run in parallel. Round zero costs about 722,000 because it scores the decoy too.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The table stops at Round 1 / 8.01, which is below the stated 9.0 gate, and then the post ships anyway. Add the round where it actually cleared all four conditions, or state in that section that this post published without passing and say why."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move the cost line (410k tokens, two minutes, five-minute setup) up into 'What it is'. On a phone I have to scroll past six bolded bias-control blocks before I learn the price, and price is what decides whether I keep reading."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "Say in one line whether this can run non-interactively, e.g. on a PR in CI, or whether it is interactive-terminal only. It is pitched as a Claude Code skill to a technical reader and that is the first question I had; the post never answers it."
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "**Self-preference bias has no control here.** Claude writes the rewrite and Claude grades it. That is the one bias isolation cannot fix, because the models are not independent.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 7,
+      "evidence": "",
+      "fix": "Name the thing in the first paragraph. The repo is called content-evals but the post never uses a noun for it, so tomorrow I have to say 'that Claude Code skill that grades your draft' instead of a name."
+    },
+    {
+      "q": "C12",
+      "score": 7,
+      "evidence": "",
+      "fix": "Put the actual install in 'Running it' as one copy-paste block (git clone plus the cp into ~/.claude/skills/). Right now setup is described in prose two sections earlier and the two commands shown assume it is already installed, so there is no line I can paste."
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 9,
+      "evidence": "**A word ceiling, frozen with the config.** That is the control on verbosity bias. A rewrite cannot buy points by getting longer, because exceeding the ceiling is a hard constraint the rewriter is not allowed to trade against.",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 9,
+      "evidence": "A writer operates it. Setup is a git clone and a copy into `~/.claude/skills/`, about five minutes if you already have Claude Code.",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Cut the mid-post repo link under 'What it found in this post'. Two repo links plus an install block plus the author's own scores as the only dataset is what tips it toward reading as a launch; one link at the end is enough."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. Nielsen Norman Group's position is the right one: synthetic users are useful for desk research and hypothesis generation, not for final decisions. [...] This predicts nothing about conversion.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "Forty-five seconds in I knew what it was, what a run costs me, and what it explicitly cannot tell me, which almost nothing I read on this topic manages. The hole is that the only evidence is the post grading itself, and the table it shows me stops at 8.01 against a 9.0 gate, so I am being told the eval has teeth by a run that never visibly passed.",
+  "would_forward_to": "My co-founder, because the decoy check is a mechanism I can describe in one sentence: it grades a deliberately sabotaged copy of your draft alongside the real one and halts if the panel cannot tell them apart. That is the part I would steal for our own eval harness regardless of whether I ever install this.",
+  "variant": "candidate"
+}

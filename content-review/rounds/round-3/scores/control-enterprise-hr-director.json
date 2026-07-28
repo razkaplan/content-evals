@@ -1,0 +1,128 @@
+{
+  "persona_id": "control-enterprise-hr-director",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 2,
+      "evidence": "",
+      "fix": "State in the first two sentences that this is for marketing content shipped on a website (blog, landing page, launch email) and not for internal communication such as policy updates or all-hands emails. Right now I read four paragraphs before I could rule myself out."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "One scoring round is about **410,000 tokens across six subagents and roughly two minutes** of wall clock, since the personas run in parallel. Round zero costs about 722,000 because it scores the decoy too.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The phrase \"systematic review of 182 papers\" links to a reddit.com/r/userexperience thread. Link the actual review or paper, and cite the Nielsen Norman position with a URL too. A Reddit post as the load-bearing citation is the one thing that made me doubt the rest."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "Move the \"needs a terminal\" prerequisite out of the middle of the \"What it is\" section and into the opening line, so a reader who cannot run it stops in ten seconds instead of four minutes. I found it only after committing to the piece."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "The piece opens with \"AI engineers\" and never once addresses a reader outside marketing or engineering. Add a single sentence naming who this is not for (\"if you write internal comms or do not have a terminal, this will not help you\"), so I am not left guessing whether \"content teams\" includes me."
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "That leaves publishing below its own gate with the scorecards attached, which is the honest option and also the argument. A system that graded its own launch post as a pass would have told you nothing.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 1,
+      "evidence": "",
+      "fix": "Give a path that does not require installing software: a copy-paste version of the survey and the persona brief I could run by hand or hand to an agency, or a hosted page I can paste a draft into. I have no terminal on my work laptop and no rights to install anything, so \"git clone\" is a dead end for me."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either version exists. If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Show the spread of scores the panel actually produced across all personas and questions (a histogram or just min/median/max per round). The piece names leniency bias and says the decoy controls it, but the decoy only proves the panel can separate good from sabotaged. It never shows the panel uses the range below 7 or above 9 in normal grading, and one persona also grades its own writer with no control at all, which the piece admits and then leaves standing."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 4,
+      "evidence": "",
+      "fix": "The piece ends in install commands, a repo link, and a pilot suggestion for \"if you are approving rather than running\", which is a sales close. Move the install block behind a single link at the bottom and drop the pilot pitch. The methodology argument stands on its own and does not need me to clone anything."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "The decoy shows the panel separates good from sabotaged. It does not show the panel agrees with human readers. That needs a golden set: ten drafts two humans have ranked, scored blind, reported as rank correlation.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "It is the rare piece that publishes its own failing grade and lists what it has not proven, and I respected that more than anything else in it. But it is a marketing tool that needs a terminal I do not have, for drafts I do not write, and nothing in it tried to tell me that before I had already spent four minutes.",
+  "would_forward_to": "Our marketing communications manager, who ships the careers site and campaign copy and does have engineers around her. Not my own team, and not the leadership all-hands thread, because none of us can install it and the piece never claims to touch internal comms.",
+  "variant": "candidate"
+}
