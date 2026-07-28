@@ -28,14 +28,22 @@ draft. Most of this repo is the machinery that stops that from happening.
 
 ## The gate
 
-| Condition | Threshold | Catches |
+| Condition | Default | Catches |
 |---|---|---|
-| Weighted mean | >= 9.0 | overall quality |
-| Every persona's mean | >= 8.5 | one reader who hated it, averaged away |
-| Every question's mean | >= 8.0 | one dimension everybody failed |
-| Action intent (C12) | >= 9.0 | admired but not acted on |
+| Weighted mean | >= 8.4 | overall quality |
+| Every persona's mean | >= 8.0 primary, 7.5 secondary | one reader who hated it, averaged away |
+| Every question's mean | >= 7.8 | one dimension everybody failed |
+| Action intent | >= 8.5 | admired but not acted on |
 
-Thresholds live in a config file frozen before round 0. Lowering one to reach a pass voids the run.
+**Derive the threshold from your anchors, do not pick a round number.** The defaults above come from
+the anchors this skill ships with, where 7 is the mode and raters are capped at about two 10s. An
+earlier version set the gate at 9.0 and ran nine scoring rounds across three configurations before
+the arithmetic showed why nothing ever cleared it: the optimistic ceiling, every reader's best-ever
+score on every item at once, was 8.25. `score.py` now computes that ceiling and blocks the run when
+the gate sits above it.
+
+Thresholds live in a config file frozen before round 0. Lowering one mid-run to reach a pass voids
+the run. An unreachable gate licenses recalibration plus a restart at round 0, never a quiet edit.
 
 ## The validity controls
 
@@ -47,6 +55,9 @@ Thresholds live in a config file frozen before round 0. Lowering one to reach a 
 | Evidence obligation | A 9 with no quotable reason, a 7 with no specific fix. |
 | Control persona | Content that reads as agreeable rather than sharp. |
 | Drift audit | The graders getting nicer, which looks identical to the content improving. |
+| Repeatability pass | A round-to-round delta smaller than the instrument's own noise. |
+| Tension detection | Two readers with opposing needs, which makes items oscillate and never converge. |
+| Ceiling check | A threshold no draft could ever clear. |
 
 ## Install
 
