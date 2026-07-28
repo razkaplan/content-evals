@@ -4,8 +4,8 @@ description: >-
   Stress-test and rewrite any piece of content against a simulated panel of reader personas until
   it clears a quantified quality gate. Researches the real audience, builds weighted personas,
   writes a locked 20-question survey, has each persona score the draft blind, rewrites from the
-  complaints, and repeats until the weighted average clears 9.0 with per-persona and per-question
-  floors. Use whenever the user wants content reviewed, critiqued, pressure-tested, or improved
+  complaints, and repeats until the weighted average clears a threshold derived from the scoring
+  anchors, with per-persona and per-question floors. Use whenever the user wants content reviewed, critiqued, pressure-tested, or improved
   against an audience: blog posts, landing pages, decks, one-pagers, emails, docs, launch copy,
   pitches, playbooks, README files, or scripts. Triggers include "review this content", "will this
   land with", "persona review", "reader feedback", "how would my audience react", "score this
@@ -18,7 +18,8 @@ description: >-
 A closed loop that improves content against a measurable target instead of taste. The user supplies
 a draft and a goal. This skill builds a weighted reader panel grounded in real audience language,
 locks a 20-question instrument, scores the draft blind, rewrites from the complaints, and repeats
-until the panel clears the gate or the loop plateaus.
+until the panel clears the gate or the loop plateaus. The gate is derived from the anchors before
+any scoring starts (section 3d) and never moved afterwards.
 
 **The scoring is only worth as much as its validity controls.** An LLM asked to rate content 1-10
 inflates and converges on 8-9 regardless of quality. Sections 4 and 5 exist to stop that. Do not
