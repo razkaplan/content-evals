@@ -1,0 +1,48 @@
+# One file per persona: content-review/personas/<id>.md
+# YAML header, then 150-250 words of first-person narrative below the closing ---.
+---
+id: <kebab-case-stable-id>
+slot: <skeptic | novice | expert | buyer | skimmer | archetype | control>
+weight: 0.00                 # scored personas sum to 1.0; control is 0.00
+grounded: true               # false if it lacks 3 sourced quotes
+
+role: <job title, company type and size>
+seniority: <what they can decide, and what they cannot>
+context: <what they have already tried or been burned by in this category>
+reads_on: <device and situation>
+time_budget_seconds: 90      # be realistic and be harsh
+skepticism: <low | medium | high>
+
+prior_beliefs:
+  - "<something they already hold true that this content must use or overturn>"
+  - "<...>"
+
+jobs_to_be_done:
+  - "<what they are trying to get done in the next two minutes>"
+
+bounce_triggers:
+  - "<the specific thing that makes them close the tab>"
+  - "<...>"
+
+vocabulary: ["<their words>", "<not yours>"]
+resents: ["<vendor words they visibly dislike>"]
+
+decides: <recommends | approves | neither, and to whom>
+
+evidence:                    # 3 verbatim quotes from research.md, with URLs
+  - quote: "<verbatim from a real forum, review, or thread>"
+    source: https://
+  - quote: "<...>"
+    source: https://
+  - quote: "<...>"
+    source: https://
+---
+
+<150 to 250 words, first person, present tense.
+
+What were you doing in the ten minutes before you opened this. What are you actually afraid of at
+work right now. What would make you send this to someone else, and who. What makes you stop reading
+mid-sentence. What have you read on this topic already, and what did you think of it.
+
+Concrete and particular. No demographics for their own sake, no "passionate about innovation". If
+this paragraph could describe two different people, it is not finished.>

@@ -1,0 +1,303 @@
+#!/usr/bin/env python3
+"""Aggregate a content-review round, run the validity checks, and apply the gate.
+
+The point of doing this in code rather than by inspection: the gate must be applied the same way
+every round, thresholds must come from a file that was frozen before scoring started, and a
+threshold cannot be quietly relaxed to manufacture a pass.
+
+Usage:
+    python3 score.py <workspace> --round N [--variant candidate]
+
+Expects:
+    <workspace>/config.json
+    <workspace>/rounds/round-N/scores/<persona-id>.json
+
+Writes:
+    <workspace>/rounds/round-N/scorecard.md
+    <workspace>/rounds/round-N/summary.json
+
+Exit codes: 0 gate passed, 1 gate failed, 2 input or validity error that must be fixed first.
+"""
+
+import argparse
+import json
+import statistics
+import sys
+from pathlib import Path
+
+MAX_SCORE = 10
+MIN_SCORE = 1
+
+
+def die(msg):
+    print(f"ERROR: {msg}", file=sys.stderr)
+    sys.exit(2)
+
+
+def load_json(path):
+    try:
+        return json.loads(path.read_text())
+    except FileNotFoundError:
+        die(f"missing file: {path}")
+    except json.JSONDecodeError as exc:
+        die(f"invalid JSON in {path}: {exc}")
+
+
+def effective(raw, reverse):
+    """Reverse-keyed items are stored as raw agreement with a negative statement."""
+    return (MAX_SCORE + MIN_SCORE) - raw if reverse else raw
+
+
+def load_round(workspace, rnd, cfg):
+    """Return {variant: {persona_id: {qid: raw_score}}} plus the raw submissions."""
+    score_dir = workspace / "rounds" / f"round-{rnd}" / "scores"
+    if not score_dir.is_dir():
+        die(f"no scores directory at {score_dir}")
+
+    known_personas = {p["id"] for p in cfg["personas"]}
+    known_questions = {q["id"] for q in cfg["questions"]}
+
+    variants, submissions = {}, []
+    for path in sorted(score_dir.glob("*.json")):
+        doc = load_json(path)
+        pid = doc.get("persona_id")
+        variant = doc.get("variant", "candidate")
+        if pid not in known_personas:
+            die(f"{path.name}: persona_id '{pid}' is not in config.json")
+
+        by_q = {}
+        for item in doc.get("scores", []):
+            qid = item.get("q")
+            if qid not in known_questions:
+                die(f"{path.name}: question '{qid}' is not in config.json")
+            raw = item.get("score")
+            if not isinstance(raw, int) or not MIN_SCORE <= raw <= MAX_SCORE:
+                die(f"{path.name}: {qid} score must be an integer {MIN_SCORE}-{MAX_SCORE}, got {raw!r}")
+            by_q[qid] = raw
+
+        missing = known_questions - set(by_q)
+        if missing:
+            die(f"{path.name}: missing scores for {sorted(missing)}")
+
+        variants.setdefault(variant, {})[pid] = by_q
+        submissions.append((path.name, doc))
+
+    if not variants:
+        die(f"no score files found in {score_dir}")
+    return variants, submissions
+
+
+def check_evidence(submissions):
+    """Scores of 9-10 need a quote; scores of 7 and below need a specific fix."""
+    problems = []
+    for name, doc in submissions:
+        for item in doc.get("scores", []):
+            qid, raw = item.get("q"), item.get("score")
+            if raw >= 9 and not (item.get("evidence") or "").strip():
+                problems.append(f"{name}: {qid} scored {raw} with no verbatim evidence")
+            if raw <= 7 and not (item.get("fix") or "").strip():
+                problems.append(f"{name}: {qid} scored {raw} with no specific fix")
+    return problems
+
+
+def aggregate(scored, cfg):
+    """Compute persona means, the weighted mean, and per-question means over scored personas."""
+    reverse = {q["id"]: bool(q.get("reverse")) for q in cfg["questions"]}
+    qids = [q["id"] for q in cfg["questions"]]
+    weights = {p["id"]: float(p["weight"]) for p in cfg["personas"]}
+
+    persona_mean, persona_stdev, eff = {}, {}, {}
+    for pid, by_q in scored.items():
+        vals = [effective(by_q[q], reverse[q]) for q in qids]
+        eff[pid] = dict(zip(qids, vals))
+        persona_mean[pid] = statistics.fmean(vals)
+        persona_stdev[pid] = statistics.pstdev(vals) if len(vals) > 1 else 0.0
+
+    targets = [pid for pid in scored if weights.get(pid, 0) > 0]
+    total_w = sum(weights[pid] for pid in targets)
+    if total_w <= 0:
+        die("no scored personas with weight > 0 in this variant")
+    if abs(total_w - 1.0) > 0.01:
+        print(f"WARNING: weights of present personas sum to {total_w:.3f}, normalizing", file=sys.stderr)
+
+    weighted_mean = sum(weights[pid] * persona_mean[pid] for pid in targets) / total_w
+    question_mean = {
+        q: sum(weights[pid] * eff[pid][q] for pid in targets) / total_w for q in qids
+    }
+    return {
+        "persona_mean": persona_mean,
+        "persona_stdev": persona_stdev,
+        "weighted_mean": weighted_mean,
+        "question_mean": question_mean,
+        "targets": targets,
+        "effective": eff,
+    }
+
+
+def check_straightlining(scored, cfg):
+    """A rater who agrees with a positive claim and its negation is pattern-filling."""
+    rev = [q["id"] for q in cfg["questions"] if q.get("reverse")]
+    pos = [q["id"] for q in cfg["questions"] if not q.get("reverse")]
+    if not rev:
+        return ["no reverse-keyed item in the instrument; straight-lining cannot be detected"]
+    flags = []
+    for pid, by_q in scored.items():
+        rev_raw = statistics.fmean([by_q[q] for q in rev])
+        pos_raw = statistics.fmean([by_q[q] for q in pos])
+        if rev_raw >= 7 and pos_raw >= 8:
+            flags.append(
+                f"{pid}: agreed with the reverse-keyed item (raw {rev_raw:.1f}) while rating "
+                f"positive items {pos_raw:.1f}; round is unreliable"
+            )
+    return flags
+
+
+def previous_means(workspace, rnd):
+    means = []
+    for prior in range(rnd):
+        path = workspace / "rounds" / f"round-{prior}" / "summary.json"
+        if path.is_file():
+            means.append((prior, json.loads(path.read_text()).get("weighted_mean")))
+    return [(r, m) for r, m in means if isinstance(m, (int, float))]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("workspace")
+    ap.add_argument("--round", type=int, required=True)
+    ap.add_argument("--variant", default="candidate")
+    args = ap.parse_args()
+
+    workspace = Path(args.workspace)
+    cfg = load_json(workspace / "config.json")
+    th = cfg["thresholds"]
+
+    variants, submissions = load_round(workspace, args.round, cfg)
+    if args.variant not in variants:
+        die(f"variant '{args.variant}' not found; present: {sorted(variants)}")
+
+    agg = aggregate(variants[args.variant], cfg)
+    blockers, warnings = [], []
+
+    # --- validity checks -------------------------------------------------
+    ev = check_evidence([(n, d) for n, d in submissions if d.get("variant", "candidate") == args.variant])
+    blockers.extend(ev)
+    blockers.extend(check_straightlining(variants[args.variant], cfg))
+
+    for pid in agg["targets"]:
+        if agg["persona_stdev"][pid] < th["persona_stdev_floor"]:
+            warnings.append(
+                f"{pid}: stdev {agg['persona_stdev'][pid]:.2f} below {th['persona_stdev_floor']}; "
+                "flat scores across 20 dimensions is not a judgment"
+            )
+
+    decoy_gap = None
+    if args.round == 0 and "decoy" in variants:
+        decoy_gap = agg["weighted_mean"] - aggregate(variants["decoy"], cfg)["weighted_mean"]
+        if decoy_gap < th["decoy_gap"]:
+            blockers.append(
+                f"discrimination failed: candidate beats decoy by only {decoy_gap:.2f} "
+                f"(need {th['decoy_gap']}). The panel cannot tell good from bad; recalibrate."
+            )
+    elif args.round == 0:
+        warnings.append("no decoy variant scored in round 0; the panel is uncalibrated")
+
+    control_gap = None
+    controls = [p["id"] for p in cfg["personas"] if p["weight"] == 0 and p["id"] in variants[args.variant]]
+    if controls:
+        control_mean = statistics.fmean([agg["persona_mean"][c] for c in controls])
+        control_gap = agg["weighted_mean"] - control_mean
+        if control_gap < th["control_gap"]:
+            warnings.append(
+                f"discriminant check: non-target control is only {control_gap:.2f} below the target "
+                f"mean (need {th['control_gap']}). The content reads as generic, not sharp."
+            )
+
+    # --- gate ------------------------------------------------------------
+    worst_persona = min(agg["targets"], key=lambda p: agg["persona_mean"][p])
+    worst_q = min(agg["question_mean"], key=agg["question_mean"].get)
+    action_id = th.get("action_intent_id", "C12")
+    gate = [
+        ("weighted mean", agg["weighted_mean"], th["weighted_mean"]),
+        (f"lowest persona ({worst_persona})", agg["persona_mean"][worst_persona], th["persona_floor"]),
+        (f"lowest question ({worst_q})", agg["question_mean"][worst_q], th["question_floor"]),
+        (f"action intent ({action_id})", agg["question_mean"][action_id], th["action_intent_floor"]),
+    ]
+    gate_rows = [(label, val, req, val >= req) for label, val, req in gate]
+    passed = all(ok for _, _, _, ok in gate_rows) and not blockers
+
+    # --- trajectory ------------------------------------------------------
+    history = previous_means(workspace, args.round) + [(args.round, agg["weighted_mean"])]
+    deltas = [b - a for (_, a), (_, b) in zip(history, history[1:])]
+    plateau = len(deltas) >= 2 and all(d < th["plateau_delta"] for d in deltas[-2:])
+
+    # --- output ----------------------------------------------------------
+    out = workspace / "rounds" / f"round-{args.round}"
+    lines = [
+        f"# Scorecard: round {args.round} ({args.variant})",
+        "",
+        f"**Weighted mean: {agg['weighted_mean']:.2f}** / {th['weighted_mean']} required",
+        f"**Gate: {'PASS' if passed else 'FAIL'}**",
+        "",
+        "## Gate",
+        "",
+        "| Criterion | Value | Required | |",
+        "|---|---|---|---|",
+    ]
+    lines += [f"| {l} | {v:.2f} | {r} | {'pass' if ok else 'FAIL'} |" for l, v, r, ok in gate_rows]
+
+    lines += ["", "## Personas", "", "| Persona | Weight | Mean | Stdev |", "|---|---|---|---|"]
+    wmap = {p["id"]: p["weight"] for p in cfg["personas"]}
+    for pid in sorted(agg["persona_mean"], key=lambda p: agg["persona_mean"][p]):
+        lines.append(
+            f"| {pid}{' (control)' if wmap[pid] == 0 else ''} | {wmap[pid]:.2f} | "
+            f"{agg['persona_mean'][pid]:.2f} | {agg['persona_stdev'][pid]:.2f} |"
+        )
+
+    lines += ["", "## Questions, weakest first", "", "| Q | Mean |", "|---|---|"]
+    for q, m in sorted(agg["question_mean"].items(), key=lambda kv: kv[1])[:20]:
+        lines.append(f"| {q} | {m:.2f} |")
+
+    lines += ["", "## Validity"]
+    if decoy_gap is not None:
+        lines.append(f"- Discrimination (candidate minus decoy): **{decoy_gap:.2f}**, need {th['decoy_gap']}")
+    if control_gap is not None:
+        lines.append(f"- Discriminant (target minus control): **{control_gap:.2f}**, need {th['control_gap']}")
+    lines += [f"- BLOCKER: {b}" for b in blockers] if blockers else ["- No blockers"]
+    lines += [f"- warning: {w}" for w in warnings]
+
+    if len(history) > 1:
+        lines += ["", "## Trajectory", ""]
+        lines += [f"- round {r}: {m:.2f}" for r, m in history]
+        if plateau:
+            lines.append(
+                f"- **Plateau**: under +{th['plateau_delta']} for two consecutive rounds. "
+                "Stop and report surviving objections."
+            )
+    if args.round >= th["max_rounds"] and not passed:
+        lines.append(f"- **Round limit {th['max_rounds']} reached without a pass.** Deliver the best round and name the blockers.")
+
+    (out / "scorecard.md").write_text("\n".join(lines) + "\n")
+    (out / "summary.json").write_text(json.dumps({
+        "round": args.round,
+        "variant": args.variant,
+        "weighted_mean": round(agg["weighted_mean"], 4),
+        "persona_mean": {k: round(v, 4) for k, v in agg["persona_mean"].items()},
+        "question_mean": {k: round(v, 4) for k, v in agg["question_mean"].items()},
+        "decoy_gap": None if decoy_gap is None else round(decoy_gap, 4),
+        "control_gap": None if control_gap is None else round(control_gap, 4),
+        "blockers": blockers,
+        "warnings": warnings,
+        "plateau": plateau,
+        "passed": passed,
+    }, indent=2) + "\n")
+
+    print("\n".join(lines))
+    if blockers:
+        print("\nValidity blockers must be resolved before this round counts.", file=sys.stderr)
+        sys.exit(2)
+    sys.exit(0 if passed else 1)
+
+
+if __name__ == "__main__":
+    main()
