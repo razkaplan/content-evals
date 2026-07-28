@@ -8,7 +8,7 @@
 | Criterion | Value | Required | |
 |---|---|---|---|
 | weighted mean | 8.12 | 9.0 | FAIL |
-| lowest persona (buyer-head-of-content) | 7.75 | 8.5 | FAIL |
+| lowest persona vs its floor (buyer-head-of-content, primary) | 7.75 | 8.5 | FAIL |
 | lowest question (T4) | 6.97 | 8.0 | FAIL |
 | action intent (C12) | 8.20 | 9.0 | FAIL |
 

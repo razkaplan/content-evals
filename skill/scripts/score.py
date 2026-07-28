@@ -152,6 +152,54 @@ def check_straightlining(scored, cfg):
     return flags
 
 
+def detect_tension(workspace, rnd, cfg, current, noise):
+    """Find items that swing up then down (or down then up) across rounds, and name the personas
+    pulling in each direction.
+
+    An oscillating item is the signature of two personas with opposing needs under a fixed
+    constraint. No rewrite resolves it: satisfying one reader costs the other, round after round.
+    The output is a structural finding, not a fix list.
+    """
+    hist = []
+    for prior in range(rnd):
+        path = workspace / "rounds" / f"round-{prior}" / "summary.json"
+        if path.is_file():
+            hist.append(json.loads(path.read_text()))
+    if len(hist) < 2:
+        return []
+    hist.append({"question_mean": current["question_mean"],
+                 "persona_question": current["effective"]})
+
+    threshold = max(3 * noise, 0.3) if noise else 0.3
+    findings = []
+    for q in current["question_mean"]:
+        series = [h["question_mean"].get(q) for h in hist]
+        if any(v is None for v in series):
+            continue
+        deltas = [b - a for a, b in zip(series, series[1:])]
+        flips = [(i, deltas[i], deltas[i + 1]) for i in range(len(deltas) - 1)
+                 if deltas[i] * deltas[i + 1] < 0
+                 and abs(deltas[i]) > threshold and abs(deltas[i + 1]) > threshold]
+        if not flips:
+            continue
+        i, d1, d2 = flips[0]
+        # Who moved in each direction over the swing that went up?
+        up_leg = i if d1 > 0 else i + 1
+        movers = {}
+        for pid in current["effective"]:
+            a = hist[up_leg].get("persona_question", {}).get(pid, {}).get(q)
+            b = hist[up_leg + 1].get("persona_question", {}).get(pid, {}).get(q)
+            if a is not None and b is not None:
+                movers[pid] = b - a
+        gained = sorted([p for p, d in movers.items() if d > 0.5], key=lambda p: -movers[p])
+        lost = sorted([p for p, d in movers.items() if d < -0.5], key=lambda p: movers[p])
+        findings.append({
+            "q": q, "series": [round(v, 2) for v in series],
+            "gained": gained, "lost": lost,
+        })
+    return findings
+
+
 def previous_means(workspace, rnd):
     means = []
     for prior in range(rnd):
@@ -230,12 +278,19 @@ def main():
             )
 
     # --- gate ------------------------------------------------------------
-    worst_persona = min(agg["targets"], key=lambda p: agg["persona_mean"][p])
+    # Tiered floors. Tier is assigned at lock time from whether a persona's next_step IS the goal
+    # behavior, and frozen. A persona is never demoted after its scores are seen.
+    tiers = {p["id"]: p.get("tier", "primary") for p in cfg["personas"]}
+    floor_for = {"primary": th["persona_floor"], "secondary": th.get("secondary_floor", 7.5)}
+    breaches = [(p, agg["persona_mean"][p], floor_for[tiers[p]])
+                for p in agg["targets"] if agg["persona_mean"][p] < floor_for[tiers[p]]]
+    worst_persona = min(agg["targets"], key=lambda p: agg["persona_mean"][p] - floor_for[tiers[p]])
     worst_q = min(agg["question_mean"], key=agg["question_mean"].get)
     action_id = th.get("action_intent_id", "C12")
     gate = [
         ("weighted mean", agg["weighted_mean"], th["weighted_mean"]),
-        (f"lowest persona ({worst_persona})", agg["persona_mean"][worst_persona], th["persona_floor"]),
+        (f"lowest persona vs its floor ({worst_persona}, {tiers[worst_persona]})",
+         agg["persona_mean"][worst_persona], floor_for[tiers[worst_persona]]),
         (f"lowest question ({worst_q})", agg["question_mean"][worst_q], th["question_floor"]),
         (f"action intent ({action_id})", agg["question_mean"][action_id], th["action_intent_floor"]),
     ]
@@ -256,6 +311,20 @@ def main():
             f"REGRESSION: round {args.round} ({agg['weighted_mean']:.2f}) scores below round "
             f"{best_round} ({best_mean:.2f}). Roll back to round {best_round}'s draft and apply a "
             "different set of fixes. Do not build the next rewrite on this one."
+        )
+
+    # Structural tension: opposing readers under a fixed constraint. No rewrite resolves it.
+    noise = None
+    r0 = workspace / "rounds" / "round-0" / "summary.json"
+    if r0.is_file():
+        noise = json.loads(r0.read_text()).get("repeat_gap")
+    tension = detect_tension(workspace, args.round, cfg, agg, noise)
+    if len(tension) >= 3:
+        warnings.append(
+            f"STRUCTURAL TENSION: {len(tension)} items oscillate across rounds "
+            "(fixing one costs another, repeatedly). This is not a rewrite problem. Stop the loop "
+            "and choose: widen the length budget, split the artifact so each audience gets its own "
+            "piece scored by its own panel, or narrow the panel to the readers the goal targets."
         )
 
     # --- output ----------------------------------------------------------
@@ -284,6 +353,16 @@ def main():
     lines += ["", "## Questions, weakest first", "", "| Q | Mean |", "|---|---|"]
     for q, m in sorted(agg["question_mean"].items(), key=lambda kv: kv[1])[:20]:
         lines.append(f"| {q} | {m:.2f} |")
+
+    if tension:
+        lines += ["", "## Structural tension", "",
+                  "| Item | Across rounds | Rose for | Fell for |", "|---|---|---|---|"]
+        for f in tension:
+            lines.append(f"| {f['q']} | {' -> '.join(str(v) for v in f['series'])} | "
+                         f"{', '.join(f['gained']) or 'nobody'} | {', '.join(f['lost']) or 'nobody'} |")
+        lines.append("")
+        lines.append("Items that swing and swing back mean two readers want opposite things. "
+                     "Rewriting trades one for the other; it does not converge.")
 
     lines += ["", "## Validity"]
     if decoy_gap is not None:
@@ -314,6 +393,7 @@ def main():
         "weighted_mean": round(agg["weighted_mean"], 4),
         "persona_mean": {k: round(v, 4) for k, v in agg["persona_mean"].items()},
         "question_mean": {k: round(v, 4) for k, v in agg["question_mean"].items()},
+        "persona_question": {p: dict(qs) for p, qs in agg["effective"].items()},
         "decoy_gap": None if decoy_gap is None else round(decoy_gap, 4),
         "repeat_gap": None if repeat_gap is None else round(repeat_gap, 4),
         "regressed": regressed,
@@ -322,6 +402,7 @@ def main():
         "blockers": blockers,
         "warnings": warnings,
         "plateau": plateau,
+        "tension": tension,
         "passed": passed,
     }, indent=2) + "\n")
 

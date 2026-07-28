@@ -19,43 +19,50 @@
       "id": "skeptic-ux-researcher",
       "slot": "skeptic",
       "weight": 0.18,
-      "grounded": true
+      "grounded": true,
+      "tier": "secondary"
     },
     {
       "id": "novice-content-marketer",
       "slot": "novice",
       "weight": 0.15,
-      "grounded": true
+      "grounded": true,
+      "tier": "primary"
     },
     {
       "id": "expert-ml-engineer",
       "slot": "expert",
       "weight": 0.2,
-      "grounded": true
+      "grounded": true,
+      "tier": "secondary"
     },
     {
       "id": "buyer-head-of-content",
       "slot": "buyer",
       "weight": 0.1,
-      "grounded": true
+      "grounded": true,
+      "tier": "primary"
     },
     {
       "id": "skimmer-technical-founder",
       "slot": "skimmer",
       "weight": 0.17,
-      "grounded": true
+      "grounded": true,
+      "tier": "primary"
     },
     {
       "id": "modal-gtm-engineer",
       "slot": "archetype",
       "weight": 0.2,
-      "grounded": true
+      "grounded": true,
+      "tier": "secondary"
     },
     {
       "id": "control-enterprise-hr-director",
       "slot": "control",
       "weight": 0.0,
-      "grounded": true
+      "grounded": true,
+      "tier": "control"
     }
   ],
   "questions": [
@@ -176,7 +183,8 @@
       "C2",
       "C12"
     ],
-    "repeat_max": 0.5
+    "repeat_max": 0.5,
+    "secondary_floor": 7.5
   },
   "note": "Run 2. C12 rewritten to read each persona's next_step. Run 1 voided by that change."
 }

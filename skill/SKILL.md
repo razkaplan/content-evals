@@ -107,6 +107,48 @@ Follow the schema and the mandatory coverage matrix in `references/persona-desig
 Show the panel to the user before scoring. This is the one point where a human correction is worth
 far more than another round of compute.
 
+### 3b. Pre-flight: is the gate reachable at all
+
+Two checks, both free, both run before anything is scored. Skipping them is how a loop spends five
+rounds discovering that no draft could have passed.
+
+**Reachability.** For each persona, write its `next_step` and ask whether a perfect version of this
+content could plausibly earn it a 9 on C12. If it could not, that persona caps the gate
+arithmetically. Fix it here: change the persona, change the goal, or move the persona to secondary.
+
+**Tension.** For each persona, write one line: *what does this reader want more of?* Then look for
+pairs whose answers are mutually exclusive under the length ceiling. The expert wants more mechanism;
+the skimmer wants less of everything. The novice wants the concept explained; the practitioner wants
+it assumed. Under a fixed word budget those are zero-sum, and a single artifact cannot clear a hard
+floor for both.
+
+When a tension is real, decide **now**, not at round 4:
+
+1. **Widen the length budget** and give each reader their own section.
+2. **Split the artifact.** Two pieces, two panels, two scorecards. This is usually the right answer
+   and the one authors resist.
+3. **Tier the panel** (below), so the readers the goal targets carry the hard floor and the coverage
+   readers carry a lower one.
+
+If you skip this, `score.py` will find the tension empirically after three rounds by detecting items
+that swing and swing back. That works, and it costs about 1.2M tokens more than asking the question
+up front.
+
+### 3c. Tier the panel
+
+Every persona is scored, weighted, and reported. Not every persona is a target.
+
+- **Primary**: its `next_step` *is* the goal behavior. Carries the full `persona_floor` (8.5).
+- **Secondary**: on the panel for coverage, to catch a failure mode, but its next step is something
+  else. Carries `secondary_floor` (7.5).
+
+Set `tier` in `config.json` at lock time and freeze it. **A persona is never demoted after its
+scores are seen.** That is the difference between a principled tier and moving the line, and it is
+the single rule that keeps this from becoming a way to launder a failing round.
+
+If the highest-weight persona lands in secondary, stop: the goal does not match the modal reader,
+and no amount of rewriting fixes a goal aimed at the wrong action.
+
 ### 4. Lock the instrument
 
 20 questions: the 12 core items in `references/core-instrument.md` verbatim, plus 8 written for
@@ -177,7 +219,7 @@ gate verdict.
 All four must hold, plus all validity checks from section 5:
 
 - Weighted mean across the 6 scored personas **>= 9.0**, and this round is not a regression
-- Every individual persona's mean **>= 8.5**
+- Every persona's mean at or above **its tier floor** (primary 8.5, secondary 7.5)
 - No single question's mean **< 8.0**
 - Core item C12, action intent, **>= 9.0**
 

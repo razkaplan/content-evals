@@ -8,7 +8,7 @@
 | Criterion | Value | Required | |
 |---|---|---|---|
 | weighted mean | 8.19 | 9.0 | FAIL |
-| lowest persona (novice-content-marketer) | 7.75 | 8.5 | FAIL |
+| lowest persona vs its floor (novice-content-marketer, primary) | 7.75 | 8.5 | FAIL |
 | lowest question (C6) | 7.43 | 8.0 | FAIL |
 | action intent (C12) | 8.15 | 9.0 | FAIL |
 

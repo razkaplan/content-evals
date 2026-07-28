@@ -4,6 +4,7 @@
 id: <kebab-case-stable-id>
 slot: <skeptic | novice | expert | buyer | skimmer | archetype | control>
 weight: 0.00                 # scored personas sum to 1.0; control is 0.00
+tier: primary | secondary    # primary = next_step IS the goal behavior. Frozen at lock time.
 grounded: true               # false if it lacks 3 sourced quotes
 
 role: <job title, company type and size>

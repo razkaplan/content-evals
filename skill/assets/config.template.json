@@ -21,43 +21,50 @@
       "id": "skeptic-platform-lead",
       "slot": "skeptic",
       "weight": 0.2,
-      "grounded": true
+      "grounded": true,
+      "tier": "secondary"
     },
     {
       "id": "novice-analyst",
       "slot": "novice",
       "weight": 0.1,
-      "grounded": true
+      "grounded": true,
+      "tier": "primary"
     },
     {
       "id": "expert-sre",
       "slot": "expert",
       "weight": 0.15,
-      "grounded": true
+      "grounded": true,
+      "tier": "secondary"
     },
     {
       "id": "buyer-vp-eng",
       "slot": "buyer",
       "weight": 0.05,
-      "grounded": true
+      "grounded": true,
+      "tier": "secondary"
     },
     {
       "id": "skimmer-founder",
       "slot": "skimmer",
       "weight": 0.25,
-      "grounded": true
+      "grounded": true,
+      "tier": "primary"
     },
     {
       "id": "modal-data-engineer",
       "slot": "archetype",
       "weight": 0.25,
-      "grounded": true
+      "grounded": true,
+      "tier": "primary"
     },
     {
       "id": "control-hr-manager",
       "slot": "control",
       "weight": 0.0,
-      "grounded": true
+      "grounded": true,
+      "tier": "control"
     }
   ],
   "questions": [
@@ -178,6 +185,7 @@
       "C2",
       "C12"
     ],
-    "repeat_max": 0.5
+    "repeat_max": 0.5,
+    "secondary_floor": 7.5
   }
 }

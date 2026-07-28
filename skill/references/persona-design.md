@@ -155,6 +155,29 @@ Then 150 to 250 words of narrative in first person: what they were doing right b
 this, what they are afraid of, what would make them share it, what makes them stop reading. Concrete
 and particular. No demographics for their own sake.
 
+## The tension matrix
+
+The coverage matrix deliberately seats readers with opposing needs: the expert wants more mechanism,
+the skimmer wants less of everything. That is what makes the panel useful and what makes a single
+hard floor across all six impossible at a fixed length. Surface it before scoring.
+
+Write one line per persona: **what does this reader want more of?**
+
+| Persona | Wants more | Wants less |
+|---|---|---|
+| expert | mechanism, tradeoffs, numbers | framing, definitions |
+| skimmer | the point, up front | everything else |
+| novice | concepts explained, terms defined | jargon, assumed context |
+| buyer | cost, operator, decision | mechanism |
+
+Any pair whose "more" is another's "less" is a tension. Under a length ceiling it is zero-sum, and
+rewriting will trade one against the other round after round without converging. Observed on a real
+run: five of twenty items swung up and then back down across three rounds while the panel mean
+drifted down, with a measured noise floor of 0.05, so the swings were real.
+
+Resolve it before round 0 by widening the budget, splitting the artifact into pieces with their own
+panels, or tiering the panel. Do not resolve it by rewriting.
+
 ## The control persona
 
 Someone plausibly adjacent but explicitly **not** in the target audience: wrong function, wrong

@@ -48,3 +48,35 @@ Options, none of which the loop can take on its own:
 1. Raise the word ceiling and give each audience its own section.
 2. Split into a short post plus a technical appendix, and score them as separate artifacts.
 3. Accept 8.19 and ship, which is what the draft currently says it does.
+
+## Structural fixes to the skill
+
+The oscillation was not a property of this blog post. It was a contradiction in the skill: the
+coverage matrix seats an expert and a time-poor skimmer on the same panel, then applies one hard
+floor to every persona at a fixed word ceiling. Those readers want opposite things. Four changes:
+
+1. **Pre-flight tension check** (SKILL.md 3b). For each persona, write what it wants more of. Any
+   pair whose "more" is another's "less" is zero-sum under the length ceiling. Decide before round 0:
+   widen the budget, split the artifact, or tier the panel.
+2. **Automatic tension detection** (`score.py`). Flags items whose round-to-round deltas change sign
+   by more than 3x the measured noise floor, and names which personas gained and which lost on each
+   swing. On this run it reproduces the hand analysis exactly: C1, C11, T3, T4, T6.
+3. **Tiered persona floors.** Primary personas, whose `next_step` is the goal behavior, keep the 8.5
+   floor. Secondary personas, present for coverage, carry 7.5. Tier is set at lock time and frozen;
+   a persona is never demoted after its scores are seen.
+4. **Stop signal when the modal reader is secondary.** If the highest-weight persona's next step is
+   not the goal behavior, the goal is aimed at the wrong action and no rewrite fixes it.
+
+### Applying the tiers to this panel exposed the deeper problem
+
+Primary: novice, skimmer, buyer. Secondary: modal, expert, skeptic.
+
+Tiering did **not** rescue the score. All three primaries still fail their floor (novice 7.75,
+buyer 8.00, skimmer 8.35 against 8.5), which is the evidence that a tier is not a way to launder a
+failing round.
+
+More importantly, `modal-gtm-engineer` is the joint-highest weight at 0.20 and lands in secondary.
+His next step is "rebuilds the mechanism himself and posts it in his Slack", not "installs the
+skill". **The goal was aimed at the wrong action for this audience.** The modal reader of this blog
+borrows ideas; he does not adopt tools. Every round was optimizing for an install that the largest
+group of readers was never going to perform.

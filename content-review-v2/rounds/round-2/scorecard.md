@@ -8,7 +8,7 @@
 | Criterion | Value | Required | |
 |---|---|---|---|
 | weighted mean | 8.01 | 9.0 | FAIL |
-| lowest persona (novice-content-marketer) | 7.65 | 8.5 | FAIL |
+| lowest persona vs its floor (novice-content-marketer, primary) | 7.65 | 8.5 | FAIL |
 | lowest question (C9) | 7.17 | 8.0 | FAIL |
 | action intent (C12) | 8.13 | 9.0 | FAIL |
 
@@ -49,10 +49,23 @@
 | C3 | 9.05 |
 | C10 | 9.65 |
 
+## Structural tension
+
+| Item | Across rounds | Rose for | Fell for |
+|---|---|---|---|
+| C1 | 7.47 -> 7.99 -> 7.47 | modal-gtm-engineer, novice-content-marketer, skimmer-technical-founder | control-enterprise-hr-director |
+| C11 | 8.0 -> 8.4 -> 8.0 | expert-ml-engineer, modal-gtm-engineer | nobody |
+| T3 | 8.55 -> 7.9 -> 8.38 | modal-gtm-engineer, skeptic-ux-researcher | buyer-head-of-content |
+| T4 | 7.9 -> 6.97 -> 8.02 | modal-gtm-engineer, buyer-head-of-content, control-enterprise-hr-director, expert-ml-engineer, novice-content-marketer | nobody |
+| T6 | 8.01 -> 8.55 -> 7.93 | modal-gtm-engineer, control-enterprise-hr-director, novice-content-marketer, skimmer-technical-founder | skeptic-ux-researcher |
+
+Items that swing and swing back mean two readers want opposite things. Rewriting trades one for the other; it does not converge.
+
 ## Validity
 - Discriminant on ['C2', 'C12'] (target minus control): **2.83**, need 1.5
 - No blockers
 - warning: REGRESSION: round 2 (8.01) scores below round 0 (8.19). Roll back to round 0's draft and apply a different set of fixes. Do not build the next rewrite on this one.
+- warning: STRUCTURAL TENSION: 5 items oscillate across rounds (fixing one costs another, repeatedly). This is not a rewrite problem. Stop the loop and choose: widen the length budget, split the artifact so each audience gets its own piece scored by its own panel, or narrow the panel to the readers the goal targets.
 
 ## Trajectory
 
