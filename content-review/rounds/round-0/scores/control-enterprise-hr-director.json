@@ -1,0 +1,128 @@
+{
+  "persona_id": "control-enterprise-hr-director",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 3,
+      "evidence": "",
+      "fix": "Say in the first two sentences who this is for: someone who publishes marketing content and has Claude Code on their machine. I write policy updates and all-hands emails and there is nothing here I could use on Monday."
+    },
+    {
+      "q": "C3",
+      "score": 7,
+      "evidence": "",
+      "fix": "The comment at the bottom admits no real piece has been run through this yet, which makes the one number in the post ('cleared 9.19 overall and failed on action intent at 8.45') an unsourced anecdote. Name the actual draft, give the score by round, and say which persona said what."
+    },
+    {
+      "q": "C4",
+      "score": 6,
+      "evidence": "",
+      "fix": "State how many drafts this has been run on and over what period. Right now the only support for 'it fails more often than I expected on the first pass' is the author's memory."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "Move the 'What it does not do' section and the prerequisites up to the top. I spent most of my sixty seconds on the five grader controls before finding out I need a terminal, which I do not have on my work laptop."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "The post says 'Content teams never made that move' and then instructs me to drop a folder in ~/.claude/skills/ and run python3 scripts/slopcheck.py. Pick one audience. If the reader is expected to use a command line, say so in the opening paragraph instead of in the last section."
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "A truthful 8.4 with three named blockers is more useful than a manufactured 9.1.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 7,
+      "evidence": "",
+      "fix": "Give the thing a name in the opening paragraph. It is called 'a Claude skill' throughout and the actual name, content-evals, only appears inside a GitHub link at the end, so I have nothing to say to a colleague except 'that post about fake readers'."
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "Offer a path that does not require installing anything. Publish the survey questions and the four gate thresholds as a copy-pasteable checklist so a reader without a terminal can use the method by hand."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "Before scoring anything for real, the panel scores two drafts: the author's, and a deliberately degraded copy of it. Same topic, same length, specifics stripped out, main point buried, claims generalized. The panel is never told either version exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 9,
+      "evidence": "A panel that cannot tell a good draft from a bad one cannot tell round three from round four, and every number it produces afterward is noise.",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 4,
+      "evidence": "",
+      "fix": "Put a cost line next to the 'about fifteen minutes' claim: dollars of API spend for one full run, typical number of rounds, and one sentence naming who operates it (the writer, or an engineer who sets it up once). Six personas times several rounds of separate subagents is clearly not free and the post never says what it costs."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 5,
+      "evidence": "",
+      "fix": "Cut the two-line bash block. It tells a non-installing reader nothing and it is the moment the piece stops reading as method and starts reading as a product page. Put the repo link in a single closing line instead of a 'Running it' section with setup instructions."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The method is genuinely thoughtful and the section on stopping the graders from getting nicer over time is the kind of thing I wish our engagement survey vendor worried about. But it is written for someone who publishes blog posts from a command line, and I do neither, so I read the whole thing knowing by the third paragraph that I would not be doing anything with it.",
+  "would_forward_to": "Nobody internally. I might mention the decoy idea, scoring a deliberately bad version to check your raters can tell the difference, to the consultant who runs our annual engagement survey, because that is a real problem in our world and I had not seen it framed that way.",
+  "variant": "candidate"
+}

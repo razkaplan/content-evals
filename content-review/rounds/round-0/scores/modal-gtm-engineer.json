@@ -1,0 +1,128 @@
+{
+  "persona_id": "modal-gtm-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 9,
+      "evidence": "It treats a draft the way an eval harness treats a model output: a fixed rubric, a panel of graders, a threshold, and a loop that runs until the draft clears the threshold or the loop admits it is stuck.",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 4,
+      "evidence": "",
+      "fix": "Delete the trailing 'TODO Raz: add one paragraph here with your own numbers once you have run this on a real piece' and replace it with the round-by-round score table from one actual run on a published post, including which round failed which floor. Right now the document tells me in its own words that it has never been run for real, which retroactively turns every design number in it into a guess."
+    },
+    {
+      "q": "C5",
+      "score": 10,
+      "evidence": "When the loop finally passes, it re-scores the original round-zero draft one more time, blind, with a fresh panel. If the original now scores a point higher than it did in round zero, the panel drifted upward and the pass does not count.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 9,
+      "evidence": "AI engineers stopped arguing about whether a model output was good sometime around 2024. They wrote a rubric, built a graded set, and put a number on it. Content teams never made that move.",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 5,
+      "evidence": "",
+      "fix": "My biggest doubt the whole way down was 'has this ever run on anything', and it is never answered. Add a short section after 'Floors, not averages' that shows one complete run: the round-zero decoy gap in points, the score trajectory across rounds, and the drift-audit delta at the end."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "A truthful 8.4 with three named blockers is more useful than a manufactured 9.1.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "An eval that always passes is not an eval. It is a compliance ritual with a number attached.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 5,
+      "evidence": "",
+      "fix": "I will lift the decoy check and build my own, but I will not install this. To flip that, show one before-and-after draft pair from a real run with the specific persona sentence that caused the change, so I can see the output quality before I spend a run on my own draft."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "Before scoring anything for real, the panel scores two drafts: the author's, and a deliberately degraded copy of it. Same topic, same length, specifics stripped out, main point buried, claims generalized.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "One persona who hated it gets averaged away by five who liked it. One dimension everybody failed disappears into nineteen they passed.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "It concedes the objection and then answers a different question, speed instead of validity. Run the panel and a real human review cycle on the same draft, and publish the list of findings each one produced, so I can see what the humans caught that the panel did not."
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 4,
+      "evidence": "",
+      "fix": "The only figure is 'about fifteen minutes'. State the token or dollar cost and the number of model calls for one full four-round run with seven personas and twenty questions, and say plainly whether a marketer without Claude Code can operate it or whether it needs an engineer every time. I cannot pitch this internally without both numbers."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "It mostly reads as methodology, but the one thing tilting it toward announcement is that 'Running it' hands me the repo, the install path and two commands while the only real-run evidence is still an unwritten TODO. Move the repo link below the completed run so the artifact arrives after the evidence, not before it."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. This does not predict conversion, and a 9.2 is not evidence that anyone will click anything.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The decoy round and the end-of-loop drift audit are the sharpest calibration ideas I have read in a content post this year, and I am going to build my own version of both this weekend whether or not I ever install the skill. What kills it for me is that the author left a note to himself at the bottom promising to add real numbers once he has actually run it, so I am reading a very good design document that admits it has not survived contact with a real draft.",
+  "would_forward_to": "The AI engineering Slack, framed as 'steal the decoy and drift checks', because the mechanisms transfer even unproven. Not the marketing Slack and not the newsletter until there is one published run with a trajectory and a cost, since my bar for those two is a mechanism plus evidence it survived reality and this only has the first half.",
+  "variant": "candidate"
+}

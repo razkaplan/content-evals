@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 9,
+      "evidence": "It treats a draft the way an eval harness treats a model output: a fixed rubric, a panel of graders, a threshold, and a loop that runs until the draft clears the threshold or the loop admits it is stuck.",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Every number in here is an internal threshold, not a measurement. Name the model doing the grading, the number of subagent calls one round costs, and the wall-clock and token count for a 1500-word draft."
+    },
+    {
+      "q": "C4",
+      "score": 5,
+      "evidence": "",
+      "fix": "The piece claims 'In testing, the most common outcome was a draft that cleared 9.19 overall and failed on action intent at 8.45' and then carries a TODO admitting no real piece has been run through it. Run it on this post, publish the round-by-round trajectory, and cite that instead of an unattributed 'in testing'."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "When the loop finally passes, it re-scores the original round-zero draft one more time, blind, with a fresh panel. If the original now scores a point higher than it did in round zero, the panel drifted upward and the pass does not count.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "The two things I needed in my first screen (the two shell commands and 'about fifteen minutes') are in the last two sections. Move the install block and the runtime figure directly under the third paragraph, before 'The naive version'."
+    },
+    {
+      "q": "C8",
+      "score": 9,
+      "evidence": "So slop gets handled the way a build handles style.",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "My live doubt is spend, not validity: seven personas times N rounds times isolated subagents is a lot of inference. Add one line with the dollar cost of a full four-round run and whether it uses my Claude subscription or my API key."
+    },
+    {
+      "q": "C10",
+      "score": 6,
+      "evidence": "",
+      "fix": "'In testing, the most common outcome was...' cannot coexist with a note saying no real piece has been run yet. Either say it was run on N synthetic drafts and label the 9.19/8.45 example as such, or delete that anecdote."
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 7,
+      "evidence": "",
+      "fix": "It never says the post itself went through the loop. Add the post's own final scores and the one persona objection it surfaced, so installing it is a decision about a thing that worked once rather than a design document."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "Before scoring anything for real, the panel scores two drafts: the author's, and a deliberately degraded copy of it. Same topic, same length, specifics stripped out, main point buried, claims generalized. The panel is never told either version exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "every individual persona at or above 8.5 ... no single question below 8.0 ... One persona who hated it gets averaged away by five who liked it. One dimension everybody failed disappears into nineteen they passed.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 5,
+      "evidence": "",
+      "fix": "'about fifteen minutes' is the only cost figure in the whole piece, and it is my first question. Say what one run costs in dollars and tokens, how many rounds is typical, and how much of that fifteen minutes I have to sit and watch versus walk away from."
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "The thresholds live in a config file that gets frozen before the first round, and lowering one to reach a pass voids the run.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 4,
+      "evidence": "",
+      "fix": "It mostly reads as method, but the repo is the only named implementation and the method has no name of its own. Give the technique a name I can say out loud without the repo, and add one line on what to do if I am not on Claude Code."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. This does not predict conversion, and a 9.2 is not evidence that anyone will click anything.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The decoy round is the single best idea I have read about LLM graders this year, and the frozen-config rule is the kind of thing I would put in CI, so I got the mechanism inside my forty-five seconds and that is rare. What kills it for me is that the author left a note admitting he has never run this on a real piece while the post quotes test scores, and nowhere does it tell me what a run costs, which are exactly the two things I needed before typing the install command.",
+  "would_forward_to": "My co-founder, with the decoy sentence pasted in and nothing else. He owns our docs and 'plant a deliberately degraded copy and check the graders can tell the difference' is a mechanism he can use tomorrow whether or not we ever install the repo. I would not forward the whole post to anyone until it has one real run in it.",
+  "variant": "candidate"
+}

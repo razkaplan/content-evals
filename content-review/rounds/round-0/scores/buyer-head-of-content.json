@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "State in the opening section whether this runs before the human review round and replaces one, or runs in addition to it. Right now I cannot tell if adopting this removes rounds from my cycle time or adds a step in front of them, which is the only question that decides adoption for me."
+    },
+    {
+      "q": "C3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Replace the phrase 'In testing' with the actual scope: how many drafts were run, the round-by-round score trajectory for one of them, and the wall-clock minutes a single run took. Every number in the piece is a threshold the author chose rather than a result the system produced."
+    },
+    {
+      "q": "C4",
+      "score": 5,
+      "evidence": "",
+      "fix": "Delete the leftover comment 'TODO Raz: add one paragraph here with your own numbers once you have run this on a real piece' and put the real numbers in before publishing. As written, the author's own note tells me the method has never been run on a real piece, which undercuts the 9.19 and 8.45 figures presented two sections earlier."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 5,
+      "evidence": "",
+      "fix": "The piece is addressed to people who already think in eval harnesses ('Same three problems an AI engineer would recognize immediately'). Add one short paragraph in the language a content lead actually uses: rounds of review, rework, cycle time per piece, and who on an eight-person team owns the run. Not one of those words appears anywhere in the document."
+    },
+    {
+      "q": "C9",
+      "score": 4,
+      "evidence": "",
+      "fix": "My biggest doubt while reading was 'my stakeholders will argue with the score.' Add a paragraph on how a failing dimension gets communicated in a review thread, for example whether the 8.45 action-intent failure is shown to reviewers as the scored line or translated into a plain-language note. The piece never acknowledges that the output has to survive a room of people who did not consent to being graded."
+    },
+    {
+      "q": "C10",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 3,
+      "evidence": "",
+      "fix": "The ask is 'Drop it in ~/.claude/skills/' followed by two python3 commands. Name the single role on a marketing team who owns the run and can operate it without an engineer, and say what a writer who will never open a terminal receives at the end of a run. My writers will not type 'python3 scripts/score.py content-review --round 0', so as written there is no next step I can take."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "Before scoring anything for real, the panel scores two drafts: the author's, and a deliberately degraded copy of it. Same topic, same length, specifics stripped out, main point buried, claims generalized. The panel is never told either version exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "One persona who hated it gets averaged away by five who liked it. One dimension everybody failed disappears into nineteen they passed. And content that readers admire but would not act on scores beautifully while achieving nothing.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "'Simulated readers are not readers' is asserted and then dropped. Add one sentence naming the decisions that still require talking to real customers, for example positioning claims and pricing objections, so I can point my CMO at a paragraph when she asks whether this lets us skip the interviews. As it stands I would have to answer that question from my own judgment rather than from the page."
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 4,
+      "evidence": "",
+      "fix": "'about fifteen minutes' is the only cost figure and it is ambiguous. Say whether those fifteen minutes are unattended machine time or my team's attention, what one run costs in API spend, and name the person who kicks it off. Six subagents plus a control plus reruns after every rewrite sounds like real money, and the document never mentions cost at all."
+    },
+    {
+      "q": "T6",
+      "score": 7,
+      "evidence": "",
+      "fix": "The mechanisms are convincing as design but nothing shows one actually failing a draft that a human would have passed. Report one concrete halt: the draft that lost to the decoy, its two scores, and what was wrong with it. 'it fails more often than I expected on the first pass' is the author's impression, not a result."
+    },
+    {
+      "q": "T7",
+      "score": 4,
+      "evidence": "",
+      "fix": "Most of the piece is genuine method, but 'I built a Claude skill', the repo link, the install line and the section titled 'Running it' pull it toward announcement, and the author's own unpublished TODO about adding numbers later reads like a launch that shipped ahead of its evidence. Move the install snippet to a footer and lead the closing section with the failure case instead of the GitHub URL."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The mechanism design is the sharpest thing I have read on this in a while, and the decoy check and the drift audit are ideas I would happily steal, but the piece never once tells me who on my team operates this or whether it removes a review round or adds one. Then it left a note in the file admitting the author has not run it on a real piece yet, which is where I stopped doing arithmetic and started doing risk assessment.",
+  "would_forward_to": "The one senior writer on my team who already lives in Claude Code, as a 'take a look at the decoy idea' FYI. Not my CMO and not the wider team: I cannot answer 'who runs it, what does a run cost, does it replace a round' from this document, and I have been burned recommending a tool whose caveats I had to find myself.",
+  "variant": "candidate"
+}

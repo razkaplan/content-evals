@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 5,
+      "evidence": "",
+      "fix": "Name the intended reader in the first two sentences. It says \"Content teams never made that move\" but then addresses an AI engineer, cites survey methodology, and ships a CLI. I spent 40 of my 180 seconds working out that this is for a content marketer publishing blog posts, not for anyone running participant research. Say that in the opening line so people like me can leave."
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 4,
+      "evidence": "",
+      "fix": "Report n and variance for the \"in testing\" claim. \"In testing, the most common outcome was a draft that cleared 9.19 overall and failed on action intent at 8.45\" asserts a modal result across an unstated number of runs, and then the TODO at the bottom admits no real piece has been run. Give the number of drafts, the number of runs per draft, and the spread when the identical unchanged draft is scored twice by fresh panels. Without that spread I have no reason to believe a 9.19 and an 8.45 are different numbers rather than the same number sampled twice."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move \"What it does not do\" to position two, directly after the intro, before \"The naive version\". I read caveats first and had to scroll past nine sections of design enthusiasm to find the one paragraph that told me what the thing is not. Placement at slot ten reads as defensive whether or not it was."
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "The decoy check is a construct-validity test and the piece never calls it that, while it does correctly name \"Discriminant validity\" for the control persona two sections later. Name the decoy check as a construct-validity check in that paragraph. It costs three words and it signals to a researcher reader that the author knows which validity he is testing at each step."
+    },
+    {
+      "q": "C9",
+      "score": 5,
+      "evidence": "",
+      "fix": "Address repeatability. My loudest doubt on a first read was not \"are simulated readers real\", it was \"does this instrument return the same answer twice\". Nothing in the piece touches test-retest or inter-rater reliability. Add one paragraph reporting what happens when the same draft, unchanged, is run through the gate twice, and state whether the pass/fail verdict flipped."
+    },
+    {
+      "q": "C10",
+      "score": 7,
+      "evidence": "",
+      "fix": "Reconcile or delete the \"In testing\" numbers. The published draft contains \"TODO Raz: add one paragraph here with your own numbers once you have run this on a real piece\", which tells me the 9.19/8.45 result did not come from a real piece. Either say explicitly that those figures come from synthetic dry runs on scratch drafts, or cut them until there is a real run to report."
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "An eval that always passes is not an eval. It is a compliance ritual with a number attached.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 3,
+      "evidence": "",
+      "fix": "Publish one complete run before asking for an install: the full per-round trajectory on a named real draft, plus the score spread across two identical runs of that same draft. I am currently defending a research budget against exactly this class of tool, and installing an unvalidated grader is a thing my VP would hear about within a week. The install ask arrives before any evidence the instrument is stable."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "Before scoring anything for real, the panel scores two drafts: the author's, and a deliberately degraded copy of it. Same topic, same length, specifics stripped out, main point buried, claims generalized. The panel is never told either version exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "One persona who hated it gets averaged away by five who liked it. One dimension everybody failed disappears into nineteen they passed. And content that readers admire but would not act on scores beautifully while achieving nothing.",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 6,
+      "evidence": "",
+      "fix": "Cut or substantiate \"catch, in about fifteen minutes, the failure modes that a real review cycle catches in a week\". That sentence sits directly after \"Simulated readers are not readers\" and takes the limit back: it claims equivalent catch-rate with a week of real review, with no comparison study behind it. Either drop the week comparison or run one draft through both a real review cycle and the panel and report which findings each caught that the other missed."
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 5,
+      "evidence": "",
+      "fix": "State the money and the operator. \"About fifteen minutes\" is wall-clock only. Give the token or dollar cost of one full run (six subagents times twenty questions times however many rounds, plus a round-zero decoy pass and a closing drift audit), and say whether the persona-grounding step requires a paid Bright Data account, since `bdata discover` and the Reddit/LinkedIn/X pipelines are presented as required inputs and \"A persona without them gets marked ungrounded\"."
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "When the loop finally passes, it re-scores the original round-zero draft one more time, blind, with a fresh panel. If the original now scores a point higher than it did in round zero, the panel drifted upward and the pass does not count.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 5,
+      "evidence": "",
+      "fix": "This lands in the middle for me: the methodology is most of the word count and it is real methodology, but the tell is that the mechanisms are described and never measured, and the one place a measurement belongs is an unfilled TODO. Fix: fill the TODO before publishing. A methodology piece reports what happened when the method ran; a tool announcement describes what the tool would do. Right now the only outcome data in the piece is a parenthetical \"in testing\" with no n."
+    },
+    {
+      "q": "T8",
+      "score": 6,
+      "evidence": "",
+      "fix": "Add the specific things it structurally cannot see, not just the ones it declines to predict. It says it does not predict conversion. It does not say that a panel drawn from public Reddit/LinkedIn/X text over-represents people who post, that no persona can report the thing a real participant says in the pause after a question, or that the gate measures agreement among graders and not accuracy against readers. Without those three lines a colleague will read \"catches the failure modes a real review cycle catches\" and quote it at me in a budget meeting."
+    }
+  ],
+  "verbatim_reaction": "The grader-hardening is better than I expected from this genre and the drift audit is a genuinely good idea, but the whole piece describes an instrument and never once reports its reliability, which is the only question I would ask of any instrument. And the author left a TODO admitting he has not run it on a real piece, two sections after quoting a 9.19 from \"testing\", which tells me the numbers in here are dry runs dressed as results.",
+  "would_forward_to": "Nobody yet, but I would keep the link. If it came up in the synthetic-users argument I would forward the \"What it does not do\" paragraph alone to the VP as an example of a builder who at least states the limit in his own words. I will not forward the whole thing to my research team until there is one real run with a repeat-run spread, because the fifteen-minutes-versus-a-week line is exactly the sentence that gets screenshotted back at me as a reason to cut recruiting.",
+  "variant": "candidate"
+}

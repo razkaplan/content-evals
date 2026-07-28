@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "Content teams never made that move. We still ship on the loudest opinion in the review thread.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Every number in here is about the machinery (2.5, 9.0, 8.5, 9.19/8.45) and none is about an actual post. Show one persona comment it produced verbatim and the sentence of the draft that changed because of it. The author's own note at the bottom says this is missing, so add it before publishing rather than shipping the placeholder."
+    },
+    {
+      "q": "C4",
+      "score": 5,
+      "evidence": "",
+      "fix": "\"In testing, the most common outcome was a draft that cleared 9.19 overall and failed on action intent at 8.45\" has no testing behind it that I can see, and the comment at the end says the numbers from a real piece are still to come. Either say how many drafts were run, of what kind, by whom, or delete the 9.19/8.45 sentence until you have run it on something real."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "When the loop finally passes, it re-scores the original round-zero draft one more time, blind, with a fresh panel. If the original now scores a point higher than it did in round zero, the panel drifted upward and the pass does not count.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "This is a 6-minute read and I get the payoff (the four gate conditions) at minute four. Put the four gate conditions as a boxed list under the second paragraph, so someone reading on a phone gets the concrete thing before the design rationale."
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "Rename the header \"Slop is a linter, not a survey question\". While skimming, that is the one header I could not decode without reading the section, because I do not know what a linter is. Call it something like \"AI-sounding prose gets caught by a word check, not by the panel\"."
+    },
+    {
+      "q": "C8",
+      "score": 5,
+      "evidence": "",
+      "fix": "Cut or explain \"Discriminant validity, applied to a blog post.\" That sentence, plus \"p99\" and \"linter\", is where I stopped feeling like the audience. If you keep the idea, write it as \"if the person who is not your reader likes it as much as your reader does, you have written something agreeable rather than sharp\" and drop the term."
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. This does not predict conversion, and a 9.2 is not evidence that anyone will click anything.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 7,
+      "evidence": "",
+      "fix": "The piece is straight about the method's limits but not about its own status. There is a note at the end of the file saying real numbers are still to come. Put that in the body as a sentence the reader can see: say plainly that you have not yet run this end to end on a published piece."
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 5,
+      "evidence": "",
+      "fix": "Nothing here tells me what I get back. Paste the actual output of one run (the score table plus two persona fixes) into the \"Running it\" section, and say in one line whether the persona research step needs a paid Bright Data account, because right now I cannot tell whether I can try this alone tonight or need to ask an engineer."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "Before scoring anything for real, the panel scores two drafts: the author's, and a deliberately degraded copy of it. Same topic, same length, specifics stripped out, main point buried, claims generalized. The panel is never told either version exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "There is a contradiction I noticed and it is not resolved: the piece says \"A model asked to rate prose gives you 8.5 for almost anything competent\", and then the whole gate is built on absolute numbers (9.0, 8.5, 8.0). Explain in one paragraph why those absolute thresholds are trustworthy when you have just told me the raw scores are not, or change the gate to be stated as a gap against the decoy."
+    },
+    {
+      "q": "T5",
+      "score": 4,
+      "evidence": "",
+      "fix": "\"in about fifteen minutes\" is the only cost figure, and it is wall-clock only. State what one full run costs in API spend or tokens, and say who operates it: whether a content marketer can run those two python commands unassisted or whether the Bright Data persona research step needs an engineer and an account."
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "The whole failure mode of self-grading systems is the grader quietly moving the line, and the only defense is putting the line somewhere the grader cannot reach.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 4,
+      "evidence": "",
+      "fix": "Mostly disagree: nine tenths of this is method I could steal without the tool. What pushes it toward announcement is the install block. Move \"Drop it in ~/.claude/skills/\" and the two bash commands into a single closing line under the GitHub link, so the method is the ending rather than the pitch."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The first three lines describe my exact last week, and the decoy trick and the drift audit are the smartest things I have read about feedback in a year, so I stayed to the end even though it was longer than I wanted on my phone. But it never shows me one real draft it improved, it left a note to itself admitting the real numbers are still missing, and by the time I hit the python commands I could not tell whether I am allowed to try this alone or need to go ask an engineer.",
+  "would_forward_to": "My manager, but only the first three paragraphs and the \"Floors, not averages\" section, because \"we still ship on the loudest opinion in the review thread\" is the argument I have been failing to make for a year and the four gate conditions give me something to point at when notes conflict. I would not send the whole thing to the rest of the content team: the terminal commands and the discriminant validity line would tell them it was not written for them, and I have no example output to show that it works.",
+  "variant": "candidate"
+}

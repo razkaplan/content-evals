@@ -1,0 +1,44 @@
+{
+  "round": 0,
+  "variant": "candidate",
+  "weighted_mean": 7.2785,
+  "persona_mean": {
+    "buyer-head-of-content": 6.9,
+    "control-enterprise-hr-director": 6.75,
+    "expert-ml-engineer": 7.1,
+    "modal-gtm-engineer": 7.7,
+    "novice-content-marketer": 7.3,
+    "skeptic-ux-researcher": 6.85,
+    "skimmer-technical-founder": 7.65
+  },
+  "question_mean": {
+    "C1": 8.37,
+    "C2": 7.31,
+    "C3": 7.18,
+    "C4": 4.62,
+    "C5": 8.92,
+    "C6": 7.85,
+    "C7": 7.5,
+    "C8": 7.04,
+    "C9": 5.47,
+    "C10": 7.73,
+    "C11": 8.38,
+    "C12": 4.78,
+    "T1": 9.0,
+    "T2": 8.65,
+    "T3": 7.14,
+    "T4": 7.45,
+    "T5": 4.55,
+    "T6": 8.4,
+    "T7": 7.02,
+    "T8": 8.21
+  },
+  "decoy_gap": 3.7665,
+  "control_gap": 0.5285,
+  "blockers": [],
+  "warnings": [
+    "discriminant check: non-target control is only 0.53 below the target mean (need 1.5). The content reads as generic, not sharp."
+  ],
+  "plateau": false,
+  "passed": false
+}

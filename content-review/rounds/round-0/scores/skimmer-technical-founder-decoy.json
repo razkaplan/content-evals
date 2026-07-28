@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 6,
+      "evidence": "",
+      "fix": "I finished the whole post still not knowing whether this is a CLI, a web app, a GitHub Action, or a prompt. Put the shape of the thing in the first sentence: 'a CLI you point at a markdown file' or whatever it actually is."
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "It opens on 'modern marketing teams' and 'most organizations', which is not me. Reframe the opening around the solo writer with no editor who has reread the draft ten times, which is the case the post later admits it is really for."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "There is not one number, tool name, or example in 90 lines. Give the pass threshold as an actual number, the number of personas in a default run, and one real before/after score on a named draft."
+    },
+    {
+      "q": "C4",
+      "score": 3,
+      "evidence": "",
+      "fix": "Every claim is an assertion with no backing. Paste the raw output of one run on one of your own posts, including the scores that came back low, so I can judge whether the feedback is any good."
+    },
+    {
+      "q": "C5",
+      "score": 2,
+      "evidence": "",
+      "fix": "LLM-as-judge with personas is not new to anyone who ships with LLMs. Lead with the part I have not seen, which would be the specific anti-gaming mechanism, and cut 'Some background' entirely."
+    },
+    {
+      "q": "C6",
+      "score": 3,
+      "evidence": "",
+      "fix": "The first 27 lines are throat-clearing about how quality is subjective. Delete everything before 'What I have built' and start there."
+    },
+    {
+      "q": "C7",
+      "score": 5,
+      "evidence": "",
+      "fix": "Headings like 'Some background', 'The approach', 'Some things worth keeping in mind' tell a skimmer nothing. Retitle them to the answer: 'What one run costs you', 'What it catches', 'What it misses'."
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "Phrases like 'the psychological benefit of having a number' and 'pays off considerably' are consultant register. Write it the way you would describe it to another founder: what command, what output, how long."
+    },
+    {
+      "q": "C9",
+      "score": 4,
+      "evidence": "",
+      "fix": "My doubt is whether a fake panel produces signal or just plausible-sounding noise, and the post only concedes the doubt without resolving it. Show one case where a persona score predicted a real reader outcome, or admit you have not checked that."
+    },
+    {
+      "q": "C10",
+      "score": 7,
+      "evidence": "",
+      "fix": "The limits section is honest but only about one limit. Also state the cost per run and name one content type where this actively performs badly."
+    },
+    {
+      "q": "C11",
+      "score": 5,
+      "evidence": "",
+      "fix": "There is no repeatable phrase or number in here. Give one line I can say to my co-founder, e.g. the threshold a draft has to clear and what happens when it does not."
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "'available as an open source project' with no link and no command. Put the repo URL and the exact install-and-run one-liner in the post."
+    },
+    {
+      "q": "T1",
+      "score": 1,
+      "evidence": "",
+      "fix": "A decoy check is never mentioned anywhere in the document. Add a section describing what the decoy is, what it is planted to detect, and what a caught decoy looks like in the output."
+    },
+    {
+      "q": "T2",
+      "score": 1,
+      "evidence": "",
+      "fix": "The only gate language is 'if the assessment falls below a certain level'. Name the actual conditions: the weighted average threshold, the per-persona floor, and the per-question floor, each with the number."
+    },
+    {
+      "q": "T3",
+      "score": 4,
+      "evidence": "",
+      "fix": "It restates my objection as 'Simulated readers are not the same as real readers' and then moves on. Engage the actual argument by saying what the personas are built from (real interviews? review mining? nothing?) and what class of reaction they provably cannot produce."
+    },
+    {
+      "q": "T4",
+      "score": 1,
+      "evidence": "",
+      "fix": "Judge bias is not mentioned once. Add how the scoring is anchored against LLM leniency and length bias, e.g. defined score anchors, a forced distribution, or a requirement to quote the text that earns a high score."
+    },
+    {
+      "q": "T5",
+      "score": 1,
+      "evidence": "",
+      "fix": "No time, no token cost, no operator named. State minutes per run, approximate API spend per run, and whether the writer runs it themselves or someone sets it up first."
+    },
+    {
+      "q": "T6",
+      "score": 1,
+      "evidence": "",
+      "fix": "That line is not in the document and the described loop sounds like it revises until it passes, which is exactly the always-passes failure. Show the failure path: what score a draft got that did not clear, and what the tool does when revision stops helping."
+    },
+    {
+      "q": "T7",
+      "score": 5,
+      "evidence": "",
+      "fix": "It is neither honest tool post nor real methodology, since the tool is never named and the method is never specified. Name the tool and link it in the first paragraph, then spend the body on the mechanism instead of on why quality is subjective."
+    },
+    {
+      "q": "T8",
+      "score": 4,
+      "evidence": "",
+      "fix": "'one useful input among several' is a disclaimer, not a boundary. List two or three concrete things it detects (e.g. bounce before the mechanism appears) and two or three it cannot (e.g. whether the claim is factually true)."
+    }
+  ],
+  "verbatim_reaction": "I gave this the full forty-five seconds and I still cannot tell you what it is, what it costs, or how to run it, which is the exact thing I came for. It spends a third of its length arguing that content quality is subjective, a point nobody disputes, and then describes a mechanism so vaguely that it could be a CLI, a SaaS, or a prompt someone pasted into a chat window.",
+  "would_forward_to": "Nobody. I forward things when I can describe the mechanism in one sentence, and the only sentence I have here is 'AI pretends to be your readers and gives you a score', which I could have written before reading it and which does not survive my co-founder asking 'so what does it actually check'.",
+  "variant": "decoy"
+}

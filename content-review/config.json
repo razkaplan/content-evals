@@ -1,0 +1,176 @@
+{
+  "content_path": "blog/content-evals.md",
+  "goal": "Reader installs the skill and runs it on one of their own drafts.",
+  "audience_sketch": "Content writers/PMMs who ship content, and AI engineers who build evals. Published to gtmascode.dev, GitHub, LinkedIn.",
+  "constraints": {
+    "max_words": 1400,
+    "channel": "personal blog + LinkedIn",
+    "banned": [
+      "em dash"
+    ],
+    "style_file": "skill/references/anti-slop.md"
+  },
+  "research": true,
+  "anti_slop": true,
+  "locked": true,
+  "locked_at": "2026-07-28",
+  "personas": [
+    {
+      "id": "skeptic-ux-researcher",
+      "slot": "skeptic",
+      "weight": 0.18,
+      "grounded": true
+    },
+    {
+      "id": "novice-content-marketer",
+      "slot": "novice",
+      "weight": 0.15,
+      "grounded": true
+    },
+    {
+      "id": "expert-ml-engineer",
+      "slot": "expert",
+      "weight": 0.2,
+      "grounded": true
+    },
+    {
+      "id": "buyer-head-of-content",
+      "slot": "buyer",
+      "weight": 0.1,
+      "grounded": true
+    },
+    {
+      "id": "skimmer-technical-founder",
+      "slot": "skimmer",
+      "weight": 0.17,
+      "grounded": true
+    },
+    {
+      "id": "modal-gtm-engineer",
+      "slot": "archetype",
+      "weight": 0.2,
+      "grounded": true
+    },
+    {
+      "id": "control-enterprise-hr-director",
+      "slot": "control",
+      "weight": 0.0,
+      "grounded": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "C1",
+      "kind": "core",
+      "dimension": "clarity"
+    },
+    {
+      "id": "C2",
+      "kind": "core",
+      "dimension": "relevance"
+    },
+    {
+      "id": "C3",
+      "kind": "core",
+      "dimension": "specificity"
+    },
+    {
+      "id": "C4",
+      "kind": "core",
+      "dimension": "credibility"
+    },
+    {
+      "id": "C5",
+      "kind": "core",
+      "dimension": "novelty"
+    },
+    {
+      "id": "C6",
+      "kind": "core",
+      "dimension": "effort"
+    },
+    {
+      "id": "C7",
+      "kind": "core",
+      "dimension": "structure"
+    },
+    {
+      "id": "C8",
+      "kind": "core",
+      "dimension": "voice_fit"
+    },
+    {
+      "id": "C9",
+      "kind": "core",
+      "dimension": "objection_handling"
+    },
+    {
+      "id": "C10",
+      "kind": "core",
+      "dimension": "honesty"
+    },
+    {
+      "id": "C11",
+      "kind": "core",
+      "dimension": "memorability"
+    },
+    {
+      "id": "C12",
+      "kind": "core",
+      "dimension": "action_intent"
+    },
+    {
+      "id": "T1",
+      "kind": "custom",
+      "dimension": "comprehension"
+    },
+    {
+      "id": "T2",
+      "kind": "custom",
+      "dimension": "comprehension"
+    },
+    {
+      "id": "T3",
+      "kind": "custom",
+      "dimension": "objection"
+    },
+    {
+      "id": "T4",
+      "kind": "custom",
+      "dimension": "objection"
+    },
+    {
+      "id": "T5",
+      "kind": "custom",
+      "dimension": "topic"
+    },
+    {
+      "id": "T6",
+      "kind": "custom",
+      "dimension": "topic"
+    },
+    {
+      "id": "T7",
+      "kind": "custom",
+      "dimension": "trust",
+      "reverse": true
+    },
+    {
+      "id": "T8",
+      "kind": "custom",
+      "dimension": "topic"
+    }
+  ],
+  "thresholds": {
+    "weighted_mean": 9.0,
+    "persona_floor": 8.5,
+    "question_floor": 8.0,
+    "action_intent_floor": 9.0,
+    "action_intent_id": "C12",
+    "decoy_gap": 2.5,
+    "control_gap": 1.5,
+    "persona_stdev_floor": 0.8,
+    "max_rounds": 5,
+    "plateau_delta": 0.3
+  }
+}

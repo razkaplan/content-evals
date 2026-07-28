@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "Lead with the mechanism in the first paragraph. Cut the opening two paragraphs about opinions varying and open with what the system actually does: personas score a draft against a rubric, it revises, it repeats until a threshold."
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "State plainly whether this replaces a review round or adds one. Say 'this runs before the first human review and typically removes one round' or admit it is an extra step, but say which."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "Give the numbers: how many personas, the score range, the passing threshold, minutes per run, and one worked example of a draft's before-and-after scores on named criteria."
+    },
+    {
+      "q": "C4",
+      "score": 3,
+      "evidence": "",
+      "fix": "Replace 'produces better results than a conventional review process' with one measured comparison: the same draft through the panel and through the team's normal review, and what each caught that the other missed."
+    },
+    {
+      "q": "C5",
+      "score": 3,
+      "evidence": "",
+      "fix": "Cut the primer on what evals are, which I already know, and spend that space on the one thing I do not know: what stops a panel of agreeable personas from passing every draft."
+    },
+    {
+      "q": "C6",
+      "score": 3,
+      "evidence": "",
+      "fix": "Delete the 'Some background' section entirely. Four paragraphs of throat-clearing before the first fact costs me half my reading time."
+    },
+    {
+      "q": "C7",
+      "score": 5,
+      "evidence": "",
+      "fix": "Rename the headings so they answer the question underneath them. 'The approach' becomes 'What one run does'; 'Some things worth keeping in mind' becomes 'What it cannot tell you'."
+    },
+    {
+      "q": "C8",
+      "score": 4,
+      "evidence": "",
+      "fix": "Write it in the units I manage by. Replace 'can take days or weeks' with the actual cycle-time and rework claim: rounds per piece before and after, and pieces per month per writer."
+    },
+    {
+      "q": "C9",
+      "score": 3,
+      "evidence": "",
+      "fix": "Name the operator. Say whether a writer with no terminal runs this themselves, or whether someone technical has to trigger it, and where the output lands so the writer can read it."
+    },
+    {
+      "q": "C10",
+      "score": 7,
+      "evidence": "",
+      "fix": "Make the limits concrete instead of gestural. Name one specific case where the panel scored a draft well and real readers did not respond to it, and say what the panel missed."
+    },
+    {
+      "q": "C11",
+      "score": 6,
+      "evidence": "",
+      "fix": "Give me one number I can repeat. As written, the only thing I could carry into a meeting is the phrase 'measured rather than merely debated', which is a slogan, not a case."
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "Name the project and give the exact install and run command for one draft. 'Available as an open source project' with no name, no link, and no command gives me nothing to act on."
+    },
+    {
+      "q": "T1",
+      "score": 1,
+      "evidence": "",
+      "fix": "Describe the decoy check at all. The document never mentions it. Say what a decoy is, what gets planted, and what a failure to flag it tells me about the panel."
+    },
+    {
+      "q": "T2",
+      "score": 1,
+      "evidence": "",
+      "fix": "Replace 'if the assessment falls below a certain level' with the actual gate: the numeric average required, the per-persona floor, and the per-question floor, and say what each of those catches."
+    },
+    {
+      "q": "T3",
+      "score": 6,
+      "evidence": "",
+      "fix": "Say the sentence I need to show my CMO: that this does not replace customer interviews or user research, and name what those still get you that this cannot. 'One useful input among several' is too soft to quote in that meeting."
+    },
+    {
+      "q": "T4",
+      "score": 1,
+      "evidence": "",
+      "fix": "State that the scorer is a language model with known biases (leniency, verbosity preference, self-preference, position effects) and name the specific countermeasure for each, such as forced quote-backed evidence for high scores or a cap on how many top scores are allowed."
+    },
+    {
+      "q": "T5",
+      "score": 1,
+      "evidence": "",
+      "fix": "Put a cost line in the piece: minutes of wall-clock time per run, dollars per run, and the job title of the person who starts it. 'Runs much faster' and 'set up fairly quickly' are not numbers."
+    },
+    {
+      "q": "T6",
+      "score": 1,
+      "evidence": "",
+      "fix": "The phrase and the idea are both absent. Show the score distribution across a batch of drafts, including how many failed, so I can see the panel is capable of saying no."
+    },
+    {
+      "q": "T7",
+      "score": 6,
+      "evidence": "",
+      "fix": "Cut the promotional close ('this is worth a look', 'I would be interested to hear from anyone who tries it') and put the method spec there instead. The piece asks for adoption without ever showing the machinery, which is what makes it read like a soft launch post."
+    },
+    {
+      "q": "T8",
+      "score": 6,
+      "evidence": "",
+      "fix": "List the specific things it cannot detect, by name: factual errors, legal or compliance risk, brand-voice drift, whether the topic was worth writing about. The current caveats tell me to be careful without telling me careful about what."
+    }
+  ],
+  "verbatim_reaction": "I got to the end and still could not tell you how long one run takes, who on my team would operate it, or what score a draft has to hit to pass, which are the only three things I needed. The caveats section is the honest part and I appreciated it, but a piece that spends four paragraphs explaining what an eval is and zero sentences explaining what this one measures is asking me to approve a process I cannot describe to my writers.",
+  "would_forward_to": "Nobody. I would not send this to my CMO because there is no cost or cycle-time claim in it to defend, and I would not send it to my writers because it never tells them what they would actually do differently on Monday. If a second version showed the gate thresholds, a run time, and a named operator, I would read that one and probably forward it to my managing editor.",
+  "variant": "decoy"
+}

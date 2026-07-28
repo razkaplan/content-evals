@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 3,
+      "evidence": "",
+      "fix": "Show one real persona card and one real scored answer verbatim: the persona's role, the question, the number it gave, and the sentence of complaint it wrote. Right now every mechanism is described as 'a structured set of criteria' and 'a certain level' with no example of either."
+    },
+    {
+      "q": "C4",
+      "score": 3,
+      "evidence": "",
+      "fix": "Show one draft's before and after scores plus the specific persona complaint that caused the rewrite. 'There are several reasons why this approach produces better results than a conventional review process' is asserted with zero evidence behind it."
+    },
+    {
+      "q": "C5",
+      "score": 7,
+      "evidence": "",
+      "fix": "I only learned a dictionary definition of 'eval'. Add the part I cannot guess: what the questions on the scorecard actually are, and how the pass threshold gets set."
+    },
+    {
+      "q": "C6",
+      "score": 4,
+      "evidence": "",
+      "fix": "Delete the 'Some background' section and the line 'I have been thinking about this problem for a while now, and I want to share some thoughts on a different approach that I have been exploring recently.' Open instead with what one run on one draft actually produces."
+    },
+    {
+      "q": "C7",
+      "score": 6,
+      "evidence": "",
+      "fix": "Rename the headers to state their content. 'The approach' should be 'What one run looks like'; 'Some things worth keeping in mind' should be 'What it will not catch'. As written I have to read a section to learn whether I want it."
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "Replace the opening abstraction 'Content quality is one of the most persistent challenges facing modern marketing teams' with an actual content-marketer scene: three conflicting notes on a 700-word post, and the post shipping nine days late."
+    },
+    {
+      "q": "C9",
+      "score": 5,
+      "evidence": "",
+      "fix": "My loudest doubt is that an AI panel just agrees with itself and rubber-stamps a draft. Nothing addresses it. Add the mechanism that stops a draft from passing easily, and say what happens when the panel likes something my manager would kill."
+    },
+    {
+      "q": "C10",
+      "score": 7,
+      "evidence": "",
+      "fix": "It admits the personas are not real readers but never admits a cost or a failure. Add one concrete miss: a draft that passed the panel and flopped with real readers, and why."
+    },
+    {
+      "q": "C11",
+      "score": 7,
+      "evidence": "",
+      "fix": "Give me one repeatable number or phrase to carry into my manager's office. Right now the pass bar is 'a certain level', which I cannot quote to anyone."
+    },
+    {
+      "q": "C12",
+      "score": 3,
+      "evidence": "",
+      "fix": "Name the project and give the link. 'The system is available as an open source project and can be set up fairly quickly' tells me nothing I can act on, and I decide by whether I can try it in under an hour, which this does not tell me."
+    },
+    {
+      "q": "T1",
+      "score": 1,
+      "evidence": "",
+      "fix": "There is no decoy check anywhere in this piece. Add it: say what a decoy is, what a persona does with it, and what a failed decoy tells you about the panel."
+    },
+    {
+      "q": "T2",
+      "score": 1,
+      "evidence": "",
+      "fix": "State the gate conditions as numbers. 'If the assessment falls below a certain level' names no threshold, no per-persona floor, and no per-question floor, so I cannot name even one."
+    },
+    {
+      "q": "T3",
+      "score": 4,
+      "evidence": "",
+      "fix": "Say where the personas come from. The piece says the system 'generates a set of reader personas', which makes my objection worse, not better. Name the real-world source the personas are built from (interviews, forum posts, quoted complaints) or say plainly that they are invented."
+    },
+    {
+      "q": "T4",
+      "score": 1,
+      "evidence": "",
+      "fix": "The piece never mentions that the grader itself is biased. Add the anti-inflation rules: what forces a persona to justify a high score, and what stops every draft landing on the same middling number."
+    },
+    {
+      "q": "T5",
+      "score": 2,
+      "evidence": "",
+      "fix": "Give minutes and dollars per run and say who presses go. 'Can be set up fairly quickly' and 'This runs much faster than that' are the only figures offered, and neither is a figure."
+    },
+    {
+      "q": "T6",
+      "score": 2,
+      "evidence": "",
+      "fix": "Describe what prevents a pass. As written, 'until it becomes clear that further revision is not helping' reads like the loop quits when it gets bored, which is the opposite of a bar you cannot fake."
+    },
+    {
+      "q": "T7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T8",
+      "score": 5,
+      "evidence": "",
+      "fix": "List two things the panel reliably catches (unexplained jargon, a claim with no proof behind it) and two it cannot (whether the topic matters to buyers, whether a fact is true). 'One useful input among several' is a hedge, not a boundary I could repeat."
+    }
+  ],
+  "verbatim_reaction": "I finished it in about ninety seconds and I still could not tell you what the thing does, what it costs, or where to get it, which is a lot of words to spend on an idea I already agreed with in paragraph one. It is polite and it admits fake readers are not real readers, but every single mechanism is described as 'a structured set of criteria' or 'a certain level', so I have nothing to point at the next time three people give me conflicting notes.",
+  "would_forward_to": "Nobody. My manager would read it and ask me what the criteria are and what the pass bar is, and I would have no answer, which is exactly the follow-up I forward things to avoid.",
+  "variant": "decoy"
+}

@@ -1,0 +1,128 @@
+{
+  "persona_id": "modal-gtm-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Anchor it to a concrete content problem instead of 'modern marketing teams': open with one specific draft that shipped and underperformed, and what the review process missed on it."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "Give the actual numbers the system runs on: how many personas, how many survey questions, and the exact threshold hiding behind 'falls below a certain level' and 'meets the standard'."
+    },
+    {
+      "q": "C4",
+      "score": 3,
+      "evidence": "",
+      "fix": "Replace the assertion 'this approach produces better results than a conventional review process' with one real run: the draft's score at iteration 1, 2, 3, and what the panel flagged that a human reviewer had missed."
+    },
+    {
+      "q": "C5",
+      "score": 2,
+      "evidence": "",
+      "fix": "Cut the explanation of what an eval is (I know) and spend that space on the one non-obvious mechanism: how you stop the personas from all converging on the same score, which is the part I would have to solve if I built this myself."
+    },
+    {
+      "q": "C6",
+      "score": 3,
+      "evidence": "",
+      "fix": "Delete 'Some background' and 'Why this works' entirely and lead with a transcript of one run: the input draft, the persona scores, the rewrite, the new scores."
+    },
+    {
+      "q": "C7",
+      "score": 6,
+      "evidence": "",
+      "fix": "Retitle the sections after the artifact rather than the essay: 'The survey', 'The gate', 'What one run costs', 'Where it was wrong' instead of 'Some background' / 'The approach' / 'Why this works'."
+    },
+    {
+      "q": "C8",
+      "score": 4,
+      "evidence": "",
+      "fix": "Show the operator surface I would actually touch: the persona config file, the survey prompt, and the command that runs the loop. Right now nothing in the piece assumes I can run code."
+    },
+    {
+      "q": "C9",
+      "score": 2,
+      "evidence": "",
+      "fix": "Address the doubt that this was ever run: include one run where the loop failed to improve the draft, and say what you changed in the harness as a result."
+    },
+    {
+      "q": "C10",
+      "score": 6,
+      "evidence": "",
+      "fix": "Make the limits specific rather than generic: instead of 'no system is perfect', name one thing the panel scored highly that real readers ignored, with the actual outcome."
+    },
+    {
+      "q": "C11",
+      "score": 6,
+      "evidence": "",
+      "fix": "Give the loop a name and one repeatable number (e.g. 'rewrite until 20 questions clear a 9.0 weighted average') so I have something to say out loud to a colleague tomorrow."
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "Name the project, link the repo, and print the exact command that runs it against a single markdown file. 'The system is available as an open source project' gives me nothing to click."
+    },
+    {
+      "q": "T1",
+      "score": 1,
+      "evidence": "",
+      "fix": "There is no decoy check anywhere in this piece. Add it explicitly: define what a decoy draft is (a deliberately degraded variant), state that the panel must score it below the real draft, and say what you do when it does not."
+    },
+    {
+      "q": "T2",
+      "score": 1,
+      "evidence": "",
+      "fix": "Replace 'until the draft meets the standard' with the actual gate conditions, at least: the weighted-average threshold, the per-persona floor, and the per-question floor, plus what each one catches."
+    },
+    {
+      "q": "T3",
+      "score": 4,
+      "evidence": "",
+      "fix": "'Simulated readers are not the same as real readers' concedes the point and moves on. Argue it: show one draft where you have both panel scores and real reader behavior, and say how closely they tracked."
+    },
+    {
+      "q": "T4",
+      "score": 1,
+      "evidence": "",
+      "fix": "Grader bias is never mentioned. State how you counter LLM leniency and verbosity bias, e.g. locked numeric anchors, a rule that a top score must cite a verbatim quote, and randomized persona order."
+    },
+    {
+      "q": "T5",
+      "score": 1,
+      "evidence": "",
+      "fix": "Say what one run costs: wall-clock minutes, dollar or token cost, how many iterations a typical draft needs, and whether the writer or an ops person operates it. 'Can be set up fairly quickly' is not a cost."
+    },
+    {
+      "q": "T6",
+      "score": 1,
+      "evidence": "",
+      "fix": "Nothing here prevents the panel from always passing. Show the failure rate: how many drafts have gone through, how many failed the gate on the first pass, and one that never cleared it."
+    },
+    {
+      "q": "T7",
+      "score": 6,
+      "evidence": "",
+      "fix": "Either commit to the methodology (publish the survey, the gate numbers, and a run log) or commit to the announcement (name the tool and link it). Right now the closing 'available as an open source project' plug is the only concrete thing in the piece, which makes the rest read like setup for it."
+    },
+    {
+      "q": "T8",
+      "score": 4,
+      "evidence": "",
+      "fix": "Draw the line in two explicit lists: what a panel score does catch (unclear opening, unsupported claim, wrong vocabulary for the segment) and what it cannot tell you (whether real buyers care, whether the offer is right). Right now I could not describe the boundary to a colleague without inventing it."
+    }
+  ],
+  "verbatim_reaction": "Four minutes in and I still cannot tell you a single thing this system actually does, because every mechanism is described at the level of 'a set of criteria' and 'a certain level' with not one number, threshold, or run behind it. I came for a calibration trick I could rebuild this weekend and got a well-written essay about why measurement is better than opinions, which I already believed before I opened it.",
+  "would_forward_to": "Nobody. My bar for the two Slacks and the newsletter is a mechanism plus evidence it survived contact with reality, and this has neither: no repo link, no scores from a real run, no failure story. If I posted it, the first reply would be 'has anyone actually run this?' and I would not have an answer.",
+  "variant": "decoy"
+}

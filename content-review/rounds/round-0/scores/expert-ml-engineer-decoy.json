@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "The main point is legible but the mechanism is not. Replace \"each of those personas evaluates the draft against a structured set of criteria\" with the actual artifact: how many personas, how many questions, what scale the rating is on, and whether the score is absolute or relative to a reference draft."
+    },
+    {
+      "q": "C2",
+      "score": 4,
+      "evidence": "",
+      "fix": "Nothing here connects to eval infra work. Add one section that states the judge design in eval terms an ML engineer would recognize: what the golden set is, how a run is scored, and what the pass threshold is on that set. Right now the whole piece is addressed to \"modern marketing teams\" and gives an eval engineer no surface to grab."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "There is not one number in the entire document. Replace \"If the assessment falls below a certain level\" with the actual threshold and scale (e.g. \"weighted mean below 9.0 out of 10, with a per-persona floor of 8.0\"), and say how many personas and how many questions per persona."
+    },
+    {
+      "q": "C4",
+      "score": 3,
+      "evidence": "",
+      "fix": "\"There are several reasons why this approach produces better results than a conventional review process\" is asserted with zero evidence. Report agreement between the persona scores and at least one external signal on a set of real drafts: human editor rankings, or post-publish engagement. Give the correlation and the n."
+    },
+    {
+      "q": "C5",
+      "score": 2,
+      "evidence": "",
+      "fix": "Everything here (define criteria in advance, use multiple reviewers, iterate on feedback) is standard. Add the one calibration detail that is not obvious: how you keep the rating scale stable across runs when the same draft is re-scored. If the answer is that you do not, say so."
+    },
+    {
+      "q": "C6",
+      "score": 3,
+      "evidence": "",
+      "fix": "Nine paragraphs of preamble before the mechanism. Delete the \"Some background\" section entirely (it explains what an eval is to an audience that either knows or does not need to) and open on the loop itself: draft in, personas score, gate, revise, repeat."
+    },
+    {
+      "q": "C7",
+      "score": 6,
+      "evidence": "",
+      "fix": "The headings carry no information, so skimming lands me nowhere. Rename \"The approach\", \"Why this works\" and \"Some things worth keeping in mind\" to state their claim, e.g. \"The loop: 20 questions, 6 personas, 9.0 gate\" and \"What the score does not catch\"."
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "The vocabulary is marketing-review vocabulary, not eval vocabulary. Use the terms the technique actually lives in at least once each and define your choice against them: pairwise vs absolute, golden set, position bias, drift. As written I cannot tell whether the author has ever run an eval or only read about them."
+    },
+    {
+      "q": "C9",
+      "score": 3,
+      "evidence": "",
+      "fix": "My first and largest doubt is that a model asked for a 1-10 rating cannot hold that scale across runs, so the number is noise dressed as measurement. Add a paragraph that either shows a re-scoring stability test on the same draft, or explains why absolute scoring was chosen over pairwise against a fixed reference draft."
+    },
+    {
+      "q": "C10",
+      "score": 6,
+      "evidence": "",
+      "fix": "The limits section is honest about the personas but silent about the grader. Add the failure mode the author must have hit: name one case where the score went up and the draft did not get better, and say what in the score was responsible."
+    },
+    {
+      "q": "C11",
+      "score": 6,
+      "evidence": "",
+      "fix": "The retainable sentence is generic enough that I would be describing the category, not this system. Give the loop a stated stopping rule I can repeat, e.g. \"revise until the weighted average clears X or two consecutive revisions fail to move it\", instead of \"until it becomes clear that further revision is not helping\"."
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "There is no link, no repo name, and no command. Put the install line and the repo URL in the \"Getting started\" section, and state what a single run costs in wall-clock minutes and model calls so I can decide before cloning."
+    },
+    {
+      "q": "T1",
+      "score": 1,
+      "evidence": "",
+      "fix": "No decoy check appears anywhere in the document. If one exists, describe it explicitly: what deliberately-bad draft is injected, what score it must fail at, and what happens to the run when it passes."
+    },
+    {
+      "q": "T2",
+      "score": 1,
+      "evidence": "",
+      "fix": "No gate condition is ever named; the only reference is \"If the assessment falls below a certain level\". List the conditions as a bulleted set with the number attached to each (weighted mean floor, per-persona floor, per-question floor) and one sentence per condition on what failure mode it catches."
+    },
+    {
+      "q": "T3",
+      "score": 4,
+      "evidence": "",
+      "fix": "\"Simulated readers are not the same as real readers\" names my objection and then stops. Show one draft where the persona panel's verdict was checked against real readers, say where the two agreed and where they did not, and name the class of feedback the panel structurally cannot produce."
+    },
+    {
+      "q": "T4",
+      "score": 1,
+      "evidence": "",
+      "fix": "Not one known judge bias is mentioned. Name self-preference, verbosity, leniency and position bias explicitly, and for each say what in the harness controls for it, e.g. shuffled option order for position bias, or a length-matched control draft for verbosity."
+    },
+    {
+      "q": "T5",
+      "score": 2,
+      "evidence": "",
+      "fix": "\"can be set up fairly quickly\" tells me nothing. State the wall-clock time and model-call count for one full loop on a 1500-word draft, the approximate dollar cost, and whether the operator is the writer, an editor, or an engineer."
+    },
+    {
+      "q": "T6",
+      "score": 1,
+      "evidence": "",
+      "fix": "That claim is never made and, more importantly, nothing described would stop the eval from always passing. Add the mechanism that produces failures on purpose: a known-bad control draft that must score below the gate on every run, with its observed score range."
+    },
+    {
+      "q": "T7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T8",
+      "score": 5,
+      "evidence": "",
+      "fix": "The caveats are all about persona fidelity and none about what the score measures. Add an explicit list of what the score cannot tell you: factual accuracy, legal risk, whether the claims are true, and whether the piece will actually convert. Without that, the phrase \"content quality can be measured\" is the sentence a colleague would over-read."
+    }
+  ],
+  "verbatim_reaction": "This is a post about the idea of evals rather than an eval, and after four minutes I still cannot tell you what the scale is, what the threshold is, or what happens when the grader is wrong. The one thing I look for first, whether the author knows the judge biases by name, is absent entirely, which tells me this has not been run enough times to hit them.",
+  "would_forward_to": "Nobody. My team would ask me for the calibration detail within thirty seconds and I would have nothing to point at, and forwarding a piece that treats an unvalidated absolute 1-10 score as measurement would cost me credibility with the two people who ask me before adopting things.",
+  "variant": "decoy"
+}

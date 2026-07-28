@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Add one sentence per control saying whether it transfers off prose. The decoy and the drift audit are general judge hygiene and work on any rubric; the slop linter and the six persona slots are content-only. Right now I have to do that sorting myself to know if any of this touches my extraction eval."
+    },
+    {
+      "q": "C3",
+      "score": 6,
+      "evidence": "",
+      "fix": "Replace the visible TODO block with the real run: how many drafts were put through it, which model the panel ran on, and the score by round for one of them. The 9.19/8.45 example is the only concrete outcome in the piece and it has no n behind it."
+    },
+    {
+      "q": "C4",
+      "score": 5,
+      "evidence": "",
+      "fix": "Report human agreement on a golden set. Take ten drafts that two humans have already ranked, run the panel blind, and print the rank correlation. Without that the decoy check only proves the panel can separate good from deliberately sabotaged, which is a much lower bar than separating round three from round four."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "The seventh is a control persona from outside the target audience, weighted zero and never counted.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "Use the field's names for the things being described. The 8.5-for-anything-competent paragraph is leniency bias, the one-agent-anchors-all-six paragraph is position and anchoring bias, and the drift audit is guarding against leniency drift. The author clearly knows the failure modes but never uses a single one of the standard terms, which reads like the mechanisms were rediscovered rather than looked up."
+    },
+    {
+      "q": "C9",
+      "score": 4,
+      "evidence": "",
+      "fix": "Add a paragraph justifying absolute 1 to 10 scoring instead of pairwise comparison against a fixed reference draft. This is the first question anyone who has run a judge pipeline will ask, and the piece never acknowledges it exists. The decoy is a two-item comparison in round zero only, then the whole gate reverts to absolute numbers across rounds, which is exactly the scale a model cannot hold stable. Name the tradeoff and I will forgive the choice."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "A truthful 8.4 with three named blockers is more useful than a manufactured 9.1.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 5,
+      "evidence": "",
+      "fix": "Split the calibration harness out from the content pipeline and document it as a standalone entry point: give it a rubric file, a set of artifacts, and a degraded control, and have it emit the discrimination gap and the drift delta. As shipped, the next step is 'run this on a draft', and I do not have a draft, I have an extraction eval."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by at least 2.5 points, the loop halts.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "The objection is conceded, not answered. Say whether any objection the panel surfaced was later confirmed by a real reader, on how many pieces, and how many panel objections turned out to be things no human ever raised. A false positive rate against real readers is the number that would let me trust the fifteen minutes."
+    },
+    {
+      "q": "T4",
+      "score": 6,
+      "evidence": "",
+      "fix": "State whether the model rewriting the draft is the same model grading it, and if so, add a second grader from a different family and report where the two disagree. The piece names self-preference implicitly for slop ('It is grading its own habits and it will forgive them') and then never applies that same reasoning to the twenty survey items, where the grader is scoring prose its sibling just wrote."
+    },
+    {
+      "q": "T5",
+      "score": 5,
+      "evidence": "",
+      "fix": "Give the cost of one full run: number of model calls (seven personas times twenty items times up to five rounds, plus the round-zero decoy pass and the final drift pass) and the dollar figure at current pricing. 'About fifteen minutes' is wall clock, and wall clock is the cheap resource here."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 4,
+      "evidence": "",
+      "fix": "Delete the TODO comment from the published draft. It is the single line that flips the piece from methodology to announcement, because it states in the author's own words that the system has not been run on a real piece yet. Either run it and paste the trajectory, or cut the install section and publish it as a design note."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. This does not predict conversion, and a 9.2 is not evidence that anyone will click anything.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The decoy in round zero and the zero-weighted control persona are two calibration tricks I had not seen and will steal this week, and the limits section is more honest than most eval writeups I read. But it builds a whole gate on absolute 1 to 10 scores without ever saying why not pairwise, it never names a single judge bias by its standard name, and the author left a TODO in the published text admitting he has not run it on a real piece.",
+  "would_forward_to": "The colleague who owns our judge harness, with the caveat 'read the five controls section, ignore the numbers.' The decoy discrimination check and the blind re-score of the round-zero artifact are directly portable to our extraction eval and cost almost nothing to add. I would not forward it as evidence that the approach works, because there is no human-agreement number anywhere in it.",
+  "variant": "candidate"
+}

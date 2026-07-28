@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "The main point does not arrive until line 30. Cut the first two sections and open with the actual mechanism sentence: a draft plus an audience description generates personas that score it against fixed criteria until a threshold is met."
+    },
+    {
+      "q": "C2",
+      "score": 4,
+      "evidence": "",
+      "fix": "It is framed entirely for 'modern marketing teams' and never says whether the personas are built from real audience data or invented from a prompt. Say explicitly which one, because that is the only fact that determines whether this touches a problem I have."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "There is not one number, tool name, or example in 92 lines. Give the actual threshold value, the number of personas in a default run, and one before/after excerpt of a draft the system flagged and what it said."
+    },
+    {
+      "q": "C4",
+      "score": 2,
+      "evidence": "",
+      "fix": "'This approach produces better results than a conventional review process' is asserted with zero support. Either report a comparison (drafts scored by the panel vs. the same drafts reviewed by humans, and the agreement rate between them) or drop the claim to 'I believe' and say why."
+    },
+    {
+      "q": "C5",
+      "score": 2,
+      "evidence": "",
+      "fix": "Everything here is the generic LLM-judge pitch I have read a dozen times. Add the part nobody writes down: what the system does to keep the panel from just agreeing with itself, e.g. whether scores are calibrated, whether personas are run independently, whether anything checks that the panel can still fail a draft."
+    },
+    {
+      "q": "C6",
+      "score": 3,
+      "evidence": "",
+      "fix": "Three paragraphs on 'style guides help, editorial standards help, peer review helps' before any mechanism. Delete the 'Some background' section entirely and move 'Some things worth keeping in mind' above 'Why this works'."
+    },
+    {
+      "q": "C7",
+      "score": 6,
+      "evidence": "",
+      "fix": "Headings are content-free ('Some background', 'The approach', 'Why this works'). Retitle them to what is under them, e.g. 'How a run works: personas, questions, threshold' and 'What the score does not measure', so I can jump to the limits section without reading past the pitch."
+    },
+    {
+      "q": "C8",
+      "score": 4,
+      "evidence": "",
+      "fix": "Nothing here uses the vocabulary of anyone who evaluates instruments: no construct validity, no reliability, no generative-vs-evaluative distinction. State plainly whether the panel is meant to be generative (surface candidate objections) or evaluative (measure quality), because the piece currently claims the second while only earning the first."
+    },
+    {
+      "q": "C9",
+      "score": 4,
+      "evidence": "",
+      "fix": "My biggest doubt, that a model scoring a draft is scoring itself, is never named. Address the judge's own biases directly: self-preference toward model-written prose, verbosity bias, leniency drift, and whether the scale is anchored so scores do not pile up at 7 to 8."
+    },
+    {
+      "q": "C10",
+      "score": 5,
+      "evidence": "",
+      "fix": "The limits appear at line 68, after the entire pitch, and read as pre-emptive cover: 'Of course, no system is perfect.' Move 'Simulated readers are not the same as real readers' into the opening paragraphs and say concretely what class of judgment it therefore cannot make, e.g. it cannot tell you whether anyone will actually act on the piece."
+    },
+    {
+      "q": "C11",
+      "score": 6,
+      "evidence": "",
+      "fix": "The only memorable line, 'content quality can be measured rather than merely debated', is the claim I most distrust and it is unsupported. Replace it with a one-sentence description of the mechanism that would survive being repeated, e.g. 'N personas, fixed questionnaire, revise-and-rerun until the weighted score clears X.'"
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "There is no link, no repo name, no install command, only 'available as an open source project'. Name the project and give the one command that runs it on a draft."
+    },
+    {
+      "q": "T1",
+      "score": 1,
+      "evidence": "",
+      "fix": "No decoy check is described, or mentioned, anywhere in the document. Add a section describing a control: feed the panel a deliberately weak or off-target draft and show that it scores materially lower, with the actual numbers from that run."
+    },
+    {
+      "q": "T2",
+      "score": 2,
+      "evidence": "",
+      "fix": "The only gate is 'if the assessment falls below a certain level'. Name the conditions: the numeric overall threshold, any per-persona floor, and any per-question floor, and say what a failure of each one catches."
+    },
+    {
+      "q": "T3",
+      "score": 4,
+      "evidence": "",
+      "fix": "'Simulated readers are not the same as real readers' is stated and then left there, as an aside in the second-to-last section. State the limit in the first 200 words, in the author's own words, and say what the panel is a proxy for and what it is not a proxy for, rather than asserting elsewhere that this 'produces better results than a conventional review process.'"
+    },
+    {
+      "q": "T4",
+      "score": 1,
+      "evidence": "",
+      "fix": "The grader's biases are not acknowledged at all. Add explicit handling for at least self-preference, verbosity bias, position effects in the question order, and score compression, and say how each is mitigated, e.g. anchored rubric text per score point, randomized item order, evidence quotes required for top scores."
+    },
+    {
+      "q": "T5",
+      "score": 2,
+      "evidence": "",
+      "fix": "'Can be set up fairly quickly' is the entire cost disclosure. Give wall-clock minutes per run, token or dollar cost per run, how many revision rounds are typical, and whether the operator is the writer or an engineer."
+    },
+    {
+      "q": "T6",
+      "score": 1,
+      "evidence": "",
+      "fix": "The document never makes that claim, and more importantly describes no mechanism that could fail a draft on purpose. Add the failure evidence: show a run that did not converge, and state what 'it becomes clear that further revision is not helping' means operationally, i.e. after how many rounds and on what signal."
+    },
+    {
+      "q": "T7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T8",
+      "score": 4,
+      "evidence": "",
+      "fix": "The boundary is one hedged sentence, 'treated as one useful input among several', with no content. Write the explicit not-list: this cannot tell you whether readers will finish it, whether they will act, whether the claims are true, or whether your persona set matches your real audience."
+    }
+  ],
+  "verbatim_reaction": "Ninety-odd lines and I still cannot tell you how many personas run, what the threshold is, or what happens when the panel likes everything, which is the only failure mode that matters. The one honest sentence, that simulated readers are not real readers, shows up at line 69 after the whole pitch, which is exactly where a caveat goes when it is there to inoculate rather than to inform.",
+  "would_forward_to": "Nobody. If I sent this to my team it would confirm their worst assumption about this whole category, which is that the people building it have not read the literature and are hoping nobody asks about grader bias. I would not even forward it as a bad example, because there is not enough mechanism in it to argue with.",
+  "variant": "decoy"
+}
