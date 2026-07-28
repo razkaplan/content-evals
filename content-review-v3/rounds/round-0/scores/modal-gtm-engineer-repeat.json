@@ -1,0 +1,128 @@
+{
+  "persona_id": "modal-gtm-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "The 'Why 2.5' paragraph is the one place I had to re-read. It says to use 'three times the standard deviation of their disagreement' across five reviewers, then reports 'Mine came out at 0.05 across two identical runs', which is test-retest of one panel, not disagreement across five reviewers. Say which quantity the 0.05 is (same panel, same draft, scored twice) and give the five-reviewer spread separately, or drop one of the two."
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 7,
+      "evidence": "",
+      "fix": "The results are specific but the setup is not. Name the grader model and settings (which model, temperature, fresh context per call) and either list the fixed question set or say how many items it has. 'the same fixed set of questions' and 'the same three questions' are the two inputs I have to invent myself, and they are the ones that decide whether my gap replicates yours."
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 7,
+      "evidence": "",
+      "fix": "A deliberately degraded control is standard eval practice under other names (negative control, known-bad baseline). Say so in one line and then state the delta: that you keep the degraded copy as a fixed drift reference and re-score it later. That reuse is the part I had not seen; right now it is buried in a two-sentence paragraph and the piece reads as if the whole idea is new."
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "The evidence that it was actually run (4.42 gap, credibility 4.62, the TODO incident) sits in the second-to-last section, below two sections of rationale. Move the 4.42 and the TODO story directly under 'The recipe', or retitle the heading with the number, e.g. 'What it caught: a 4.42 gap and a TODO that read as fraud'. Skimming, I hit the design rationale before any result, which is my bounce trigger."
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "It speaks writer, not engineer. Add one sentence in the tooling section in the vocabulary of the people who would build it: one grader call per version, fresh context, fixed system prompt, no shared history between graders. 'reviewers' and 'panel' throughout makes the AI engineering half of the audience read it as someone else's post."
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "Write the bad version. Find out whether anyone notices.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "The decoy check is the part you can steal in the next twenty minutes, with a text editor and two colleagues",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "A should beat B by at least 2.5 points.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 5,
+      "evidence": "",
+      "fix": "Only one gate condition is actually stated (the 2.5 gap). The loop's gate is referred to as 'a gate the grader cannot argue with' and never unpacked. State the pass conditions numerically in that paragraph: the weighted average threshold, the per-persona floor, and the per-question floor, with one clause each on what that floor catches. Right now I can name one gate, not two."
+    },
+    {
+      "q": "T3",
+      "score": 5,
+      "evidence": "",
+      "fix": "'personas built from real audience language' is one clause and carries the entire answer to whether simulated readers mean anything. Say what that construction actually is (how many real posts or interviews per persona, from where, and that the quotes are in the repo), and say what would falsify it: score N drafts with personas and with real readers and report the correlation. The piece concedes it is 'not the same as agreeing with real readers' and then moves on, which is honest but is still working around my objection rather than engaging it."
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Position and anchoring bias are handled well and implicitly ('A single grader shown both will just prefer whichever came first'). Self-preference is not mentioned at all. Add one line naming which biases the isolation controls and which it does not, specifically that if the same model wrote the draft and grades it, the decoy check does not detect self-preference, so a passing gap is not evidence against that bias."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly it is not a dressed-up announcement: the mechanism is given away, it works with two colleagues and no software, and the repo gets one paragraph. The residual whiff is that the only run reported is the launch post for the author's own tool, and 'one control inside a longer loop' frames the recipe as a teaser for the product. Fix: report the decoy check on one artifact that has nothing to do with the tool (a strategy memo or a PR description) so the evidence is not entirely self-referential."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare methodology post where the numbers are from an actual run and the most interesting number is the one that made the author look bad, which is exactly the trade I want. What stops it being a clean steal is that the recipe never names the grader model or the question set, so my version and his version are not comparable and I would be guessing at the two inputs that decide the gap.",
+  "would_forward_to": "My AI engineering Slack, this weekend, alongside my own rebuild. It clears my bar because it is a mechanism plus evidence it survived contact with reality. I would not send it to the marketing Slack yet: they would open it, find no question set and no model named, and stall before they ran anything.",
+  "variant": "candidate-repeat"
+}

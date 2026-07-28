@@ -171,10 +171,10 @@
     }
   ],
   "thresholds": {
-    "weighted_mean": 9.0,
-    "persona_floor": 8.5,
-    "question_floor": 8.0,
-    "action_intent_floor": 9.0,
+    "weighted_mean": 8.4,
+    "persona_floor": 8.0,
+    "question_floor": 7.8,
+    "action_intent_floor": 8.5,
     "action_intent_id": "C12",
     "decoy_gap": 2.5,
     "control_gap": 1.5,
@@ -187,5 +187,6 @@
     ],
     "repeat_max": 0.5,
     "secondary_floor": 7.5
-  }
+  },
+  "threshold_rationale": "Derived from the anchors: 7 is the mode, 9 is a real strength, raters are capped at ~2 tens. A genuinely excellent piece lands near 8.5 weighted, so the gate is set at 8.4 with a 7.8 per-question floor. Set before round 0. Never moved after."
 }

@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move the one-sentence definition of the technique into the opening paragraph. Right now I read 30 lines of preamble before 'creating a second version of whatever you are having reviewed' tells me what this is. Open with: make a deliberately weaker copy of the draft, put it through review blind, check whether it scores lower."
+    },
+    {
+      "q": "C2",
+      "score": 5,
+      "evidence": "",
+      "fix": "State whether the decoy pass replaces a review round or adds one, and how many days it costs per piece. I ship eleven pieces a month and every one sits in review longer than it sits in writing; the doc never says which direction this moves that number."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "Give the actual numbers the author used: the scale, the gap that counted as a pass ('the decoy must land at least X points below on a 10-point scale'), and one worked example with the two real scores side by side. 'The degree of separation you should look for depends somewhat on your context' is the exact sentence where the piece stops being usable."
+    },
+    {
+      "q": "C4",
+      "score": 5,
+      "evidence": "",
+      "fix": "Cite the source for 'This is a well-documented phenomenon' by name, and show one before/after score pair from the author's own year of running this. Right now the only evidence is that the author found it useful, which is not evidence I can take to my CMO."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 4,
+      "evidence": "",
+      "fix": "Cut 'Some context on the problem' and the 'I have been thinking about this problem for some time now' opening. That is roughly the first quarter of the piece and it contains nothing that changes what I do. I had 90 seconds and spent half of them on throat-clearing."
+    },
+    {
+      "q": "C7",
+      "score": 6,
+      "evidence": "",
+      "fix": "Retitle the headings to carry the method, so a skim delivers it: 'Some context on the problem' becomes 'Why reviewer scores bunch up', 'The general approach' becomes 'Make a decoy draft', 'Things to keep in mind' becomes 'What this does not prove'. As written I have to read the body to know which section holds the instructions."
+    },
+    {
+      "q": "C8",
+      "score": 5,
+      "evidence": "",
+      "fix": "Translate the payoff into rounds of review. Say what this does to revision rounds per piece and who on a content team operates it. The piece uses 'editorial standards' once and otherwise reads like an essay by someone who does not run a production calendar."
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "Add a paragraph on operating cost: who writes the decoy, how long one takes, and whether it runs on every piece or once a quarter. My biggest doubt the whole way through was 'does this add a step to a process that is already my bottleneck', and it is never touched."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "I have not done that work myself, so I would encourage anyone relying heavily on this to think carefully about what level of confidence is actually warranted.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 6,
+      "evidence": "",
+      "fix": "Give me a runbook I could hand to my managing editor on Monday: the three specific degradations to apply to the decoy, how to keep an eight-person team blind when they all sit in the same Slack, and the numeric gap that counts as a pass. 'It does not require any special tooling' gets me interested; the absence of any operating instruction means I cannot brief anyone."
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 2,
+      "evidence": "",
+      "fix": "There are no gate conditions in this document, only 'there should be a clear and consistent difference rather than a marginal one'. Write the gate as explicit pass/fail lines with numbers and say what each catches, for example: fails if the decoy lands within 1.0 point of the original (reviewers cannot discriminate), fails if any reviewer scores the decoy higher (reviewer is not reading), fails if reviewer comments cite content that is not in the draft (rubber-stamping)."
+    },
+    {
+      "q": "T3",
+      "score": 6,
+      "evidence": "",
+      "fix": "Say in one sentence, plainly, that this check never substitutes for talking to real customers, and name the decisions that still require real interviews. The line about not aligning with 'the judgment of your actual audience' is buried in a caveats section and phrased as a limitation of scope, not as an instruction I can point my CMO at."
+    },
+    {
+      "q": "T4",
+      "score": 5,
+      "evidence": "",
+      "fix": "Name the specific machine-reviewer biases (leniency, verbosity preference, self-preference, order effects) and say which ones the decoy pass actually catches and which it leaves untouched. The doc names only the score-clustering one, and 'no individual reviewer sees both' is left to me to interpret as anchoring control."
+    },
+    {
+      "q": "T5",
+      "score": 3,
+      "evidence": "",
+      "fix": "Give hours. How long it takes to produce one decoy, how many reviewer-hours one run consumes, and how often you re-run it. 'the investment is modest' is the author's estimate of my budget, not mine, and I cannot approve against it."
+    },
+    {
+      "q": "T6",
+      "score": 4,
+      "evidence": "",
+      "fix": "Describe the mechanism that lets this check actually fail and what you did the time it failed. The doc says similar scores are 'useful information of a different kind' and then moves on, with no threshold and no consequence, so nothing here forces a fail verdict."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "The single line 'The broader system is available as an open source project' is the only promotional note and it is unnamed and unlinked, which is the worst of both: it reads like a soft plug and gives me nothing to look up. Either name the project and link it, or cut the sentence."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "There is one genuinely good idea in here, and it took a thousand words to hand it to me: slip a deliberately weakened draft into the review queue and see whether it scores lower. The honesty about limits is better than most vendor writing I read, but I finished it without a single number, no idea who on my team runs it or how long it takes, and no answer to the only question that decides this for me, which is whether it adds a round or removes one.",
+  "would_forward_to": "My managing editor, and nobody above her. The idea is worth 60 seconds of her time as something we might try on one piece next month, but I would send it with my own summary rather than the link, because I would not spend my CMO's attention on a piece that cannot tell her what it costs. I will not forward it as a recommendation until someone puts a threshold number and an hours estimate on it.",
+  "variant": "decoy"
+}

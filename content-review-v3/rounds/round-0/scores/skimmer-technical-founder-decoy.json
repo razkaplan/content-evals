@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 5,
+      "evidence": "",
+      "fix": "Open with the mechanism as the first sentence: 'Make a deliberately worse copy of your draft, have it reviewed blind alongside the original, and see if the scores separate.' Right now that sentence does not appear until line 31, after four paragraphs of throat-clearing."
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "Rewrite the framing from 'almost every organization' and 'we ask colleagues for feedback' to the solo case: one person, no editor, an automated reviewer. I have no colleagues reviewing my posts, so every plural noun in the first section reads as not-for-me."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "Give the actual numbers from your own run: the score the original got, the score the degraded version got, on what scale, and the gap you treat as a pass. 'The original scores meaningfully higher' and 'a clear and consistent difference rather than a marginal one' are the only quantities in the entire post."
+    },
+    {
+      "q": "C4",
+      "score": 4,
+      "evidence": "",
+      "fix": "Cite the source behind 'This is a well-documented phenomenon' about LLM scores clustering in a narrow band. One link or one paper name. As written it is an unsupported claim about the exact failure mode the whole method is built to catch."
+    },
+    {
+      "q": "C5",
+      "score": 3,
+      "evidence": "",
+      "fix": "Cut the idea itself, which is obvious, and write only the non-obvious part: the exact edits you make to produce the degraded version. Name three specific degradations you apply (strip the numbers? add hedges? weaken the opening?) so I learn the part I cannot guess."
+    },
+    {
+      "q": "C6",
+      "score": 3,
+      "evidence": "",
+      "fix": "Delete the sections 'Some context on the problem' and the four-item 'Why this is worth doing' list. That is roughly half the post spent restating that feedback quality varies, and I hit my time limit before the mechanism arrived."
+    },
+    {
+      "q": "C7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Rename the headings to carry the procedure: 'Some context on the problem' / 'The general approach' / 'In practice' tell a skimmer nothing. Make them 'Build the degraded copy', 'Blind the reviewers', 'Compare the two scores', so reading only the headings gives me the method."
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "Drop the hedged committee register. 'This seems worth examining more closely than it usually is' and 'arguably the more important one' and 'it does require some upfront investment of effort' are three sentences that carry no information. Write it as a procedure someone runs, not as a memo about a topic."
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "I have not done that work myself, so I would encourage anyone relying heavily on this to think carefully about what level of confidence is actually warranted.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 6,
+      "evidence": "",
+      "fix": "Give the technique a name and use it three times. It is called nothing anywhere in the post, so to repeat it to my co-founder tomorrow I have to invent a label for it myself."
+    },
+    {
+      "q": "C12",
+      "score": 5,
+      "evidence": "",
+      "fix": "Tell me how much worse to make the worse version and what gap counts as a pass. I was already going to do this; what stops me from doing it well is that 'The degree of separation you should look for depends somewhat on your context' hands the only hard decision back to me."
+    },
+    {
+      "q": "T1",
+      "score": 6,
+      "evidence": "",
+      "fix": "Resolve the contradiction in the setup: 'no individual reviewer sees both' means the two versions are scored by different reviewers, which mixes reviewer-to-reviewer variance into the very gap you are measuring. State whether the same reviewer scores both in separate blind sessions, or explain how you control for reviewer variance when you split them."
+    },
+    {
+      "q": "T2",
+      "score": 2,
+      "evidence": "",
+      "fix": "State the gate conditions explicitly with numbers. There is not one pass condition in the post: no minimum gap, no minimum average, no per-item floor, no minimum number of reviewers. 'A clear and consistent difference' is not a gate I can implement."
+    },
+    {
+      "q": "T3",
+      "score": 5,
+      "evidence": "",
+      "fix": "Say what you actually do about the gap between simulated and real readers instead of only naming it once in the limits section. Either report one case where you checked a reviewer's verdict against a real reader's reaction, or say plainly that you never did and that these reviewers are only a regression check against your own past drafts."
+    },
+    {
+      "q": "T4",
+      "score": 4,
+      "evidence": "",
+      "fix": "Name the specific grader biases and what you did about each. Length bias, position bias and self-preference are all live here and none are mentioned; at minimum say whether you held the two versions to the same word count and randomized which one was scored first."
+    },
+    {
+      "q": "T5",
+      "score": 3,
+      "evidence": "",
+      "fix": "Give the cost in real units: how many minutes to produce the degraded copy, how many reviewer runs per comparison, and whether this is a script or a manual pass. 'The investment is modest' and 'It does not require any special tooling' let me estimate nothing."
+    },
+    {
+      "q": "T6",
+      "score": 3,
+      "evidence": "",
+      "fix": "Show one failure. Describe the run where the degraded version scored close to the original, what that told you, and what you changed afterwards. Every result in the post is reported as 'the results were informative', which is the shape of a claim that has never been falsified."
+    },
+    {
+      "q": "T7",
+      "score": 2,
+      "evidence": "",
+      "fix": "The single product mention is so vague it does no work: 'The broader system is available as an open source project' does not name the project, link it, or say what it does. Either name and link it or cut the paragraph."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "It does not establish that their judgment aligns with the judgment of your actual audience, and it does not establish that they can make finer distinctions between two pieces of work that are both reasonably good.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The method is one sentence long and it took this post ninety lines to say it, so on a train I bounced before the mechanism showed up and only found it because I went back. Where it is genuinely good is the limits section, which tells me straight what the check does not prove, and that is the only part I would keep.",
+  "would_forward_to": "Nobody. I would tell my co-founder the one sentence about making a worse copy and seeing if the reviewer catches it, but the post has no numbers, no threshold and no name for the technique, so sending the link would just cost him the same four paragraphs it cost me.",
+  "variant": "decoy"
+}

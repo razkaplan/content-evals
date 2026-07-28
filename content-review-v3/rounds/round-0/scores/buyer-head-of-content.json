@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "One round fixed the two loudest complaints, both scores jumped, and clarity, effort and credibility each fell about half a point, because the fixes arrived as 83 extra words.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Fix the standard-deviation sentence in 'Why 2.5'. It says to 'run the same pair through five reviewers and use three times the standard deviation of their disagreement' and then reports 'Mine came out at 0.05 across two identical runs'. Five reviewers and two identical runs are not the same measurement, and 0.05 is never given a unit. State what the 0.05 is the standard deviation of (score points on which item, across what) and use the same n in both halves of the sentence."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "The default reader here is technical: the payoff list ends 'a draft, a design, a pull request, a strategy memo', and the opening frames the problem as 'a language model asked to score prose'. In the 'Doing it without any tooling' section, translate the failure case into editorial-operations terms once: say what it means for a team shipping a fixed number of pieces a month if the second reviewer does not discriminate, i.e. that round is costing days of cycle time and buying nothing."
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "Answer whether this adds a step or replaces one. Add one line to 'The recipe' saying the decoy check is a one-time calibration run on the reviewer, not a per-piece step, and name the re-run trigger: every new reviewer, and every N months to catch the drift the piece already warns about."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise. Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "Write the bad version. Find out whether anyone notices.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "Send A to two colleagues and B to two others, with the same three questions and the same 1-to-10 scale. Collect four numbers.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the gap is smaller than that, stop. Your reviewer cannot reliably tell a good draft from a degraded one, so nothing they tell you about your next revision means anything. Fix the reviewer before you fix the draft.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 5,
+      "evidence": "",
+      "fix": "Only one gate is ever defined, the 2.5 point gap. The closing paragraph refers to 'a gate the grader cannot argue with' as if it were plural and named, but never enumerates it. List the loop's gate conditions in one short block, with the threshold value and the one failure each catches, so a reader can name two without opening the repo."
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Leniency and position bias are named and mitigated by isolation, but self-preference is not mentioned once. State plainly that the grader is a model scoring drafts a model helped write, and either name the control for it or say there is none. Right now a reader has to notice that gap unassisted."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Three different durations are given for the same procedure: 'about twenty minutes' in the intro, 'takes an afternoon' and 'fifteen minutes' in the no-tooling section, and 'two minutes' with a model. Replace them with one line that separates my time from my reviewers' time, e.g. 15 minutes for me to write B plus roughly 10 minutes each from four reviewers, same-day turnaround. And print the three questions verbatim instead of saying 'the same three questions', because inventing them is the step that would actually stall me."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "I mostly disagree with the statement: the usable method comes before the repo link, and the close explicitly hands away the free part ('The decoy check is the part you can steal in the next twenty minutes'). What keeps this from a 1 is one line of self-endorsement. Cut 'it is the single most useful thing I built this year' from the intro. It sits exactly where I am deciding whether this is a method or a pitch, and the 4.42 result later earns the same claim without asserting it."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "It shows your reviewer can separate a good draft from a sabotaged one. That is a low bar, cleared easily, and it is not the same as agreeing with real readers or ranking two competent drafts against each other.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The no-tooling section is the reason I read past the first screen: four colleagues, an afternoon, nobody opening a terminal, and a limits section I could hand to my CMO without having to discover the caveats myself. What stops me from putting it in the process this week is that it never tells me whether this replaces a review round or adds one, and it quotes me three different durations for the same twenty-minute test.",
+  "would_forward_to": "My two senior editors, the ones whose feedback I would actually be testing, because I want them to see the method before I run it on them rather than after. Not the CMO yet, not until I can tell her what it costs in reviewer hours and that it does not let us skip talking to real customers.",
+  "variant": "candidate"
+}

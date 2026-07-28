@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "clarity, effort and credibility each fell about half a point, because the fixes arrived as 83 extra words",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "Fix the reviewer before you fix the draft.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Cut the sentence 'run the same pair through five reviewers and use three times the standard deviation of their disagreement. Mine came out at 0.05 across two identical runs' - it is the only place I stalled, I cannot act on it, and nothing I do changes because of it. Keep '2.5 is a calibrated guess' and move on."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "In 'What it caught for me', say at the first mention that the 'panel' and the 'six of seven reviewers' are LLM personas, not people. As written I read 'Six of seven reviewers connected them' as seven human colleagues and only worked out otherwise at 'reader personas built from real audience language' two sections later."
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "Step 3 says 'No reviewer is told that two versions exist' but never says what I do tell them. Add the one line I actually send my colleagues - the ask, the three questions, and how to word it so it does not feel like I am testing them. That is the thing that stops me doing this on Monday, not the method."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "Write the bad version. Find out whether anyone notices.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "Write B yourself, it takes fifteen minutes and you already know exactly how to make your own writing worse.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the gap is smaller than that, stop. Your reviewer cannot reliably tell a good draft from a degraded one, so nothing they tell you about your next revision means anything.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 6,
+      "evidence": "",
+      "fix": "The word 'gate' appears exactly once, at the very end ('a gate the grader cannot argue with'), with no definition. Either list the conditions where the recipe is - gap of at least 2.5, each reviewer sees exactly one version, the bad copy must stay plausible, same fixed questions both times - and label them the gate, or drop the word. Right now I can repeat the 2.5 rule and the no-one-sees-both rule but I would not know to call them gate conditions if my manager used that word back at me."
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Do not use 'I expected the researcher on the panel to attack the premise that simulated readers mean anything. That scored 7.14' as evidence. That is a simulated reader scoring the objection about simulated readers, which proves nothing and made me trust the rest of the numbers less. Either use the human-ranked comparison, or make that paragraph about her second doubt only."
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "You handle two grader problems - it inflates ('8.5 for anything competent') and it prefers what it saw first - and the fix for both is isolation. Add the third one I actually worry about: what happens when the model scoring the draft is the same model that helped write it. Say whether the decoy check catches that or not."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "The headcount does not match. The recipe says send A to two colleagues and B to two others, which is four people, and the closing says 'a text editor and two colleagues'. Pick one and say it twice. Four favours at a 25-person company is a different ask from two, and I need to know which one I am budgeting for before I start."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly this reads as method, not product, and the split at the end is the reason ('the loop is the part you would have to adopt. The decoy check is the part you can steal'). The one line that smells like a launch post is 'it is the single most useful thing I built this year' in paragraph two, before I know what the thing even is. Cut it or move it after the recipe."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first piece about AI and writing that gave me something to do tonight instead of a thing to feel behind about, and 'write the bad version and see if anyone notices' is a sentence I can say out loud in a meeting without getting a follow-up I cannot answer. It lost me twice: I could not tell whether the seven reviewers who caught the TODO were people or software, and the standard deviation paragraph is not for me.",
+  "would_forward_to": "My manager, but with a caveat, because the actual pitch to her is not 'let us buy an AI reviewer', it is 'let me spend one afternoon finding out whether our review cycle is noise'. I would not forward it to the founder or the head of demand gen, because the honest version of what it says is that their notes might not survive the test, and I am not walking into that conversation with a link.",
+  "variant": "candidate-repeat"
+}

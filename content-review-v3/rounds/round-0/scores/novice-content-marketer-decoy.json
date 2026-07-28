@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "Name the conflicting-reviewers case explicitly: what do I do when two reviewers both pass this check and still give me opposite notes on the same paragraph? That is the situation I am actually in, and the piece never touches it."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "Show one real before/after pair: the original paragraph, the deliberately weakened version of that same paragraph, and the two scores each one got. Right now 'in several cases they surfaced issues in drafts' names zero issues and zero numbers."
+    },
+    {
+      "q": "C4",
+      "score": 4,
+      "evidence": "",
+      "fix": "Cite a source for 'This is a well-documented phenomenon' about models clustering in a narrow band. Link the study or name it, because right now the one factual claim in the piece is backed by the word 'well-documented' and nothing else."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 4,
+      "evidence": "",
+      "fix": "Cut the first two sections. 'I have been thinking about this problem for some time now' and 'quality assessment is subjective' are 25 lines before the actual instruction. Open on line one with: make a worse copy of your draft, hand both out without saying so, compare the scores."
+    },
+    {
+      "q": "C7",
+      "score": 6,
+      "evidence": "",
+      "fix": "Rename 'The general approach' to a how-to heading and number the steps 1-2-3 (make the weak copy / split reviewers / compare). As written, the only section that tells me what to do is titled the same vague way as the sections that do not."
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "Replace the abstract 'a piece of work' with one running example from my world: a 700-word blog post going to three reviewers. The piece says 'organizational culture' and 'quality assessment' more often than it says 'draft'."
+    },
+    {
+      "q": "C9",
+      "score": 3,
+      "evidence": "",
+      "fix": "Address the ethics of doing this to human colleagues. The piece requires that 'nobody is aware that more than one version is in circulation' and then never says whether I tell my manager afterward, or how to run this without it landing as a trick on someone whose review I depend on. That was my loudest thought while reading and it is not mentioned once."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "I have not done that work myself, so I would encourage anyone relying heavily on this to think carefully about what level of confidence is actually warranted.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 7,
+      "evidence": "",
+      "fix": "Give me one concrete recipe for making the bad copy, e.g. 'swap every specific number for a vague phrase and delete the examples.' The piece tells me the calibration 'takes a bit of practice' and then leaves me alone with it, which is the exact step where I would stall before sending anything to a colleague."
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 2,
+      "evidence": "",
+      "fix": "State the actual pass conditions with numbers. The piece says 'The degree of separation you should look for depends somewhat on your context and on the scale you are using' and stops there, so I have no condition to name and nothing to tell my manager. Give at least two: a minimum score gap between the two versions, and a minimum number of reviewers who must rank them in the right order."
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "After conceding that this 'does not establish that their judgment aligns with the judgment of your actual audience,' say what to run alongside it. One named real-reader check (five customer calls, a reply-rate test, anything) would turn the concession into advice instead of a shrug."
+    },
+    {
+      "q": "T4",
+      "score": 5,
+      "evidence": "",
+      "fix": "Name the specific biases and say what was done about each. The piece names one tendency ('cluster in a fairly narrow band') and handles none of them explicitly. At minimum, say whether the two versions were shown in a randomized order, since otherwise whichever one goes first gets the better score and the whole comparison is meaningless."
+    },
+    {
+      "q": "T5",
+      "score": 6,
+      "evidence": "",
+      "fix": "Say how long it took you, in hours, to run this once on one post, including making the weakened copy. 'The investment is modest' is not something I can plan an evening around."
+    },
+    {
+      "q": "T6",
+      "score": 4,
+      "evidence": "",
+      "fix": "Show one run where the check actually failed: the reviewer who scored the weak version the same as the original, and what the two numbers were. As written, the failure case is one sentence of theory ('If the two versions score similarly, that is useful information of a different kind') and I have no reason to believe this ever comes back negative."
+    },
+    {
+      "q": "T7",
+      "score": 4,
+      "evidence": "",
+      "fix": "Either name the open source project and link it, or cut the two paragraphs about 'the broader system I built' entirely. A nameless plug at the end reads worse than an honest one, because I cannot tell whether the whole essay exists to set it up."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "It does not establish that their judgment aligns with the judgment of your actual audience, and it does not establish that they can make finer distinctions between two pieces of work that are both reasonably good.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "There is one genuinely good idea buried in here, which is that I can find out whether my reviewers are actually reading by handing someone a deliberately worse copy, and the section admitting what it does not prove is the most honest thing I have read on a marketing blog in a while. But it took a hundred lines to say that, there is not a single number or example anywhere in it, and it never once mentions that I would be quietly testing coworkers I have to work with on Monday.",
+  "would_forward_to": "Nobody. I would use the idea myself and describe it to my manager in one sentence, but I would not send her the piece, because she would skim the first two paragraphs, find no example and no numbers, and I would look like I forward things I have not read.",
+  "variant": "decoy"
+}

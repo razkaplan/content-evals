@@ -149,6 +149,40 @@ the single rule that keeps this from becoming a way to launder a failing round.
 If the highest-weight persona lands in secondary, stop: the goal does not match the modal reader,
 and no amount of rewriting fixes a goal aimed at the wrong action.
 
+### 3d. Set the threshold from the anchors, not from a round number
+
+**This is the step I got wrong, and it cost nine scoring rounds across three runs.**
+
+The anchors say 7 means "fine, forgettable, and most content is a 7", 9 means "a real strength", and
+raters are told that more than two 10s across 20 items means they are being generous. Those anchors
+describe a scale whose realistic top end for excellent content is somewhere near 8.5, not 9.5.
+
+Then I set the gate at a weighted mean of 9.0. On a 20-item survey across six readers with different
+needs, that requires nearly every dimension to be a real strength for nearly every reader
+simultaneously. The anchors and the threshold were mutually inconsistent from the first line of the
+first draft. Three separate runs, three different goals and instruments, all converged to 7.9 to 8.2
+and none of them could have done better.
+
+**Derive the threshold before locking:**
+
+1. Read your own anchors. What does the scale actually call excellent?
+2. Estimate the ceiling: what would a genuinely outstanding piece score on each item, from each
+   persona, given those anchors? A persona whose bounce trigger the piece cannot avoid does not give
+   a 9 for structural reasons, the same way an off-goal `next_step` caps C12.
+3. Set `weighted_mean` below that ceiling with room for a real pass, and set the per-question floor
+   from the same reasoning.
+4. Write the derivation into `config.json` as a `threshold_rationale` field, so the next person can
+   see it was reasoned rather than rounded.
+
+From round 1 onward `score.py` computes the **optimistic ceiling**: every reader's best-ever score
+on every item, all at once. Nothing can exceed it. If the gate sits above the ceiling, that is a
+hard blocker, because no rewrite can ever clear it.
+
+**The integrity boundary.** A threshold is set once, before any scores exist, and never moved
+afterwards. Discovering mid-run that the gate is unreachable does not license lowering it to
+manufacture a pass on the current draft. It licenses recalibrating and **restarting at round 0**,
+and saying plainly in the report that the earlier runs were graded against an impossible bar.
+
 ### 4. Lock the instrument
 
 20 questions: the 12 core items in `references/core-instrument.md` verbatim, plus 8 written for

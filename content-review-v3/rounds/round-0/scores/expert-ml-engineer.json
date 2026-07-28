@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "re-scoring it later tells you whether your reviewers have drifted, which is the failure mode you will never notice from the inside",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 7,
+      "evidence": "",
+      "fix": "State the judge configuration behind the 4.42 gap: which model, what temperature, and how many graders scored each version. A gap of 4.42 means one thing if it is seven persona prompts on one model at temp 1 and something completely different if it is one model at temp 0."
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Replace 'Mine came out at 0.05 across two identical runs' with a test-retest over at least five repeated runs of the same document at a stated temperature and seed. A standard deviation computed from n=2 cannot support a threshold derivation, and the piece then uses it to justify keeping 2.5."
+    },
+    {
+      "q": "C5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Add a short paragraph placing the decoy check against the controls an eval engineer already runs: pairwise scoring against a fixed reference, perturbation tests, and position-swap controls. Say explicitly what the decoy catches that those three do not."
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "Name the effects in the vocabulary this audience already uses. Call 'will just prefer whichever came first' position bias, call the 83-extra-words result verbosity bias, and call the '8.5 for anything competent' opening leniency. Right now the piece describes four known judge biases without using a single one of their names, which reads as someone who has not met them in the literature."
+    },
+    {
+      "q": "C9",
+      "score": 5,
+      "evidence": "",
+      "fix": "Answer the question the design raises and never states: why isolated absolute 1-to-10 scores instead of pairwise A-vs-B with randomized presentation order. The piece rejects the pairwise setup in a single unsupported clause, 'A single grader shown both will just prefer whichever came first'. Show the order-swap measurement that justifies that rejection, or say plainly that it was not measured."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "Write the bad version. Find out whether anyone notices.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "The decoy check is the part you can steal in the next twenty minutes",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "Fix the reviewer before you fix the draft.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Enumerate the gate conditions in one list with what each one catches, because right now I have to assemble them from four different sections: gap of at least 2.5 (reviewer does not discriminate), strict isolation with no reviewer seeing both (order contamination), decoy must stay plausible rather than a strawman (inflated gap from a ceiling effect), and the retained decoy re-scored later (drift)."
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 4,
+      "evidence": "",
+      "fix": "Add a section that names self-preference, verbosity, position, and leniency bias and states for each whether the decoy check controls it, mitigates it, or leaves it open. Specifically disclose whether the grader model scored text that the same model family helped write, which is the self-preference case and is not mentioned anywhere. The piece observes a length effect ('the fixes arrived as 83 extra words') and an order effect and treats both as incidental findings rather than as named, controlled-for biases."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Show one run where the gap actually came in under 2.5 and what was done about it. The post says the repo contains runs 'where it failed its own bar' but every number in the piece is from a run that passed at 4.42, so the failure mode is described and never demonstrated."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Cut the 'the review tool I had just built' framing from the case study or introduce the tool once at the top. Saving the product reveal for 'Where this came from' is the only thing that gives an otherwise self-contained method piece a launch-post aftertaste."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The limits section is the most honest thing I have read in an eval post this year, and the technique is cheap enough that I will run it against my extraction judge this week. What keeps it from being the piece I hand to a junior is that it walks past four named judge biases without naming one of them, and never says why it stayed on absolute 1-to-10 scoring instead of pairwise against a fixed reference.",
+  "would_forward_to": "My eval-infra counterpart on the search team, with the caveat that he should read 'What it does not prove' first and ignore the 2.5 number as a calibrated guess rather than a derived threshold. Not forwarding it to the wider ML channel yet, because someone there will ask about self-preference and verbosity bias in the first reply and the post has no answer.",
+  "variant": "candidate"
+}

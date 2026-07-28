@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 9,
+      "evidence": "There is a cheap test for this, borrowed from how you would validate any instrument. It takes about twenty minutes, needs no tooling",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "Or they do not, in which case you have been rewriting to feedback that was noise, possibly for years.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "clarity, effort and credibility each fell about half a point, because the fixes arrived as 83 extra words",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move 'What it caught for me' directly after 'The recipe'. The 4.42 gap, the TODO that read as fake results, and the 83-words regression are the only things that made the read worth it, and they sit seven sections down behind a section arguing about why the threshold is 2.5."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "along with every scorecard from the runs above, including the ones where it failed its own bar",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "Write the bad version. Find out whether anyone notices.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 10,
+      "evidence": "Write B yourself, it takes fifteen minutes and you already know exactly how to make your own writing worse.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the gap is smaller than that, stop. Your reviewer cannot reliably tell a good draft from a degraded one",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 5,
+      "evidence": "",
+      "fix": "There is exactly one gate condition in the piece, the 2.5-point gap. 'a gate the grader cannot argue with' is named and never opened. List the loop's actual gate conditions with the number attached to each and what each one catches, e.g. the minimum average, the per-reviewer floor, the re-run agreement threshold."
+    },
+    {
+      "q": "T3",
+      "score": 6,
+      "evidence": "",
+      "fix": "The objection gets one concessive clause, 'it is not the same as agreeing with real readers', and then the piece routes around it by offering the human version. Add one sentence saying what a decoy-checked simulated panel tells you that two real colleagues do not, e.g. that it re-scores the same draft identically so you can attribute a score change to the edit."
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 9,
+      "evidence": "with a text editor and two colleagues",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Reconcile the two numbers. You report run-to-run disagreement of 0.05 and then keep a 2.5 floor described as 'a calibrated guess'. Report the gap an actually-bad grader produced in one of your runs, so the reader can see the floor bind on something instead of taking it on faith."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "The one thing that pushed me toward agreeing: the worked example is 'the launch post for the review tool I had just built', so the demo and the product are the same object. Run the section on a draft that has nothing to do with the tool."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The mechanism is in the first twelve lines and costs fifteen minutes, which is the only reason I read past the fold on a train. I would have to dig for the good part, the 4.62 credibility score on a draft he was about to ship, because it is buried under an argument about why the threshold is 2.5.",
+  "would_forward_to": "My co-founder, because I can state the whole thing in one sentence: write a deliberately worse version of the draft, score both blind, and if the reviewer cannot tell them apart, their feedback is noise.",
+  "variant": "candidate"
+}

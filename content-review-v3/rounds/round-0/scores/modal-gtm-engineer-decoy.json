@@ -1,0 +1,128 @@
+{
+  "persona_id": "modal-gtm-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move the mechanism into the first three lines. Right now the procedure ('make a deliberately worse copy, have reviewers score both blind, compare the gap') does not appear until line 31, after two full sections of throat-clearing. Open with those two sentences and cut 'I have been thinking about this problem for some time now'."
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "The framing is 'organizations reviewing written work' when the live version of my problem is an LLM grader inside a harness. Say which model did the grading, on what scale, against what rubric, in one concrete paragraph, instead of the generic 'when the reviewer is an automated system rather than a person'."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "There is not one number in the whole piece. Give the observed pair: original scored X, decoy scored Y, on a 1-N scale, across M reviewers. 'The degree of separation you should look for depends somewhat on your context' is the exact sentence to replace with a number."
+    },
+    {
+      "q": "C4",
+      "score": 4,
+      "evidence": "",
+      "fix": "Show one actual run. 'The results were informative' is the entire evidence base for a year of use. Replace it with a single before/after score pair from one real draft, and say which reviewer produced it."
+    },
+    {
+      "q": "C5",
+      "score": 5,
+      "evidence": "",
+      "fix": "A deliberately-degraded control is a negative control, which anyone who has built an eval already knows. Say explicitly what this adds over a standard negative control or a known-answer test, or drop the claim to novelty and pitch it as 'apply the ML negative control to editorial review'."
+    },
+    {
+      "q": "C6",
+      "score": 3,
+      "evidence": "",
+      "fix": "The payload is about 200 words and the piece is 1,100. Delete 'Some context on the problem' and 'Why this is worth doing' entirely; the four benefits listed (confidence, surfacing disengaged reviewers, fixed reference point, culture) are predictable from the mechanism and cost me half my reading time."
+    },
+    {
+      "q": "C7",
+      "score": 6,
+      "evidence": "",
+      "fix": "The headers carry no information: 'The general approach', 'Things to keep in mind', 'In practice'. Rename them to the steps, e.g. 'Build the decoy', 'Run it blind', 'Read the gap', 'What it does not prove', so a skimmer can jump straight to the procedure."
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "Nothing in my vocabulary appears. Write 'LLM-as-judge', 'rubric', 'grader', 'run' instead of 'automated system', 'assessment', 'the exercise'. 'Language models in particular have a tendency to produce assessments that cluster in a fairly narrow band' should read as score compression on a judge model, named as such."
+    },
+    {
+      "q": "C9",
+      "score": 4,
+      "evidence": "",
+      "fix": "My biggest doubt the whole way down was 'has this ever actually run', and it is never answered. Add the case where the gap came out small or inverted, and say what you changed after it. That is the one paragraph I was reading for."
+    },
+    {
+      "q": "C10",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 7,
+      "evidence": "",
+      "fix": "The technique is never given a name, so I have nothing to say to a colleague except a sentence of description. Name it in the piece ('decoy', 'planted control', whatever) and use that name three times so it survives the retelling."
+    },
+    {
+      "q": "C12",
+      "score": 3,
+      "evidence": "",
+      "fix": "I cannot rebuild this from what is here, so I will not be posting it anywhere. Specify the degradation recipe as operations I can run (which properties you strip, whether length is held constant, how many passes) and the pass threshold you use. 'Getting that calibration right takes a bit of practice' is where the whole build estimate dies."
+    },
+    {
+      "q": "T1",
+      "score": 7,
+      "evidence": "",
+      "fix": "I can explain the why but not the what precisely, because there is no example. Include one short before/after passage showing an original paragraph and its degraded twin, so 'lower quality but still reasonably plausible' has a referent."
+    },
+    {
+      "q": "T2",
+      "score": 2,
+      "evidence": "",
+      "fix": "There is exactly one gate here and it has no threshold: 'the original scores meaningfully higher'. List the gates as conditions with numbers, e.g. 'decoy must land at least 1.5 below the original on the weighted mean, and no individual reviewer may score the decoy at or above the original', and say what each one catches."
+    },
+    {
+      "q": "T3",
+      "score": 6,
+      "evidence": "",
+      "fix": "It concedes the point and stops: it says the exercise does not establish alignment with the actual audience, then moves on. Say which decisions you are willing to make on simulated reviewers alone and which ones you escalate to real readers. A concession without a decision rule is not an answer to the objection."
+    },
+    {
+      "q": "T4",
+      "score": 4,
+      "evidence": "",
+      "fix": "Only score compression is named; self-preference, verbosity and position bias are not. At minimum say whether the decoy was held to the same length as the original, since length alone moves judge scores, and whether presentation order was randomized."
+    },
+    {
+      "q": "T5",
+      "score": 4,
+      "evidence": "",
+      "fix": "The cheap part is specified and the expensive part is hand-waved, so I cannot size the build. Give the concrete degradation operations you applied, in order, and how many attempts it took before the decoy was plausible but weaker."
+    },
+    {
+      "q": "T6",
+      "score": 3,
+      "evidence": "",
+      "fix": "The 'always passes' idea is only gestured at, via 'If the two versions score similarly, that is useful information of a different kind'. Earn it: show one run where the reviewers failed to separate the two, name what was wrong with the setup, and show the gap after the fix."
+    },
+    {
+      "q": "T7",
+      "score": 2,
+      "evidence": "",
+      "fix": "I disagree with the statement, and the opposite failure bites me instead: the project is mentioned once, unnamed and unlinked, as 'available as an open source project'. Name it and link it, so the methodology has an artifact I can actually open."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The scoping section is the honest part of this piece and I respect it, but a post that spends a year running a technique and reports zero numbers reads to me like a design doc, not a result. I came for the degradation recipe and the threshold and got 'getting that calibration right takes a bit of practice', which is precisely the part I would have had to figure out myself anyway.",
+  "would_forward_to": "Nobody. My bar for the AI engineering Slack is a mechanism plus evidence it survived contact with reality, and this has half of one: the mechanism is a paragraph anyone could have written from first principles, and there is not a single score, threshold, or run behind it. If the open source project were named and linked I would have forwarded the link and skipped the post.",
+  "variant": "decoy"
+}

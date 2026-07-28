@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Add one paragraph on what the decoy check does and does not tell you when the reviewers are simulated personas rather than humans. That specific case is the request sitting in my inbox, and the piece runs both cases under one word without ever separating them."
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Stop reporting two-decimal scores off seven raters. 4.42, 7.14, 5.47, 4.62 imply a precision seven observations cannot support. Report each as a whole number plus the spread and n, e.g. 'credibility 4.6, range 3 to 7, n=7', or drop the decimals entirely."
+    },
+    {
+      "q": "C5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Name the existing technique. This is a manipulation check plus known-groups validity, which is fifty years old in psychometrics. Say so in the first paragraph instead of 'the single most useful thing I built this year', and cite one source. Naming it costs nothing and lets me trace it to literature I already trust rather than to your afternoon."
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "Use two distinct words and hold the line. 'Rater' for humans, 'grader' for the model. Right now 'reviewer' covers both inside the same sentence ('The version above works with humans'), so I cannot tell which claims were established on people and which on a model without reconstructing it myself."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "Address the circularity. If the personas and the grader are the same model, a passing decoy check may only show the model can detect degradation of the kind that model would itself produce. State whether persona generation and scoring share a model, and report the gap when they do not."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "If the gap is smaller than that, stop. Your reviewer cannot reliably tell a good draft from a degraded one, so nothing they tell you about your next revision means anything.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 5,
+      "evidence": "",
+      "fix": "Enumerate the gate. The piece names exactly one condition, the 2.5 point A-over-B gap, then refers to 'a gate the grader cannot argue with' without saying what is in it. List the conditions with a number each, for example the aggregate threshold, the per-persona floor, and the per-question floor, and one line on what each one catches that the others miss."
+    },
+    {
+      "q": "T3",
+      "score": 6,
+      "evidence": "",
+      "fix": "Separate two different claims that the results section merges. 'The panel found a real defect in the artifact' (the TODO next to a results sentence, objectively checkable) is not the same as 'the panel predicted how readers would react' (never verified against a reader). Say which of the reported findings are of the first kind and which of the second, and admit the second kind is unvalidated. As written, the concession that this 'is not the same as agreeing with real readers' sits three sections above a results section that then treats panel complaints as reader signal."
+    },
+    {
+      "q": "T4",
+      "score": 5,
+      "evidence": "",
+      "fix": "State whether the seven personas are seven independent calls in seven separate contexts or one call emitting seven voices, and report agreement between them. 'Six of seven reviewers connected them' is one observation, not six, if they came out of a single generation. Also: 0.05 standard deviation across two identical runs is not reassuring, it is near-deterministic output, which is precision without any evidence of validity. The piece reports that figure and moves on."
+    },
+    {
+      "q": "T5",
+      "score": 9,
+      "evidence": "Send A to two colleagues and B to two others, with the same three questions and the same 1-to-10 scale. Collect four numbers.",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Show one run in the post where the decoy gap came in under 2.5, and what you did next. The repo is said to hold 'the ones where it failed its own bar' but every number in the piece itself is a pass (4.42 against a 2.5 floor). A gate that is only ever shown passing is exactly the thing the piece warns about."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "The one section that reads promotional is 'What it caught for me', where the worked example is the launch post for the author's own review tool, scored by the author's own panel. Use a neutral artifact instead, a strategy memo or a pull request description, so the results section is not the product demonstrated on itself."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "I went looking for the caveat first, the way I always do, and it was already there in its own section, before the victory lap, in the author's own words rather than dragged out of him. The methodology underneath is thinner than the honesty around it, seven raters reported to two decimals with no word on whether they are seven independent observations or one model doing voices, but I would rather argue with someone who tells me the bar is low than with someone selling me a panel.",
+  "would_forward_to": "The VP who sent me the synthetic-user deck last quarter, and my two research leads. Not as an endorsement of simulated panels, as a price of entry: if you want me to look at panel output, show me the decoy gap first. It saves me writing the memo a fifth time.",
+  "variant": "candidate"
+}

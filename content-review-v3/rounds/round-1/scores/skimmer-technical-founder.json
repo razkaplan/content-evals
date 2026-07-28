@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 9,
+      "evidence": "before you trust an instrument, show it can separate two groups you already know differ. Nobody seems to run it on writing reviews. It takes about twenty minutes and needs no tooling.",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "Psychometrics has had it for fifty years under two names, the manipulation check and known-groups validity",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "Name the thing in the language a dev-tools reader already has: the decoy is a golden-file regression test for your reviewer, the kept copy is the fixture, the 2.5 gap is the assertion. One sentence saying that, near the top of 'Then keep the degraded copy', would make the whole piece land as CI rather than as psychometrics."
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "Self-preference | **Open, and worst in my own setup.** A model graded prose that a model helped write, for a tool I built. Isolation cannot fix that, because the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "If you want a principled number rather than a calibrated guess, run the same pair through five reviewers and use three times the standard deviation of their disagreement. Mine came out at 0.05 across two identical runs, which would put the floor far lower than 2.5. I kept the stricter number.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "Write the bad version. Find out whether anyone notices.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "Write B yourself, it takes fifteen minutes and you already know exactly how to make your own writing worse.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the gap is smaller than that, stop. Your reviewer cannot reliably tell a good draft from a degraded one, so nothing they tell you about your next revision means anything. Fix the reviewer before you fix the draft.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Row 2 of the gate table, 'Every reviewer at or above their floor', is the only condition with no number in it and no definition of 'their floor'. Give it a value or say how a per-reviewer floor gets set (fixed 8.0 for everyone? set from that reviewer's own historical mean?). As written I can name three of the four conditions operationally and have to skip that one."
+    },
+    {
+      "q": "T3",
+      "score": 6,
+      "evidence": "",
+      "fix": "Cut or reframe the 7.14 line. Using a simulated researcher's score on 'do simulated readers mean anything' as evidence about whether simulated readers mean anything is circular, and I noticed it on a 45-second read. Rest the answer entirely on the unrun rank-correlation study you already name, and say plainly that a synthetic panelist approving of synthetic panels is worth zero."
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The documented bias I actually worry about, that judge models are bad at absolute numbers in a fixed interval, is never named in the bias table, and then the piece leans on absolute numbers anyway ('scored 4.62 out of 10 on credibility'). Add a row: 'Absolute score calibration | Not trusted. Only the A-minus-B gap is load-bearing', and then report the credibility finding as a gap against B rather than as a raw 4.62."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "The two-colleague path is fully costed and the model path is not. 'With a model in the loop it takes two minutes' is the headline, but the only build detail is a passing mention of 'seven separate calls in seven separate contexts' buried under the bias section. Add one line with the real setup cost: how many calls, one persona prompt each with no shared history, and roughly what a run costs in dollars."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "The one thing that keeps this from reading as pure methodology is that the only worked example is the launch post for the author's own review tool. Run the worked example on one of the other artifacts already listed, a pull request or a strategy memo, so the method is demonstrated somewhere other than the product it ships with."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise. Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "I knew what it was by line nine and the recipe was numbered before I had to scroll twice, which almost nothing I open from LinkedIn manages. The self-preference row and the 83-extra-words result are the parts that made me stop skimming, though the piece quietly trusts absolute scores from a grader it admits is only good at differences.",
+  "would_forward_to": "My co-founder, because the mechanism survives one sentence: write a deliberately worse copy of the draft, hand the two versions to different reviewers who do not know the other exists, and if the good one does not win by 2.5 points your reviewer is noise. That is the only test I have seen that I can run this week with a text editor and no tooling, and it is exactly the thing I was already planning to try on my next post.",
+  "variant": "candidate"
+}

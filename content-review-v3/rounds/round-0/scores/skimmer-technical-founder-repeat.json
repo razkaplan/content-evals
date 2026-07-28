@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "Fix the reviewer before you fix the draft.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Credibility scored 4.62 out of 10. I would have shipped it.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Say what \"Mine came out at 0.05 across two identical runs\" is 0.05 of: standard deviation of what quantity, on the 1-10 scale, across how many drafts. As written it is an unexplained number sitting next to the one number the whole method depends on."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "State at the moment 4.42 first appears that the panel is seven model-simulated reader personas, not seven humans. I did not learn what the reviewers actually were until the second-to-last section, and every number before that was being read against the wrong assumption."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "Write the bad version. Find out whether anyone notices.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 7,
+      "evidence": "",
+      "fix": "Give the solo version: I have no editor and no four colleagues to split A and B across. Spell out the model-reviewer setup in three lines (one fresh grader session per version, the fixed question list, never paste both), so someone with zero reviewers can run it tonight instead of being told it \"takes two minutes\" with a model and then pointed at a repo."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "Make B: a deliberately worse copy of A. Same topic, same length, same structure.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 3,
+      "evidence": "",
+      "fix": "There is exactly one gate condition in the piece (A beats B by 2.5) and one passing mention of \"a gate the grader cannot argue with\" that is never unpacked. List the gate conditions as a short block: the decoy gap floor, any per-question floor, any per-reviewer floor, and one line each on what that condition catches."
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Name the biases and pair each with its control. Position bias is handled (isolation, \"will just prefer whichever came first\") and leniency is gestured at (\"returns 8.5 for anything competent\"), but verbosity bias is never named, and the 83-words anecdote shows the panel punishing length, which is the opposite of the documented failure and needs a sentence explaining why."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "The residual smell is the case study being the launch post for the author's own tool plus a repo link in the body. Use a draft that has nothing to do with the tool as the worked example, and push the repo to a one-line footer."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "a passing decoy check licenses one claim only, that the grader is not returning noise",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "Forty-five seconds in I knew what it was, what it costs (twenty minutes and a text editor), and that I could run it without building anything, which almost nothing I open from LinkedIn manages. What stops it being a save-and-do-tonight is that I have no colleagues to split A and B across and the model version is one sentence long before it turns into a repo link.",
+  "would_forward_to": "My co-founder, with the line \"write a worse version of the doc and see if the reviewer notices\" as the whole message. It survives being described in one sentence, which is my only bar for forwarding.",
+  "variant": "candidate-repeat"
+}

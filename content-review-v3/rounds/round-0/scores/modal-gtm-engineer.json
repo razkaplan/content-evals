@@ -1,0 +1,128 @@
+{
+  "persona_id": "modal-gtm-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "The 'Why 2.5' paragraph made me stop and re-read. Fix the 0.05 sentence: say explicitly whether 0.05 is the standard deviation of disagreement across five reviewers or the test-retest delta of the mean across two identical runs, and then show the arithmetic of the floor it implies (3 x 0.05 = 0.15) instead of leaving the reader to guess which measurement produced it."
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Six of seven reviewers connected them and read the whole piece as asserting results that did not exist. Credibility scored 4.62 out of 10.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "Then keep the degraded copy. It is a fixed reference point, and re-scoring it later tells you whether your reviewers have drifted, which is the failure mode you will never notice from the inside.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "It shows your reviewer can separate a good draft from a sabotaged one. That is a low bar, cleared easily, and it is not the same as agreeing with real readers or ranking two competent drafts against each other.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "Write the bad version. Find out whether anyone notices.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "The decoy check is the part you can steal in the next twenty minutes, with a text editor and two colleagues, and it works on anything that gets reviewed: a draft, a design, a pull request, a strategy memo.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 5,
+      "evidence": "",
+      "fix": "Only one gate is actually stated in the piece: A minus B is at least 2.5. 'A gate the grader cannot argue with' is referenced but never enumerated. List the gate conditions as a short block with a threshold and a failure mode each, for example: (a) A minus B >= 2.5, catches a grader that cannot discriminate; (b) re-score of the kept decoy stays within X points of its original, catches drift; (c) same draft scored twice moves less than X, catches an unstable instrument. Right now I can name one and a half."
+    },
+    {
+      "q": "T3",
+      "score": 6,
+      "evidence": "",
+      "fix": "The piece concedes my objection ('not the same as agreeing with real readers') and then reports that a simulated researcher scored the premise 7.14, which is the simulation grading the simulation. Give me one instance of ground truth: name a single complaint the persona panel raised on this post, say what a real reader said about that same passage afterwards, and whether they matched. One confirmed or contradicted case beats another disclaimer."
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "One round fixed the two loudest complaints, both scores jumped, and clarity, effort and credibility each fell about half a point, because the fixes arrived as 83 extra words.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly this does not read as an announcement, because the recipe runs with a text editor and two colleagues and the tool shows up once. The one sentence that does smell like product copy is 'it is the single most useful thing I built this year' in the third paragraph. Cut that clause and let the 4.42 gap and the 4.62 credibility score carry the claim."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare methodology post where the mechanism is small enough to steal and the author still shows me the run, including the round where his own rewrite made the scores go down. What keeps it off my top shelf is that the gate is described as a single number in the post and as 'a gate' everywhere else, so if I rebuild the automated version this weekend I still have to invent the aggregation and the drift threshold myself.",
+  "would_forward_to": "My AI engineering Slack, where the LLM-as-a-judge thread has been going in circles for a month. It clears my bar because the decoy trick is runnable Monday with no install and the post reports numbers from a real run rather than describing a loop nobody has used. I would not send it to the content team as-is, because they will read the 2.5 threshold as a standard rather than the author's calibrated guess.",
+  "variant": "candidate"
+}

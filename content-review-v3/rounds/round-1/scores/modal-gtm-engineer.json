@@ -1,0 +1,128 @@
+{
+  "persona_id": "modal-gtm-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Run the check once on a non-prose artifact and report the gap. The close claims it works on 'a draft, a design, a pull request, a strategy memo', but every number in the piece comes from blog drafts, so I cannot tell whether the 2.5 floor survives on a PR description or a positioning memo, which is the thing I would actually gate."
+    },
+    {
+      "q": "C3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Name the grader and the questions. Say which model and version made the seven calls, and paste the exact wording of 'the same three questions' you tell people to send their colleagues. Both are one line each and both are load-bearing the moment I rebuild this."
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Reconcile the 0.05 number. You prescribe 'run the same pair through five reviewers and use three times the standard deviation of their disagreement', then report 'Mine came out at 0.05 across two identical runs.' Two runs cannot produce a between-reviewer standard deviation. State what 0.05 is the SD of, across how many reviewers and how many runs, or drop it."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "Make the 2.5 gap row one of the conditions table. As written the prose holds the first condition, the table holds four more, and a skimmer who lands on the table counts four conditions for a five-condition gate."
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "Open, and worst in my own setup. A model graded prose that a model helped write, for a tool I built. Isolation cannot fix that, because the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "The decoy check is the part you can steal in the next twenty minutes, with a text editor and two colleagues, and it works on anything that gets reviewed: a draft, a design, a pull request, a strategy memo.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Add one line saying whether any panel complaint was later confirmed by a human reader. Did a real reviewer of that launch post also flag the TODO-next-to-results problem? The piece concedes the panel is 'not the same as agreeing with real readers' and then never reports a single case where the simulated reader predicted a real one, which leaves my objection acknowledged but untested."
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Reverse-keyed, so this is low agreement: it reads as method first, product second, and the no-tooling section is what earns that. The residue is the 'Where this came from' section, which describes the loop's components before linking it. Cut it to one sentence plus the repo link and the last trace of announcement goes away."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise. Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare methodology post that shows what happened when it ran, and the part that sold me is the failure: a rewrite that fixed two complaints and quietly cost half a point on three others because it added 83 words. I still cannot rebuild it exactly as described because the grader model and the actual question set are never stated, so my weekend version will be a guess at those two pieces.",
+  "would_forward_to": "My AI engineering Slack, where I post things I have rebuilt. It clears my bar because it is a mechanism plus a real run with numbers, including one where the author would have shipped a broken draft, and the self-preference admission means I can post it without having to caveat it myself. I would not send it to my PMM colleagues yet, because there is no worked example on the artifacts they gate.",
+  "variant": "candidate"
+}

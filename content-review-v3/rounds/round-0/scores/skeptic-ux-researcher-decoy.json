@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Name the case where the reviewers are simulated people rather than human colleagues. That is the version of this argument I am actually having in my org, and the piece keeps 'automated system' and 'reviewer' interchangeable so I cannot tell whether it applies."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "Give one worked instance: the actual document reviewed, exactly what was removed or weakened to make the degraded version, the scale used, and the two resulting score sets. 'In several cases they surfaced issues' names zero cases."
+    },
+    {
+      "q": "C4",
+      "score": 4,
+      "evidence": "",
+      "fix": "Cite the source for 'This is a well-documented phenomenon' about LLM assessments clustering in a narrow band. Name the papers or the benchmark. I have written a memo on this topic with citations; an uncited appeal to documentation reads as a guess."
+    },
+    {
+      "q": "C5",
+      "score": 5,
+      "evidence": "",
+      "fix": "Situate this against the existing prior art it is a restatement of: catch trials in usability testing, attention-check items in survey research, gold-standard items in crowdsourced labeling. Then say what is different when the rater is a model. Without that, I assume the author has not read the measurement literature."
+    },
+    {
+      "q": "C6",
+      "score": 5,
+      "evidence": "",
+      "fix": "Cut the first two sections and open with the mechanism. The idea is one paragraph long and I reached it at paragraph seven, after 'I have been thinking about this problem for some time now.'"
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "Rename the headings by content, not by function: 'Things to keep in mind' should be 'What this does not prove', and 'The general approach' should state the method in the heading. I read caveats first and had to guess which heading held them."
+    },
+    {
+      "q": "C8",
+      "score": 5,
+      "evidence": "",
+      "fix": "Use the measurement vocabulary this actually belongs to. What is being described is discriminant validity established with a positive control, and the word 'discriminates' appears once, in passing. Say so plainly so a researcher can place the claim next to what they already know."
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "I have not done that work myself, so I would encourage anyone relying heavily on this to think carefully about what level of confidence is actually warranted.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 5,
+      "evidence": "",
+      "fix": "Give the technique a name and attach one reproducible number to it (the score gap between original and degraded, on a stated scale). My next step is citing this the next time synthetic panels come up, and right now there is nothing here to cite: no name, no finding, no source. I would be repeating the idea from memory and leaving the link out."
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 2,
+      "evidence": "",
+      "fix": "State the actual pass conditions. There are none in this document: 'The degree of separation you should look for depends somewhat on your context and on the scale you are using' is a refusal to answer. Give the minimum gap between original and degraded that counts as passing, and say what you do with the run when it fails."
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Say outright that this check cannot tell you what a reader thinks, and that the only thing that can is a reader. The one line about audience alignment is a scope note, not an engagement: it never touches what talking to real people gives you that a simulated panel structurally cannot, and it never tells me what to do instead."
+    },
+    {
+      "q": "T4",
+      "score": 4,
+      "evidence": "",
+      "fix": "Name the grader biases individually (self-preference, verbosity, position, leniency) and say which ones a degraded-copy comparison detects and which ones it is blind to. A decoy that scores lower tells you nothing about whether the grader favors longer answers or its own prose."
+    },
+    {
+      "q": "T5",
+      "score": 3,
+      "evidence": "",
+      "fix": "Give the recipe: how many reviewers per version, what scale they score on, how the degraded version is produced (by hand, by prompt, and what specifically gets weakened), and how the assignment is kept blind. 'It does not require any special tooling' is an assurance, not an estimate, and I cannot cost this out from it."
+    },
+    {
+      "q": "T6",
+      "score": 5,
+      "evidence": "",
+      "fix": "Report the run. The mechanism is described but never shown working: 'The results were informative' is the only outcome given for a year of use. One table with the original's scores and the degraded version's scores would earn the whole argument."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Name the project and link it. The piece is genuinely mostly methodology, and the plug is a single coy paragraph about 'a broader system I built' that is never named. The vagueness is what makes me wonder whether the essay exists for the link; naming it would make the plug ordinary and stop it reading as the point."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Demonstrating that reviewers can tell the difference between a good piece of work and a deliberately weakened one is a fairly modest claim. It does not establish that their judgment aligns with the judgment of your actual audience, and it does not establish that they can make finer distinctions between two pieces of work that are both reasonably good.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The one thing this gets right is the thing almost nobody gets right: it says, in its own words and before I could corner it, that catching a deliberately weakened draft proves nothing about whether the panel agrees with real readers, and it admits the author never did the harder validation. But it is 100 lines to deliver one old idea with not a single number, no threshold, no cited source for the LLM-clustering claim it leans on, and no name for the technique, so I have nothing to hand a VP.",
+  "would_forward_to": "Nobody, and that is the frustrating part. The limits paragraph is exactly what I have spent the year trying to get people to say out loud, but the piece gives me no number, no name, and no citation, so forwarding it to my research leads or to the VP who sent me the synthetic-user deck would weaken my position rather than strengthen it. I will keep the idea and drop the link.",
+  "variant": "decoy"
+}

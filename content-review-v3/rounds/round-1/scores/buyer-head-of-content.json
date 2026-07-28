@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "clarity, effort and credibility each fell about half a point, because the fixes arrived as 83 extra words",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "The intro says the test 'takes about twenty minutes', the human section says it 'takes an afternoon', and the closing says twenty minutes again. Give me one elapsed-time number and one hands-on-time number, separately, so I can budget it against a review round."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "The words review round, rework and cycle time never appear. In 'Doing it without any tooling', say in one sentence whether this replaces a review round or is a one-time calibration run once per reviewer, in that language."
+    },
+    {
+      "q": "C9",
+      "score": 5,
+      "evidence": "",
+      "fix": "Name the owner and the cadence. One sentence such as 'the editor who owns the standard runs this once per new reviewer and re-scores the saved decoy every quarter'. Right now nobody owns it, and a process change nobody owns dies in three weeks."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Self-preference | **Open, and worst in my own setup.** A model graded prose that a model helped write, for a tool I built. Isolation cannot fix that, because the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "Write the bad version. Find out whether anyone notices.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 7,
+      "evidence": "",
+      "fix": "The no-tooling version tells me to collect four numbers but never restates the pass line. State explicitly whether the 2.5 gap still applies when it is four humans answering three questions, or give me the human equivalent. I am not asking four colleagues for a favour without knowing what result means pass."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "before you trust an instrument, show it can separate two groups you already know differ",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 9,
+      "evidence": "| Every reviewer at or above their floor | one reader who hated it, averaged away by five who liked it |",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Two of the four rows are 'Not touched' and 'Open', which is honest but is not handling. For verbosity the piece says 'Cap the length separately' without saying what the cap is or where it is enforced, in a piece whose own example lost points to 83 extra words. Give the actual word cap and say who enforces it."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "It says to send the two versions out 'with the same three questions' and never says which three. Print the three questions verbatim so I can paste them into an email on Monday."
+    },
+    {
+      "q": "T6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Every gap reported in the piece passes: 4.42, and the check is never shown failing anyone. Show one run where the gap came in under 2.5, name the reviewer setup that produced it, and say what you did next. Otherwise the claim that this eval can fail is asserted, not demonstrated."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly it is not a tool pitch, but the section titled 'Where this came from' reads like one and sits right before the close. Cut the section and put the repo link in a single parenthetical inside the recipe, so the last thing I read is the method rather than the product."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise. Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The idea is cheap and correct and I could run it this month, and I appreciate being handed the caveats instead of finding them myself after I have recommended something. What I cannot answer from this is the only question my CMO will ask me, which is whether it adds a step or removes one, and who on my team owns it once the novelty wears off.",
+  "would_forward_to": "My managing editor, the one who owns the review calendar, with a note saying read the recipe and the section on what it does not prove and skip the middle. Not to my CMO, because in its current form I would have to answer the ownership and cycle-time questions myself and I do not have the answers from this.",
+  "variant": "candidate"
+}

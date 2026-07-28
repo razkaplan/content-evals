@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Credibility scored 4.62 out of 10. I would have shipped it.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "State the sample behind the 4.42 gap: how many drafts it was run on (it reads like exactly one, the launch post) and whether the gap held on a second, unrelated piece. One run on your own post is an anecdote, and I am the one who has to defend it upward."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Cut or footnote the sentence 'Mine came out at 0.05 across two identical runs, which would put the floor far lower than 2.5. I kept the stricter number.' Two runs is not a spread, and it is the only place in the piece I had to stop and reread. Replace it with the plain version: 2.5 is a judgment call, here is what happens if you set it lower."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "Write one paragraph for the person who owns a review process rather than the person holding the pen: say who on an editorial team writes version B (managing editor, not the author), how often you rerun it (once a quarter, once per new reviewer), and what it costs in reviewer hours per run. Right now every instruction is addressed to a solo writer with two friendly colleagues."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "Answer whether the decoy pass sits inside the normal review cycle or outside it. Say in one line: this is a one-off calibration on a throwaway pair, it does not add a round to any piece you are actually shipping. That is the question I have to answer before I put it in front of my team, and the piece never touches it."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise. Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the gap is smaller than that, stop. Your reviewer cannot reliably tell a good draft from a degraded one, so nothing they tell you about your next revision means anything. Fix the reviewer before you fix the draft.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 5,
+      "evidence": "",
+      "fix": "There is only one gate condition in this piece, the 2.5 gap. The loop is described as having 'a gate the grader cannot argue with' and then the conditions are never listed. Name them, three of them, with what each one catches: e.g. the weighted average floor catches an overall weak draft, the per-persona floor catches a draft that only works for one audience, the per-question floor catches a draft that is strong everywhere except credibility. Without that I cannot repeat this to anyone."
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "It shows your reviewer can separate a good draft from a sabotaged one. That is a low bar, cleared easily, and it is not the same as agreeing with real readers or ranking two competent drafts against each other.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 9,
+      "evidence": "Send A to two colleagues and B to two others, with the same three questions and the same 1-to-10 scale. Collect four numbers.",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "The one thing that nudged me toward agreeing: the whole 'What it caught for me' section is scored complaints about the author's own launch post for his own tool, followed by a repo link. Use a piece of content that is not the product's own launch post as the worked example, so the demonstration is not also the advertisement."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "The stronger version, which I have not run: take ten drafts two humans have already ranked, score them blind, and report the rank correlation.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The decoy idea is cheap enough that I will try it on one piece next week, and the 'what it does not prove' section is the paragraph I would point my CMO at when she asks whether we can stop talking to customers, which is exactly the caveat I usually have to dig out myself. What it never tells me is whether this adds a round or replaces one, or who on an eight-person team is supposed to own writing the bad version, and process changes that nobody owns do not survive the first busy month.",
+  "would_forward_to": "My managing editor, the person who actually runs our review cycle, because she is the one who would write version B and decide where it slots in. Not my CMO yet, and not the writers, because I cannot answer 'does this add a step' from this piece and that is the first thing either of them will ask.",
+  "variant": "candidate-repeat"
+}

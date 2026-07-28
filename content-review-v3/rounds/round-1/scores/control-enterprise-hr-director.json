@@ -1,0 +1,128 @@
+{
+  "persona_id": "control-enterprise-hr-director",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 2,
+      "evidence": "",
+      "fix": "Every worked example is a marketing launch post for a software tool. In the 'Doing it without any tooling' section, run the check once on a non-marketing document that an ordinary manager writes, such as a policy update or an all-hands email, so a reader outside content work can see whether it applies to them."
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": "The strong numbers (4.62, 4.42, 7.14, 5.47, 83 words) all come from one run on one document. Say how many drafts have been through this in total, so I know whether 4.62 is a pattern or an anecdote."
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The 0.05 figure is described as coming from 'two identical runs'. Say how many reviewers and on which draft, because two runs of the same thing is not a measure of disagreement and it is the only statistical claim in the piece."
+    },
+    {
+      "q": "C5",
+      "score": 6,
+      "evidence": "",
+      "fix": "Rater calibration is standard practice in performance review cycles, where two managers score the same employee and we compare. Say in one sentence how the blind decoy differs from that, because as written it reads like something my HR team already does under another name."
+    },
+    {
+      "q": "C6",
+      "score": 5,
+      "evidence": "",
+      "fix": "Add a one-line audience statement directly under the title, naming who this is for, for example 'for anyone who puts drafts through repeated rounds of review'. Right now I read 1,300 words, two tables and a five-condition gate before I could tell it was not for me."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "The closing list is 'a draft, a design, a pull request, a strategy memo'. Replace 'a pull request' with something outside software, because that one item told me the rest of the piece was not written for my side of the building."
+    },
+    {
+      "q": "C9",
+      "score": 4,
+      "evidence": "",
+      "fix": "State within the first hundred words whether the reviewers are people, models, or both. It opens on 'the colleague who says every draft looks good', then spends most of its length on judge models and graders, and my doubt the whole way through was which one I was being asked to fix."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "Self-preference | **Open, and worst in my own setup.** A model graded prose that a model helped write, for a tool I built. Isolation cannot fix that, because the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": "The closing line 'Write the bad version. Find out whether anyone notices.' is the memorable part and it arrives on line 127. Put that sentence near the top as well, because the number I would actually repeat tomorrow is that one, not 2.5."
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "My next step is nothing, and nothing here changed that. Add a plain 'this is not for you if' line, for example 'if you do not review the same document more than once, this will not pay for itself', so a reader who should stop can stop on line three instead of line 127."
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "The first condition (the 2.5 point gap) sits in prose above the table while the other four sit inside it, so the piece never shows me five conditions in one place. Put all five in the same table with the gap as row one, so I can count them and repeat two."
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Two of the four biases are marked 'Not touched' and 'Open', which is disclosure rather than handling. For verbosity, give the actual length cap used in the run described, in words or percent, since the piece later reports a rewrite that failed on 83 extra words and clearly had a way to count them."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "The no-tooling version says to send 'the same three questions' but never says what those three questions are, while the gate section talks about nineteen or twenty. List the three questions verbatim, because they are the only thing standing between me and trying this in an afternoon."
+    },
+    {
+      "q": "T6",
+      "score": 6,
+      "evidence": "",
+      "fix": "That claim never appears in the piece. The closest it gets is 'Fix the reviewer before you fix the draft'. Say once, outright, what an always-passing reviewer is worth, and tie it to the 8.5-then-8.7 example in the opening paragraph, which is the exact case and is left hanging."
+    },
+    {
+      "q": "T7",
+      "score": 4,
+      "evidence": "",
+      "fix": "The methodology ends on a repository link and a description of the author's own loop under 'Where this came from'. Move that to a single trailing credit line so the last thing before the closing instruction is method, not product."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "a passing decoy check licenses one claim only, that the grader is not returning noise. Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The honesty is the only thing here that held me: a writer who admits his own test is worst on the bias that hits him hardest is a writer I would believe about other things. But this is about scoring drafts of marketing copy with software I do not have on my laptop, and after 1,300 words nobody ever told me it was not meant for me.",
+  "would_forward_to": "Nobody. The one person I briefly considered was our internal comms manager, since the two-colleagues-and-an-afternoon version would work on an all-hands draft, but that idea is buried in the middle of a piece about grading models and I am not going to write the translation myself.",
+  "variant": "candidate"
+}

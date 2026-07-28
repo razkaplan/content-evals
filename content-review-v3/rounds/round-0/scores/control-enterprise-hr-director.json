@@ -1,0 +1,128 @@
+{
+  "persona_id": "control-enterprise-hr-director",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 5,
+      "evidence": "",
+      "fix": "Every worked example is a launch post for the author's own review tool. Run the same recipe once on something non-marketing that a reader like me actually writes, e.g. a return-to-office policy update or an all-hands email, and show the four numbers from that."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Credibility scored 4.62 out of 10. I would have shipped it.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The 2.5 threshold rests on 'I picked it by degrading drafts until the difference was one a careful reader would name unprompted.' Say how many drafts, and what the gaps were, so I can see whether 2.5 came from three tries or thirty."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "Cut the standard-deviation paragraph in 'Why 2.5' ('run the same pair through five reviewers and use three times the standard deviation... Mine came out at 0.05'). It costs a paragraph, produces a number the author then discards, and is the one place I stopped and re-read."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 5,
+      "evidence": "",
+      "fix": "The closing list of what this works on is 'a draft, a design, a pull request, a strategy memo'. Three of those four are things my engineering org produces. Swap 'a pull request' for something a people or operations function actually circulates, such as a policy announcement or a benefits change note."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "My biggest doubt was whether blind peer scoring survives an org chart: if I send my all-hands draft to four colleagues, two of whom report to me, their scores are not independent. Add a sentence on who you can and cannot use as reviewers when there is a reporting line."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 7,
+      "evidence": "",
+      "fix": "It took me until the middle of the piece to work out this is not my problem. Name the intended reader in the first two lines, so someone who has been forwarded it with no context can decide in ten seconds whether to keep going."
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 5,
+      "evidence": "",
+      "fix": "I can name one gate, the 2.5 point gap, and one rule, that no reviewer sees both versions. The phrase 'a gate the grader cannot argue with' appears once with no number attached. Either state what that gate is (what score, on what, measured per what) or drop the phrase."
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The grader is only ever 'a language model'. Name the model and version used for the 4.42 run. Without it I cannot tell whether the 8.5-then-8.7 behaviour is one product's flaw or a general one, and that is the whole basis for distrusting the reviewer."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "The cost estimate contradicts itself: 'about twenty minutes' at the top, 'takes an afternoon' for the human version, 'fifteen minutes' to write B, 'two minutes' with a model. Pick one number for the no-tooling path and use the same one in the opening and in 'Doing it without any tooling'."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "It mostly reads as method, but 'Where this came from' tips into promotion. Cut 'But the loop is the part you would have to adopt' - that single line reframes the whole piece as the free sample before the product."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "It shows your reviewer can separate a good draft from a sabotaged one. That is a low bar, cleared easily",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The idea is a good one and I will remember it: write a deliberately worse version and see whether your reviewers notice, which is a fair test of any feedback I have ever been given on an all-hands draft. But everything around that idea is about scoring marketing copy with an AI panel, and nobody explained why it landed in my inbox.",
+  "would_forward_to": "Nobody. The one usable part, sending two versions to four colleagues and comparing four numbers, I could explain in a sentence over coffee, and forwarding the full piece would make my comms lead think I want us buying an AI review tool, which I do not.",
+  "variant": "candidate"
+}

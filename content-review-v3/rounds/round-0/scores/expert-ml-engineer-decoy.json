@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "Put the mechanism in the title and the first sentence. Replace 'a technique that I have found useful' with the actual thing: 'slip a deliberately degraded copy of the draft into the review pool and check that it scores lower.' I should not have to reach paragraph 12 to learn what the piece is about."
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "Pick the LLM-judge case and write to it. The piece keeps saying 'reviewers' and 'colleagues' and spends a section on organizational culture; say instead 'if your grader is a model, here is the harness change' and name the score scale and the model doing the grading."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "State the actual separation threshold. 'The degree of separation you should look for depends somewhat on your context' is a non-answer. Say: on a 1-10 scale, decoy must land at least N points below the original, on M of the 20 items, across K runs. And show one paragraph of a real degraded version next to the original."
+    },
+    {
+      "q": "C4",
+      "score": 3,
+      "evidence": "",
+      "fix": "Report the year of results as numbers. 'The results were informative' is content-free. How many drafts went through, how many times the decoy failed to separate, and what the score-gap distribution looked like."
+    },
+    {
+      "q": "C5",
+      "score": 3,
+      "evidence": "",
+      "fix": "Describe how the degraded version is actually generated. That is the only part I could not already do. Name the specific degradations applied (strip all numeric evidence, delete one section, add hedging, pad length) and which of them the graders caught and which they missed."
+    },
+    {
+      "q": "C6",
+      "score": 3,
+      "evidence": "",
+      "fix": "Cut the 'Why this is worth doing' section entirely. Four generic benefits including 'a broader benefit around organizational culture' cost me most of my reading time and carried no information. The payload here is roughly two paragraphs stretched to a hundred lines."
+    },
+    {
+      "q": "C7",
+      "score": 6,
+      "evidence": "",
+      "fix": "Rename the headings to their content. 'Some context on the problem' and 'The general approach' tell me nothing when skimming; use 'Build the decoy', 'Blind the reviewers', 'Read the gap', and put the pass threshold in a table so I can find the number without reading prose."
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "Use the vocabulary of the field. The piece describes leniency and range restriction as models that 'produce assessments that cluster in a fairly narrow band' without ever naming leniency bias, position bias, self-preference, or verbosity bias. Name them, and say which the decoy check catches and which it does not."
+    },
+    {
+      "q": "C9",
+      "score": 4,
+      "evidence": "",
+      "fix": "Answer why absolute scoring at all. The setup here is two artifacts and a comparison, which is one step away from pairwise preference against a fixed reference, yet the piece has each reviewer score in isolation on an unnamed scale. Say explicitly why absolute scores were chosen over asking the grader to pick between original and decoy, and what the tradeoff was."
+    },
+    {
+      "q": "C10",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 7,
+      "evidence": "",
+      "fix": "Give the technique a name and use it. It is called 'the technique' and 'an exercise like this' throughout, so there is nothing for me to say to a colleague except a paraphrase. Coin one term in the first paragraph and repeat it."
+    },
+    {
+      "q": "C12",
+      "score": 5,
+      "evidence": "",
+      "fix": "Give me the recipe and the gate so I can add a decoy to my harness in an afternoon: exact degradation steps, how many runs, and the minimum gap that counts as passing. Right now the only implementable instruction is 'make it worse but not too obviously worse', and 'getting that calibration right takes a bit of practice' is where the piece hands the hard part back to me."
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 2,
+      "evidence": "",
+      "fix": "There is exactly one gate here and it is unquantified: 'a clear and consistent difference rather than a marginal one'. List the gate conditions as numbered thresholds with what each one catches: separation gap catches a non-discriminating grader, per-item floor catches a grader that only reacts to one dimension, run-to-run variance catches an unstable scale."
+    },
+    {
+      "q": "T3",
+      "score": 4,
+      "evidence": "",
+      "fix": "The piece concedes the objection and walks away from it: 'It does not establish that their judgment aligns with the judgment of your actual audience.' Say what grounds the simulated reviewers in real people, if anything, such as sourcing each reviewer's priors from real interviews, forum quotes, or logged reader behavior, and say plainly that scores from them are not audience evidence."
+    },
+    {
+      "q": "T4",
+      "score": 2,
+      "evidence": "",
+      "fix": "Name the grader biases and the control for each. Concretely: randomize which artifact is presented first and report the order effect, to control position bias; use a grader from a different model family than the writer, to control self-preference; report the raw score distribution, to show whether leniency compressed the range. None of these words appear in the piece."
+    },
+    {
+      "q": "T5",
+      "score": 5,
+      "evidence": "",
+      "fix": "Tell me how many reviewers and how many runs are needed before the gap means anything, and whether the decoy is written by hand or generated by prompt. Without a reviewer count and a run count I cannot size the compute or the wall clock."
+    },
+    {
+      "q": "T6",
+      "score": 4,
+      "evidence": "",
+      "fix": "Show one failed run. Describe a case where the decoy scored as high as the original, what that turned out to be measuring, and what changed in the process afterward. As written, the claim rests on the mechanism being plausible rather than on it having ever fired."
+    },
+    {
+      "q": "T7",
+      "score": 5,
+      "evidence": "",
+      "fix": "Either name and link the project or delete the paragraph. 'The broader system is available as an open source project' with no name, no link, and no description is the shape of a plug without the utility of one, and it lands right where the concrete numbers should have been."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The limits section is more honest than most things I read, and the rest of the piece is a management essay about feedback culture wearing the costume of an eval methodology. It describes a control condition I have already run, refuses to give me a single number or threshold, and never names one of the grader biases it is implicitly trying to defeat.",
+  "would_forward_to": "Nobody. I forward things that hand me a technique I can steal, and there is nothing here I could not have written down myself in one sentence. If it came back with the actual degradation recipe, the pass threshold, and a position-bias control, I would send it to the two people on my team who still score absolute 1-10.",
+  "variant": "decoy"
+}

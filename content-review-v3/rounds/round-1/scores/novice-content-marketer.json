@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "clarity, effort and credibility each fell about half a point, because the fixes arrived as 83 extra words",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "Cut the sentence 'run the same pair through five reviewers and use three times the standard deviation of their disagreement. Mine came out at 0.05 across two identical runs' out of the main flow and put it in a footnote. That is the one place I stopped reading and did not restart, and it sits in the middle of the section that explains your headline number."
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "Turn the bias table (Leniency / Position / Verbosity / Self-preference) into four bold-lead bullet lines. I read this on a phone and all three markdown tables force sideways scrolling, so the 'Catches' and 'Status' columns are the parts I never actually saw."
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "Move 'the manipulation check and known-groups validity' to a parenthetical at the end of the piece and lead the paragraph with the plain version you already wrote ('show it can separate two groups you already know differ'). Those two names are the first jargon on screen one and they are the point where I checked whether this was written for me."
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "Add one line for the case I am actually in: two reviewers both pass the decoy check and still give me opposite notes on the same draft. Right now the piece assumes one reviewer, and my problem is three of them disagreeing."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "A model graded prose that a model helped write, for a tool I built. Isolation cannot fix that, because the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "Write the bad version. Find out whether anyone notices.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "Send A to two colleagues and B to two others, with the same three questions and the same 1-to-10 scale. Collect four numbers.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 6,
+      "evidence": "",
+      "fix": "Say in one sentence whether the human afternoon and the two-minute model run give the same answer on the same draft. You show me both versions of the check but never report that the simulated readers agreed with the real colleagues, which is the only thing that would tell me the model version is standing in for people rather than replacing them."
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Put the explanation of position bias inside the table row. 'A single grader shown both will just prefer whichever came first' sits two sections above the row that says 'Position | Mitigated by isolation', so when I hit the row I did not know what position bias was and could not judge whether isolation fixed it."
+    },
+    {
+      "q": "T5",
+      "score": 9,
+      "evidence": "Write B yourself, it takes fifteen minutes and you already know exactly how to make your own writing worse.",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 6,
+      "evidence": "",
+      "fix": "The sentence 'an eval that always passes is not an eval' is not in the piece, and the word eval only appears inside the GitHub link. Put the plain-English version next to the Leniency row, something like 'a reviewer who approves everything is not a reviewer', so I am not reconstructing the claim myself."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "The one paragraph that tips toward launch post is 'Where this came from', specifically 'along with every scorecard from the runs above'. Drop the repo link to a single line under the last sentence so the piece ends on 'Write the bad version' rather than on the product."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first piece about AI reviewing that told me to do something I can actually do on Thursday with a text editor and two colleagues, and the bit where he admits his own draft scored 4.62 on credibility is why I believe the rest of it. It loses me twice, once at 'known-groups validity' in the second paragraph and once at the standard deviation math, and it never tells me what an eval is, which is the word I came in not knowing.",
+  "would_forward_to": "My manager, but only the recipe and the 'Doing it without any tooling' sections pasted into Slack, not the link. She is the reviewer above me and I want her to agree to the decoy test before I spend her time on it. I would not send the whole thing, because the bias table and the standard deviation part would make her think this is an engineering project and she would tell me to focus on the content calendar.",
+  "variant": "candidate"
+}

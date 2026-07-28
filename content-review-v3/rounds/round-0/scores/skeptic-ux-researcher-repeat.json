@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "The one line that reaches my world is a list: 'a draft, a design, a pull request, a strategy memo.' Replace it with one worked example outside prose scoring, e.g. run the decoy check on a panel answering a usability question, with the degraded stimulus described. The people arguing about simulated respondents are not scoring launch posts."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Six of seven reviewers connected them and read the whole piece as asserting results that did not exist. Credibility scored 4.62 out of 10. I would have shipped it.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 5,
+      "evidence": "",
+      "fix": "Fix the statistic that contradicts itself. The text prescribes 'run the same pair through five reviewers and use three times the standard deviation of their disagreement' and then reports 'Mine came out at 0.05 across two identical runs.' Between-reviewer spread on one run and the same panel's spread across two runs are not the same quantity. State which one 0.05 is, and report the other separately."
+    },
+    {
+      "q": "C5",
+      "score": 7,
+      "evidence": "",
+      "fix": "'borrowed from how you would validate any instrument' is too vague to check. Name the prior art in one clause: this is a known-groups discrimination check with a planted negative control. Then say what is new here, which as far as I can tell is retaining the degraded copy as a fixed anchor for drift."
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "It is written to someone shipping a launch post, not to someone who owns a research practice. Use the field terms once each where they already apply: call the 2.5 gap a discrimination floor, call 0.05 test-retest reliability, and say plainly that nothing here touches construct validity. That single paragraph tells me the author knows the vocabulary exists."
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "That loop is open source at [github.com/razkaplan/content-evals](https://github.com/razkaplan/content-evals), along with every scorecard from the runs above, including the ones where it failed its own bar.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "Give A and B to your reviewers **separately**. No reviewer sees both. No reviewer is told that two versions exist.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 4,
+      "evidence": "",
+      "fix": "Only one gate has a number: A beats B by 2.5. The drift check is described but ungated, and the last section refers to 'a gate the grader cannot argue with' without saying what it is. Give the drift check a threshold in the same sentence that introduces it, e.g. re-score the kept decoy and treat any gap that falls below 2.5, or moves more than X from the original 4.42, as a failed panel."
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Cut or rewrite 'Her real doubt came in at 5.47.' A simulated persona does not have a real doubt, and the sentence takes back the disclaimer three paragraphs later in the same piece. Say instead that the panel generated a hypothesis about test-retest reliability, that a hypothesis is all a simulated panel can produce, and whether a human ever confirmed it."
+    },
+    {
+      "q": "T4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Leniency and order effects are handled ('returns 8.5 for anything competent and 8.7 after a rewrite', 'will just prefer whichever came first'). Self-preference is not mentioned once, and it is the bias that matters most here because the same model class may have written or rewritten the draft it is grading. Add the case where B was degraded by the same model that scores it, and say what the gap looks like then."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 6,
+      "evidence": "",
+      "fix": "The mechanism is right and the instantiation is not. 'Send A to two colleagues and B to two others' means comparing a mean of two against a mean of two, where a 2.5 gap is inside the noise one opinionated colleague produces. Either state a minimum n per arm, or replace the fixed 2.5 with a rule that the gap must exceed the observed spread within each arm."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly disagree, because the method survives without the tool and the tool gets two paragraphs at the end. What keeps it from a 1 is that every number in 'What it caught for me' is an output of the product, unreproducible by the afternoon-with-colleagues version being taught. Report one decoy check run the manual way, four colleagues and three questions, and the piece stops looking like its own demo."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first piece on this topic all year that did not make me want to write another memo, mainly because it says the limit itself, early enough to be a belief rather than a defense, and never once says synthetic users approvingly. It loses me on the arithmetic: two reviewers per arm against a fixed 2.5 threshold is not a measurement, the 0.05 figure is not the statistic the paragraph above it prescribed, and 'her real doubt came in at 5.47' hands a simulated persona an interior life the rest of the piece is careful not to grant.",
+  "would_forward_to": "The research practice channel, and specifically the VP who forwarded me the synthetic-user vendor deck last quarter, because it gives me a one-line demand I can make of any vendor without writing a two-page memo: show me the gap between your panel's score on our draft and on a degraded copy of it. I would not send it to anyone with a psychometrics background, because the n-of-two recipe and the standard-deviation paragraph would be the only thing they talked about, and that is not the part worth arguing over.",
+  "variant": "candidate-repeat"
+}

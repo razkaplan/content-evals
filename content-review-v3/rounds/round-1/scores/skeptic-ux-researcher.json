@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Add one line aimed at the person who is handed a panel rather than building one: 'if a vendor or an exec proposes a simulated panel, ask them for their decoy gap before you argue about anything else.' Right now every framing assumes I own the reviewer, and my actual problem is that someone else owns it."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "clarity, effort and credibility each fell about half a point, because the fixes arrived as 83 extra words",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Drop or defend the word 'independent' in 'six of seven reviewers... that is six independent agreements.' Seven calls to the same base model in seven contexts are separated, not independent; they share a prior. Either report the observed agreement rate against a human coder on the same passage, or say plainly that inter-grader agreement here is unmeasured."
+    },
+    {
+      "q": "C5",
+      "score": 7,
+      "evidence": "",
+      "fix": "For anyone who already knows known-groups validity, the genuinely new idea is keeping the degraded copy as a fixed reference to detect grader drift over time. That gets one sentence near the end of the '2.5' section. Give it its own subhead and say how often to re-score it and what size of drift should worry me."
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "Cite something. The piece names the manipulation check, known-groups validity, and 'a dozen documented biases' in judge models, and carries zero references for any of them. Add a source for known-groups validity and a source for the judge-bias taxonomy; naming the constructs without a single citation is exactly the tell that separates someone who read the literature from someone who read a summary of it."
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "It shows your reviewer can separate a good draft from a sabotaged one. That is a low bar, cleared easily, and it is not the same as agreeing with real readers or ranking two competent drafts against each other.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "**Open, and worst in my own setup.** A model graded prose that a model helped write, for a tool I built. Isolation cannot fix that, because the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "The version above works with humans and takes an afternoon. Write B yourself, it takes fifteen minutes and you already know exactly how to make your own writing worse.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "Make **B**: a deliberately worse copy of A. Same topic, same length, same structure... Keep it plausible. An obvious strawman proves nothing.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Put a number on the per-reviewer floor. 'Every reviewer at or above their floor' is the only row in the gate table with no threshold in it, so I can tell a colleague what that condition catches but not what would fail it. State the value, or state how the floor is set per reviewer."
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "The objection is scoped around, not answered. One clause ('not the same as agreeing with real readers') is the entire treatment. Name the actual finding from the systematic-review literature, that simulated participants fail to reproduce real-participant response distributions, cite it, and then say in one sentence why a decoy-calibrated grader is still a text-quality instrument and not a participant. Conceding the point explicitly costs nothing and would remove the suspicion that you do not know the finding exists."
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 9,
+      "evidence": "Send A to two colleagues and B to two others, with the same three questions and the same 1-to-10 scale. Collect four numbers.",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Disclose the conflict at the top, not at paragraph twenty. I only learn in 'What it caught for me' that the case study is the author scoring the launch post for his own tool, after I have already read the whole method as neutral. Move 'I ran the check on the launch post for the review tool I had just built' into the opening section."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise. Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "I opened this expecting to have the synthetic-users argument for the fifth time this year and instead got a manipulation check, which is the one thing nobody in this space bothers to run, plus an author who states his own worst bias in his own words before I could corner him into it. What keeps it off my recommend list is the missing scholarship, zero citations behind 'known-groups validity' and 'a dozen documented biases', and the word 'independent' doing work it has not earned across seven calls to the same model.",
+  "would_forward_to": "The VP who sent me the synthetic-user vendor deck last quarter, and my research channel, because it hands me a one-question demand to make of anyone proposing a panel: show me your decoy gap. I would forward it with the caveat attached, since the author is the tool's builder and the case study is him grading his own launch post.",
+  "variant": "candidate"
+}

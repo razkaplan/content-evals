@@ -200,6 +200,36 @@ def detect_tension(workspace, rnd, cfg, current, noise):
     return findings
 
 
+def optimistic_ceiling(workspace, rnd, cfg, current):
+    """The weighted mean you would get if every reader gave every item its best-ever score, all at
+    once. Nothing can score above this. If the gate sits above it, the gate is not a quality bar,
+    it is an impossible one, and no rewrite will ever clear it."""
+    best = {}
+    for prior in range(rnd + 1):
+        path = workspace / "rounds" / f"round-{prior}" / "summary.json"
+        pq = (json.loads(path.read_text()).get("persona_question") if path.is_file()
+              else current["effective"] if prior == rnd else None)
+        if not pq:
+            continue
+        for pid, qs in pq.items():
+            for q, v in qs.items():
+                best[(pid, q)] = max(best.get((pid, q), 0), v)
+    for pid, qs in current["effective"].items():
+        for q, v in qs.items():
+            best[(pid, q)] = max(best.get((pid, q), 0), v)
+    if not best:
+        return None
+    qids = [q["id"] for q in cfg["questions"]]
+    weights = {p["id"]: float(p["weight"]) for p in cfg["personas"]}
+    targets = current["targets"]
+    tw = sum(weights[p] for p in targets)
+    try:
+        return sum(weights[p] * statistics.fmean([best[(p, q)] for q in qids])
+                   for p in targets) / tw
+    except KeyError:
+        return None
+
+
 def previous_means(workspace, rnd):
     means = []
     for prior in range(rnd):
@@ -313,6 +343,16 @@ def main():
             "different set of fixes. Do not build the next rewrite on this one."
         )
 
+    ceiling = optimistic_ceiling(workspace, args.round, cfg, agg) if args.round >= 1 else None
+    if ceiling is not None and ceiling < th["weighted_mean"]:
+        blockers.append(
+            f"THRESHOLD UNREACHABLE: the optimistic ceiling is {ceiling:.2f}, below the "
+            f"{th['weighted_mean']} gate. That is every reader's best-ever score on every item at "
+            "once. No draft can clear this gate. The threshold is inconsistent with the anchors, "
+            "not too demanding for the content. Recalibrate the threshold and restart at round 0; "
+            "do not keep rewriting."
+        )
+
     # Structural tension: opposing readers under a fixed constraint. No rewrite resolves it.
     noise = None
     r0 = workspace / "rounds" / "round-0" / "summary.json"
@@ -369,6 +409,9 @@ def main():
         lines.append(f"- Discrimination (candidate minus decoy): **{decoy_gap:.2f}**, need {th['decoy_gap']}")
     if control_gap is not None:
         lines.append(f"- Discriminant on {fit_items} (target minus control): **{control_gap:.2f}**, need {th['control_gap']}")
+    if ceiling is not None:
+        lines.append(f"- Optimistic ceiling (every reader's best-ever score on every item): "
+                     f"**{ceiling:.2f}** against a {th['weighted_mean']} gate")
     if repeat_gap is not None:
         lines.append(f"- Repeatability (noise floor between two identical runs): **{repeat_gap:.2f}**, max {th.get('repeat_max', 0.5)}")
     lines += [f"- BLOCKER: {b}" for b in blockers] if blockers else ["- No blockers"]
@@ -396,6 +439,7 @@ def main():
         "persona_question": {p: dict(qs) for p, qs in agg["effective"].items()},
         "decoy_gap": None if decoy_gap is None else round(decoy_gap, 4),
         "repeat_gap": None if repeat_gap is None else round(repeat_gap, 4),
+        "ceiling": None if ceiling is None else round(ceiling, 4),
         "regressed": regressed,
         "best_round": best_round,
         "control_gap": None if control_gap is None else round(control_gap, 4),

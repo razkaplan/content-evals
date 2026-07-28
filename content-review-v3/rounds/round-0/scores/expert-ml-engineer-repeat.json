@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Name the grader: which model produced the 4.42 gap, at what decoding temperature, and how many scoring runs were averaged per version. Right now 'the panel' and 'six of seven reviewers' float free of any system I could reproduce."
+    },
+    {
+      "q": "C4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Drop or repair the sentence 'Mine came out at 0.05 across two identical runs'. Two runs cannot estimate a standard deviation, so the 3-sigma floor it feeds is not a number. Re-run the identical pair at least five times and report the spread, or say plainly that you have not measured run-to-run variance yet."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "Cut or fold in 'Doing it without any tooling'. It restates recipe steps 3 to 5 with humans, which I had already read two screens earlier, and it pushes the one genuinely new operational point (each grader sees exactly one version) below a paragraph of repetition."
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "Use the field's vocabulary at the two places where the concept already appears: call 'a single grader shown both will just prefer whichever came first' position bias, and call the kept degraded copy a fixed negative control. As written, the piece describes known phenomena without ever using their names, which reads as an author who arrived at them independently and has not read the judge-bias literature."
+    },
+    {
+      "q": "C9",
+      "score": 4,
+      "evidence": "",
+      "fix": "Answer the pairwise question head-on. The whole protocol mandates absolute 1-to-10 scores in isolation, which is the exact regime where a judge cannot hold a stable scale across runs, and the only defense offered is one clause about order preference. Add a paragraph on why isolated absolute scoring beats pairwise A/B with randomized presentation order. Doubly needed because you then keep the degraded copy as 'a fixed reference point', which is the pairwise setup you just forbade."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "Anyone who tells you their AI reviewer is calibrated, and means only this, is overclaiming.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "Write the bad version. Find out whether anyone notices.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "Then keep the degraded copy. It is a fixed reference point, and re-scoring it later tells you whether your reviewers have drifted, which is the failure mode you will never notice from the inside.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 7,
+      "evidence": "",
+      "fix": "Print the actual questions. The recipe says 'the same fixed set of questions' and later 'the same three questions', and the three questions are never shown, so to hand this to a colleague I would have to invent the instrument myself, which is the part most likely to be got wrong."
+    },
+    {
+      "q": "T2",
+      "score": 4,
+      "evidence": "",
+      "fix": "There is exactly one gate condition in the piece, A minus B of at least 2.5. The closing section then refers to 'a gate the grader cannot argue with' as if there were more. Either list the other gate conditions of the loop and what each catches, or cut that phrase so the reader is not left believing they missed something."
+    },
+    {
+      "q": "T3",
+      "score": 6,
+      "evidence": "",
+      "fix": "Give one worked case where a persona complaint was later confirmed or contradicted by a real reader on the same draft. The piece concedes that discriminating is 'not the same as agreeing with real readers' and then stops, so the synthetic-reader objection is acknowledged rather than answered with any data."
+    },
+    {
+      "q": "T4",
+      "score": 3,
+      "evidence": "",
+      "fix": "Name the documented judge biases (self-preference, verbosity, leniency, position) and state for each whether the decoy check controls it. Most urgently: the scored artifact here was the launch post for the author's own review tool, graded by the author's own harness, and self-preference is never mentioned once. Also say whether the same model family generated and scored the drafts."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 2,
+      "evidence": "",
+      "fix": "Reverse-keyed, and I largely disagree: the method is fully usable with a text editor and two colleagues, and the repo appears once, late, with the explicit concession that the loop is the part you would have to adopt. The only residue of announcement is 'the launch post for the review tool I had just built' being the sole worked example. Fix: run the decoy check on one artifact you did not write or ship, so the demo case is not your own product."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "Until then a passing decoy check licenses one claim only, that the grader is not returning noise.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The protocol is right and I am going to steal the kept-decoy-as-drift-reference trick this week, but the author writes about judge calibration for four sections without naming a single documented judge bias, and grades his own product's launch post with his own grader while never saying the words self-preference. And an n of two is not a standard deviation, so the 3-sigma floor he offers as the principled alternative to 2.5 is decoration.",
+  "would_forward_to": "The two people on my team who own the extraction eval harness, with a warning attached: take the recipe and the 'what it does not prove' section, ignore everything about the threshold arithmetic. I would not forward it to the wider eval channel, because someone there would read it as a calibration story and it is a noise-detection story.",
+  "variant": "candidate-repeat"
+}
