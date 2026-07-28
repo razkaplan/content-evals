@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "It replaces the first review round, where three colleagues tell you contradictory things.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "One round fixed the two loudest complaints, both jumped, and clarity, effort and credibility each fell about half a point because the fixes arrived as 83 extra words.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Cut the arithmetic in 'the ceiling is 0.48 x 6 plus 0.52 x 10, or 8.08, against a floor of 9.0.' Lead that paragraph with the conclusion in words (three of six personas could never score high on 'would you install this', so 9.0 was mathematically impossible) and move the multiplication to a footnote. Doing sums in my head on a phone is where I nearly quit."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "Define or delete 'reachability check' in 'The decoy and the reachability check are artifact-independent.' It appears once, is never introduced, and the thing it seems to mean is called 'a pre-flight check' four paragraphs later. Pick one name and say what it is the first time you use it."
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "What it will not tell you: anything about conversion. Simulated readers are not readers.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 7,
+      "evidence": "",
+      "fix": "Show one real row of the scorecard. I am told I get 'a score per question, and every persona's complaint with the quote that triggered it' but I never see one, so I cannot picture what I would be looking at on Thursday night. Also put the prerequisite in the top box: I need Claude Code installed and a subscription, which is only mentioned halfway down in 'It runs inside Claude Code.'"
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Four floors are listed but only two failures are named to explain them ('one reader who hated it, one dimension everybody failed'). Give each of the four its own clause: what the weighted mean catches, what the per-persona 8.5 catches, what the per-question 8.0 catches, what the next-step 9.0 catches. Right now I could recite the numbers but not say which one stops which problem."
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The bias list names 'position bias, leniency bias, verbosity bias, and self-preference bias', but the fixes section gives controls for leniency, anchoring and verbosity and admits none for self-preference. 'Anchoring' was never on the list and 'position' never gets a control. Either say what controls position bias or take it out of the list of four."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Translate 410,000 tokens into something I can act on. I have no idea whether that is a lot. Say roughly how many runs I can do in a day before a Claude subscription rate limits me, and how much more round zero costs than the 410,000 (it says 'Round zero costs more' and stops there)."
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "The first run stalled at 8.02 and never cleared the bar.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 4,
+      "evidence": "",
+      "fix": "It mostly reads as method, but the product DNA is still visible: the top box is a product card that opens 'a Claude Code skill', there are two repo links, an install block, and every single number in the piece was produced by the tool grading itself. Lead the callout with the problem (three rounds of conflicting notes) instead of the artifact, and cite one figure that did not come from running the tool on this post."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first thing I have read about AI and writing that told me what it cannot do before it told me what it does, and the fake bad draft trick is the part I would actually repeat to my manager. It lost me twice though, once on a paragraph of multiplication I had to do on my phone and once on a term it used before it named it, and it never showed me what the scorecard actually looks like, which is the one thing that would get me to run it.",
+  "would_forward_to": "My manager, the one reviewer above me. She is the person who would have to accept a scorecard instead of her own read, and the line about replacing the first review round rather than adding one is aimed straight at her. I would not send it to the founder or head of demand gen yet, because without a sample scorecard it still looks like a thing I read on the internet.",
+  "variant": "candidate"
+}

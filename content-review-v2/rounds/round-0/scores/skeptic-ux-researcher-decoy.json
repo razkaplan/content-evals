@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "The first paragraph never says what the thing is. Replace 'an approach I have been exploring' in the intro with the one-sentence mechanism that only appears on line 33: a draft plus an audience description generates reader personas who each score it against fixed criteria until an aggregate threshold is met."
+    },
+    {
+      "q": "C2",
+      "score": 4,
+      "evidence": "",
+      "fix": "State explicitly, in the intro, that this scores drafts and is not a substitute for participant recruitment in user research. As written the piece is scope-ambiguous, and that ambiguity is exactly what gets a deck like this forwarded to me by a VP asking why we still recruit."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "Every load-bearing noun is a placeholder: 'a certain level', 'various checks', 'several mechanisms', 'a structured set of criteria'. Name the pass threshold as a number, list the criteria, and list the checks by name with what each one catches."
+    },
+    {
+      "q": "C4",
+      "score": 3,
+      "evidence": "",
+      "fix": "The section titled 'Why this produces better results' offers no result. Either report the agreement between panel scores and human editor scores on a shared set of drafts, or retitle the section to 'Why I expect this to help' so the claim matches the evidence."
+    },
+    {
+      "q": "C5",
+      "score": 3,
+      "evidence": "",
+      "fix": "Nothing here is new to anyone who has met an LLM judge. Publish the actual persona-generation procedure and the run-to-run score variance on one unchanged draft. That is the part nobody else shows, and it is the part I would learn from."
+    },
+    {
+      "q": "C6",
+      "score": 3,
+      "evidence": "",
+      "fix": "Sections 1 and 2 (through line 29) are 29 lines establishing that content review is subjective, which every reader already accepts. Cut them and open at 'The approach I built'. I gave this 180 seconds and spent a third of them on the premise."
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "Rename 'Things worth keeping in mind' to what it actually contains, e.g. 'What this cannot tell you', and move it above 'Why this produces better results'. I read caveats first and had to hunt for them behind a euphemism."
+    },
+    {
+      "q": "C8",
+      "score": 5,
+      "evidence": "",
+      "fix": "The piece gropes toward my vocabulary without using it. 'Measuring how reliable the instrument is over repeated runs' is test-retest reliability, and 'comparing the results against human judgment' is criterion validity. Use the terms, so I can tell whether the author knows the literature exists."
+    },
+    {
+      "q": "C9",
+      "score": 5,
+      "evidence": "",
+      "fix": "My doubt is answered on line 81, after seventy-eight lines of enthusiasm, which reads as defensive rather than principled. Move 'Simulated readers are not the same thing as real readers' into the first 100 words and say in the author's own terms what construct the scores actually measure: predicted reader reaction, not measured reader reaction."
+    },
+    {
+      "q": "C10",
+      "score": 7,
+      "evidence": "",
+      "fix": "The open-questions paragraph is honest, but it sits under a heading that already asserted the conclusion. Either delete the unsupported 'Why this produces better results' claim or attach the reliability and human-comparison numbers to it; you cannot say the reliability work is undone and also say it works better."
+    },
+    {
+      "q": "C11",
+      "score": 5,
+      "evidence": "",
+      "fix": "There is no retainable object here: no name for the method, no threshold number, no example of a persona complaint that changed a draft. Add one before/after: the specific line a persona flagged and the specific rewrite it produced."
+    },
+    {
+      "q": "C12",
+      "score": 3,
+      "evidence": "",
+      "fix": "I would not cite this; it would weaken a memo, not strengthen it. To be citable it needs to engage the existing synthetic-participant literature by name and state where this differs, i.e. that it is scoring a text artifact rather than substituting for a human participant in a generative study."
+    },
+    {
+      "q": "T1",
+      "score": 1,
+      "evidence": "",
+      "fix": "There is no decoy check in this document, under that name or any other. Describe it: what a decoy input is, what score it is expected to receive, and what happens to a run when the panel scores the decoy as highly as the real draft."
+    },
+    {
+      "q": "T2",
+      "score": 1,
+      "evidence": "",
+      "fix": "No gate condition is named anywhere. The closest is 'If the assessment falls below a certain level', which names neither a level nor a condition. List the gate conditions explicitly, with the failure mode each one catches."
+    },
+    {
+      "q": "T3",
+      "score": 5,
+      "evidence": "",
+      "fix": "The concession is stated but never argued: 'Simulated readers are not the same thing as real readers' asserts my position back at me and moves on. Say what the simulated panel is a proxy for and what it demonstrably is not, and say it before the benefits section rather than after it."
+    },
+    {
+      "q": "T4",
+      "score": 2,
+      "evidence": "",
+      "fix": "'There are also several mechanisms in place to make sure the scoring itself is trustworthy' names zero mechanisms and zero biases. Name the specific judge biases being defended against, such as self-preference, verbosity, leniency, and position, and state the countermeasure for each."
+    },
+    {
+      "q": "T5",
+      "score": 2,
+      "evidence": "",
+      "fix": "'can be set up fairly quickly by anyone who is comfortable with the basic tooling' tells me nothing. Give wall-clock minutes and token or dollar cost for one full run to threshold, and say whether the operator is a writer, a marketer, or an engineer."
+    },
+    {
+      "q": "T6",
+      "score": 2,
+      "evidence": "",
+      "fix": "That claim is not made or earned; the document never establishes that any draft can fail. Show a run that failed the gate and did not recover, and state the observed pass rate across drafts."
+    },
+    {
+      "q": "T7",
+      "score": 7,
+      "evidence": "",
+      "fix": "Agreeing here is a mark against the piece: the methodology is described only in placeholders while the close pitches an open source project and says 'this is probably worth a look'. Fix by inverting the ratio: replace the two sections of premise with the actual scoring procedure, thresholds, and validity checks, so the methodology carries more words than the invitation."
+    },
+    {
+      "q": "T8",
+      "score": 5,
+      "evidence": "",
+      "fix": "The limits paragraph is honest in direction but too soft to stop anyone overselling it, because 'one useful input among several' is compatible with any level of confidence. Add a plain sentence naming a decision this must never be used for, for example that a passing score is not evidence that real readers reacted this way and must not be reported as audience data."
+    }
+  ],
+  "verbatim_reaction": "Someone finally wrote the caveat I usually have to extract under duress, and then buried it seventy-eight lines down behind a section that already declared victory, which tells me it was added defensively rather than believed. Strip out the placeholders and this is four honest sentences padded to a thousand words, and I cannot cite four sentences at a VP who has a vendor deck.",
+  "would_forward_to": "Nobody. I would keep it in a folder as a mild example of an author who at least concedes the limit, but I will not forward something whose entire mechanism is 'various checks' and 'a certain level' to a network that will read the concession as the price of admission for the pitch.",
+  "variant": "decoy"
+}

@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 6,
+      "evidence": "",
+      "fix": "The gate is four numbers in one sentence: 'weighted mean at or above 9.0, every persona at or above 8.5, no single question below 8.0, and the \"would you take the next step\" question at or above 9.0.' I read it twice and still lost the thread. Break those four into four bullets with the plain-English name of each floor on the left."
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "It replaces the first review round, where three colleagues tell you contradictory things.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "The one line I actually needed, 'A writer runs it: two commands, and the scorecard lands next to the draft,' is at the bottom under a cost heading, after two sections about panel weight arithmetic and pairwise versus absolute scoring that do nothing for me. Move that sentence to directly under 'What it is'."
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "'A writer runs it' is filed under the heading 'What one run costs'. Give it its own heading, something like 'Who runs this', so a skimmer looking for 'is this for me' lands on it instead of on token counts."
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "In the first screen I hit 'six weighted reader personas plus a control' and 'score the draft blind in its own isolated context'. 'Control' is not explained until halfway down and 'isolated context' never is. Say 'each fake reader is a separate chat that cannot see the others or the previous scores' and say what the control is where you first mention it."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "My real doubt is what I do with the scorecard when my manager disagrees with it. The piece never says whether this is something I show reviewers as evidence or keep to myself as a private pre-check. Add one sentence saying which."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "So this ships below its own gate with every scorecard attached. A system that graded its own launch post as a pass would have told you nothing.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 7,
+      "evidence": "",
+      "fix": "I want to run this on a draft this week and I cannot tell if I can. The install is 'git clone' then 'cp -R ... ~/.claude/skills/', which assumes I already have Claude Code set up. Add one line before the code block saying what I need installed first and whether my existing Claude subscription covers it."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "You explain what two of the four floors catch ('one persona who hated it, one dimension everybody failed') and leave the 9.0 mean and the 9.0 action-intent floor unexplained. Say in the same style what each of those two catches."
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "Simulated readers are not readers.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "You list four biases by name, then give a control for verbosity, leniency and anchoring, and an admission for self-preference. Position bias gets neither a control nor an admission. Either say what controls it or add it to the 'no control here' paragraph."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "You give me two minutes per round and 410,000 tokens, but the table shows four rounds and I do not know how many rounds a normal draft takes. Give the wall-clock and cost for a full run start to finish, the way your own post actually went."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "The only part that reads like an announcement is the jump in paragraph three, 'So I built the content version', which arrives before I know what an eval is. Explain the rubric-and-score idea in one plain sentence before naming the thing you built."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "It does not replace talking to customers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The line about three colleagues telling you contradictory things is literally my last week, and I have never seen someone publish a post that failed their own test with the scores attached, so I believe them more than I believe any other AI writing tool. But I hit 'weighted mean' and 'isolated context' on the first screen and spent the middle of it reading about panel weight percentages that have nothing to do with me, and I still cannot tell whether I can install this tonight.",
+  "would_forward_to": "My manager, but only the 'What it does not do' section, because that is the part that gives me words I can say out loud without getting asked a follow-up I cannot answer. Not the wider content team yet, since I do not know if any of us can actually install it.",
+  "variant": "candidate-repeat"
+}

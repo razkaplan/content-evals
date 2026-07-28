@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Even scoring those three a generous 6 and the other three a perfect 10, the ceiling is 0.48 \u00d7 6 plus 0.52 \u00d7 10, or 8.08, against a floor of 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Stop calling a single delta between two runs \"the noise floor.\" Run the same draft 5-10 times and report the standard deviation of the panel mean, plus the per-question spread, and say whether the 2.5 decoy threshold was derived from that spread or picked by feel."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "A pre-flight check now confirms a perfect version could plausibly earn a 9 from every persona, which catches this at round zero for free.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "I chose absolute because a per-question floor is what catches \"admired but not acted on\", and pairwise gives one number with no dimensions in it. I may have chosen wrong.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "The failure mode of every self-grading system is the grader quietly moving the line. The defense is putting the line where the grader cannot reach it.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Position bias is named in the list of failure modes and then never controlled or mentioned again, in a design whose central check is scoring a draft against a decoy. State the presentation order: are the real draft and the decoy shown to each persona in randomized order, or always in the same order? Report the decoy gap with the order swapped (it was 4.42 one way, what is it the other way), and do the same for the round-to-round rescore."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "Scoring and the gate are Python, so they cannot be argued out of a verdict.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Disagree with the statement: the mechanism sections outweigh the pitch. The only part that reads like an announcement is the install block sitting mid-document. Move the `git clone` / `cp -R` block and the standalone script commands to the end under a single \"Try it\" heading so \"Fixing the grader\" runs straight into \"What it found in this post\" without a product interruption."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This predicts nothing about conversion, and it is for prose only. Do not point it at a research readout or an interview guide.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first post in a while where the author names the bias he failed to control instead of quietly leaving it out, and the unreachable-ceiling bug is a class of failure I have never thought to check for in my own harness. It loses me on evidence: two runs 0.05 apart is not a noise floor, position bias gets named and then abandoned in a design built entirely on draft-versus-decoy ordering, and there is still no human-agreement number.",
+  "would_forward_to": "The colleague who caught my length-measuring judge with a perturbation test, and then our eval channel. Not for the content-marketing use case, which I do not have, but for the reachability pre-flight: computing whether a perfect artifact could even hit the pass threshold given the weights and the per-rater ceilings is a five-line check that would have saved us a sprint, and I want a second pair of eyes on whether it generalizes to our extraction rubric before I build it.",
+  "variant": "candidate"
+}

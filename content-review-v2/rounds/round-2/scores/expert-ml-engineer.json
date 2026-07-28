@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "Relabel \"A decoy in round zero is the control on leniency\". A decoy measures separability, not scale calibration: a panel that gives the real draft 9.1 and the decoy 4.7 has a 4.4 gap and is still wildly lenient. Call it the control on discrimination, and either name what actually controls leniency or say nothing does. Same problem one paragraph down with \"the control on anchoring and on position bias\" when nothing here is pairwise, so there is no position to bias. I re-read both of those, in the one section I came for."
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "I own judge infra for document extraction, and the piece tells me in line 4 I am not the audience. The one bridge, \"The decoy and the pre-flight check below are artifact-independent\", is a single clause with no port instructions. Give the decoy generation recipe operationally: is the degraded copy produced by a fixed prompt, a deterministic script, or by hand? \"the specifics stripped and the point buried\" is a description, not something I can reproduce against extraction outputs."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Even scoring those three a generous 6 and the other three a perfect 10, the ceiling is 0.48 \u00d7 6 plus 0.52 \u00d7 10, or 8.08, against a floor of 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Cut or evidence \"catch, in minutes, the failure modes a real review cycle catches in a week\". That is the load-bearing claim of the whole piece and it is the one number that is absent. One worked case where a named human reviewer independently flagged the same defect the panel flagged would do it. Every other figure is honestly labeled n of 1; this sentence is n of 0."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "A pre-flight check now confirms a perfect draft could earn a 9 from every persona, catching this at round zero.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 9,
+      "evidence": "These failures have names: position bias, leniency bias, verbosity bias, and self-preference bias, rating your own output higher.",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "I chose absolute because a per-question floor is what catches \"admired but not acted on\", and pairwise gives one number with no dimensions in it. I may have chosen wrong.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Self-preference has no control here. Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists. If the real draft does not beat the decoy by 2.5 points the loop halts",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Four biases named, two actually controlled. Verbosity has a real control (word ceiling), self-preference is honestly declared uncontrolled, position barely applies without pairwise, and leniency has a gap test standing in for a level test. Add scale anchoring: score a fixed calibration pair, one known-good and one known-bad draft held constant across the whole project, every round, and report the absolute levels alongside the gap. The 4.42 decoy gap tells me nothing about whether a 9.0 in round three means what a 9.0 meant in round zero, which is the only thing leniency drift actually does to you."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 7,
+      "evidence": "",
+      "fix": "The piece closes on \"the grader quietly moving the line\", then earlier reports rewriting the action-intent survey item after four rounds failed to clear the bar. The diagnosis is convincing and the ceiling math is right, but rewriting a question that will not pass is the named failure mode, and the doc never acknowledges the tension. Add the guardrail: state that the survey freezes after the pre-flight check, that any post-freeze item change requires a recorded reason, and that prior rounds get re-scored against the new item so the round-over-round series stays comparable."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly disagree, but the residue is the install block. The `git clone` plus `cp -R` plus \"Then, in Claude Code:\" stretch is the one passage that reads like product copy, and it sits mid-document between the cost section and the findings. Move the whole Running it section to a footer under the repo link so the mechanism-to-limitations argument runs uninterrupted."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This predicts nothing about conversion, and it is for prose only. Do not point it at a research readout or an interview guide.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first writeup in a while where the author names the biases without me having to check whether he knows them, and then tells me flat out that self-preference has no control here, which is more than most people who ship judges will say out loud. Two things stop it short: the decoy is sold as a leniency control when it only proves the panel can tell good from sabotaged, and he rewrote the failing survey question after four rounds, which is the exact line-moving the last sentence warns about.",
+  "would_forward_to": "The two engineers on my team who own the extraction judge harness, with the note to read the pre-flight ceiling check and skip the marketing framing. Checking that your rubric's maximum achievable score actually exceeds your pass bar is the cheapest eval bug I have ever seen caught, and we have never once run that check.",
+  "variant": "candidate"
+}

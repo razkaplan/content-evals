@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": "\"The decoy and the reachability check are artifact-independent\" uses \"reachability check\" before it is ever defined; the pre-flight check is only explained four sections later. Either name it \"pre-flight reachability check\" and define it on first use, or move that sentence to the section where the check is introduced."
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Even scoring those three a generous 6 and the other three a perfect 10, the ceiling is 0.48 \u00d7 6 plus 0.52 \u00d7 10, or 8.08, against a floor of 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "The opening blockquote answered my three questions in fifteen seconds, then \"Why the obvious version fails\" and \"Fixing the grader\" spend roughly 600 words on grader internals I do not buy on. Put a one-line \"If you run a content team, read the blockquote, 'What it does not do', and 'What one run costs'\" pointer under the blockquote so I can stop reading at the right place."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "Nothing here is priced in my units. Replace \"about two minutes and 410,000 tokens\" in the operational section with the number I actually budget on: what eleven pieces a month costs in runs, minutes, and dollars or seats, and how many review days a replaced first round removes. \"410,000 tokens across six subagents\" is a sentence for my engineer, not for me."
+    },
+    {
+      "q": "C9",
+      "score": 5,
+      "evidence": "",
+      "fix": "My loudest doubt is that my writers will not open a terminal, and the piece confirms it rather than answering it: \"Who runs it: a writer, from a terminal\" plus a git clone and a cp -R. Add one paragraph stating either (a) a non-technical writer needs a one-time setup by someone else and then types a single sentence, with that sentence shown, or (b) plainly, \"if your writers do not already use Claude Code, this is not for your team yet.\""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Self-preference has no control here. Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 6,
+      "evidence": "",
+      "fix": "I want to pilot it on one writer and one draft that already cleared review, and the piece never names that as a way in. Add a three-line \"try it on a piece you already shipped\" recipe: run it on an approved draft, compare the panel's complaints line by line against the review comments you already have in the doc, and count how many the panel found first."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists. If the real draft does not beat the decoy by 2.5 points the loop halts",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "It replaces the first review round, where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Four biases are named \u2014 \"position bias, leniency bias, verbosity bias, and self-preference bias\" \u2014 and only three get a control. Blind scoring is credited to anchoring, the decoy to leniency, the word ceiling to verbosity, self-preference is conceded, and position bias is left with nothing. Say what randomizes question and persona order, or state that position bias is uncontrolled the way self-preference is."
+    },
+    {
+      "q": "T5",
+      "score": 6,
+      "evidence": "",
+      "fix": "Two minutes is one scoring round, and the piece elsewhere says the first run took four rounds and that \"round zero costs more.\" Give the number I would actually plan against: total wall clock and total rounds for one draft taken from first run to passing the gate, including round zero."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly method, but the announcement DNA is visible: a \"Running it\" section with a git clone of the author's own repo sitting in the middle of the argument. Move the install block and both repo links to a single line at the end so the methodology is not interrupted by a CTA."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "What it will not tell you: anything about conversion. Simulated readers are not readers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the most honest thing I have read from someone selling a method, and the paragraph conceding that it does not replace talking to customers is the one I would put in front of my CMO before she asks. But it answers the engineer's questions and skips mine: it never tells me how many rounds and minutes a real draft takes end to end, and it cheerfully confirms that a writer runs it from a terminal, which is precisely the reason nothing like this has ever survived contact with my team.",
+  "would_forward_to": "Our marketing ops person, the one who already lives in a terminal, and only her. Not my writers, because the install is a git clone and they would stop reading at line one, and not my CMO yet, because I cannot tell her what a full run costs in days or who owns it week to week.",
+  "variant": "candidate"
+}

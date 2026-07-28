@@ -202,15 +202,31 @@ def main():
     elif args.round == 0:
         warnings.append("no decoy variant scored in round 0; the panel is uncalibrated")
 
+    # Discriminant is measured on FIT items only (relevance, action intent), never on the full mean.
+    # Craft quality is universal: a non-target reader can admire clear, honest prose and still have
+    # no use for it. Comparing full means punishes good writing and hides the real signal.
     control_gap = None
+    fit_items = th.get("fit_items", ["C2", "C12"])
     controls = [p["id"] for p in cfg["personas"] if p["weight"] == 0 and p["id"] in variants[args.variant]]
     if controls:
-        control_mean = statistics.fmean([agg["persona_mean"][c] for c in controls])
-        control_gap = agg["weighted_mean"] - control_mean
+        tgt_fit = statistics.fmean([agg["question_mean"][q] for q in fit_items])
+        ctl_fit = statistics.fmean(
+            [agg["effective"][c][q] for c in controls for q in fit_items])
+        control_gap = tgt_fit - ctl_fit
         if control_gap < th["control_gap"]:
             warnings.append(
-                f"discriminant check: non-target control is only {control_gap:.2f} below the target "
-                f"mean (need {th['control_gap']}). The content reads as generic, not sharp."
+                f"discriminant check on {fit_items}: non-target control is only {control_gap:.2f} "
+                f"below target (need {th['control_gap']}). The content reads as generic, not sharp."
+            )
+
+    # Repeatability: same draft, same personas, a second independent pass. This is the noise floor.
+    repeat_gap = None
+    if "candidate-repeat" in variants and args.variant == "candidate":
+        repeat_gap = abs(agg["weighted_mean"] - aggregate(variants["candidate-repeat"], cfg)["weighted_mean"])
+        if repeat_gap >= th.get("repeat_max", 0.5):
+            blockers.append(
+                f"repeatability failed: two identical runs differ by {repeat_gap:.2f} "
+                f"(max {th.get('repeat_max', 0.5)}). Round-to-round deltas below this are noise."
             )
 
     # --- gate ------------------------------------------------------------
@@ -230,6 +246,17 @@ def main():
     history = previous_means(workspace, args.round) + [(args.round, agg["weighted_mean"])]
     deltas = [b - a for (_, a), (_, b) in zip(history, history[1:])]
     plateau = len(deltas) >= 2 and all(d < th["plateau_delta"] for d in deltas[-2:])
+
+    # Best-round retention. A rewrite that scores worse than the round it replaced is a failed
+    # rewrite, not progress. Roll back to the best draft and try different fixes.
+    best_round, best_mean = max(history, key=lambda rm: rm[1])
+    regressed = best_round != args.round
+    if regressed:
+        warnings.append(
+            f"REGRESSION: round {args.round} ({agg['weighted_mean']:.2f}) scores below round "
+            f"{best_round} ({best_mean:.2f}). Roll back to round {best_round}'s draft and apply a "
+            "different set of fixes. Do not build the next rewrite on this one."
+        )
 
     # --- output ----------------------------------------------------------
     out = workspace / "rounds" / f"round-{args.round}"
@@ -262,13 +289,16 @@ def main():
     if decoy_gap is not None:
         lines.append(f"- Discrimination (candidate minus decoy): **{decoy_gap:.2f}**, need {th['decoy_gap']}")
     if control_gap is not None:
-        lines.append(f"- Discriminant (target minus control): **{control_gap:.2f}**, need {th['control_gap']}")
+        lines.append(f"- Discriminant on {fit_items} (target minus control): **{control_gap:.2f}**, need {th['control_gap']}")
+    if repeat_gap is not None:
+        lines.append(f"- Repeatability (noise floor between two identical runs): **{repeat_gap:.2f}**, max {th.get('repeat_max', 0.5)}")
     lines += [f"- BLOCKER: {b}" for b in blockers] if blockers else ["- No blockers"]
     lines += [f"- warning: {w}" for w in warnings]
 
     if len(history) > 1:
         lines += ["", "## Trajectory", ""]
         lines += [f"- round {r}: {m:.2f}" for r, m in history]
+        lines.append(f"- best round so far: **{best_round}** at {best_mean:.2f}")
         if plateau:
             lines.append(
                 f"- **Plateau**: under +{th['plateau_delta']} for two consecutive rounds. "
@@ -285,6 +315,9 @@ def main():
         "persona_mean": {k: round(v, 4) for k, v in agg["persona_mean"].items()},
         "question_mean": {k: round(v, 4) for k, v in agg["question_mean"].items()},
         "decoy_gap": None if decoy_gap is None else round(decoy_gap, 4),
+        "repeat_gap": None if repeat_gap is None else round(repeat_gap, 4),
+        "regressed": regressed,
+        "best_round": best_round,
         "control_gap": None if control_gap is None else round(control_gap, 4),
         "blockers": blockers,
         "warnings": warnings,

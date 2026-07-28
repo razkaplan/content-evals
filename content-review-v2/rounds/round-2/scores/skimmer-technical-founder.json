@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 9,
+      "evidence": "What it is: a Claude Code skill that scores a draft against a panel of reader personas.",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "The value is framed as replacing a review round I do not have (\"three colleagues tell you contradictory things\", \"the loudest opinion in the review thread\"). Add one line for the solo writer with no editor: what the panel gives you when there is no first review round to replace."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Even scoring those three a generous 6 and the other three a perfect 10, the ceiling is 0.48 \u00d7 6 plus 0.52 \u00d7 10, or 8.08, against a floor of 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Three separate anecdote sections about the author's own draft (\"What it found in this post\", \"The bug it found in itself\", plus the 7.28 opener) is two too many for a phone read. Merge them into one section and keep the unreachable-ceiling story, which is the only one that teaches a mechanism."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "It speaks content-team (\"review thread\", \"head of content\", \"launch emails\"), not shipping. Say whether score.py can run as a git hook or a CI step on a docs PR, and what exit code it returns on a fail. That is the sentence that makes it mine."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "My doubt is whether the number means anything on a draft that is not this one. \"All figures are n of 1\" discloses the gap instead of closing it. Run it on one draft you did not write and print that panel mean next to this post's."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Self-preference has no control here. Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "It prices one scoring round (410k tokens, two minutes) but the piece elsewhere describes four rounds and rewrites, so I still cannot price one run to a pass. State the median number of rounds to clear the gate and the total wall clock for the full loop, not just a round."
+    },
+    {
+      "q": "T6",
+      "score": 7,
+      "evidence": "",
+      "fix": "The first run stalled at 8.02, the author changed the survey question, and the same draft went to 8.15. That is the grader's line moving, which is the exact failure the last sentence warns about. Address it directly: say what test distinguished \"the question was unanswerable\" from \"the question was inconvenient\", and whether it was applied before or after seeing the score."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly reads as method, not announcement. The one thing that pulls toward announcement is the git clone block landing in the middle of the argument. Move \"Running it\" below \"What I have not proven\" so the install is the last thing, not the pivot."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "What it will not tell you: anything about conversion. Simulated readers are not readers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "Forty-five seconds in and I knew what it was, what a round costs, and that it will not tell me anything about conversion, which is more than most posts give me in four paragraphs. What stops me short of running it tomorrow is that every number in here comes from the author grading the author, and the one time the score would not clear the bar he changed the question.",
+  "would_forward_to": "My co-founder, because the decoy check is a mechanism I can say in one sentence: it secretly grades a deliberately worsened copy of your draft and halts if the panel cannot tell them apart. That is the only part I would need to explain, and it travels.",
+  "variant": "candidate"
+}

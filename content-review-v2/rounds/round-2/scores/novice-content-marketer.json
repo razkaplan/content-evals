@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 6,
+      "evidence": "",
+      "fix": "The title is 'Evals for content' and the word 'eval' is never defined anywhere in the piece. Add one plain sentence in the first paragraph: 'An eval is a fixed rubric plus a score, so the same draft gets judged the same way every time.' Right now I have to infer it from context and I still could not repeat it to my manager."
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "It replaces the first review round, where three colleagues tell you contradictory things.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": "Almost every number is about the tool's own machinery (4.42 gap, 0.05 apart, 8.08 ceiling). Show me one actual persona complaint verbatim, the way it appears on the scorecard, with the quote from the draft that triggered it. I am told the scorecard has 'every persona's complaint with the quote that triggered it' but I am never shown a single one."
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "The paragraph doing arithmetic out loud, '0.48 x 6 plus 0.52 x 10, or 8.08, against a floor of 9.0', stopped me cold on a phone. Cut it to the conclusion: 'three of six personas could never score high on that question, so a perfect draft still could not pass.' The proof belongs in the linked repo, not in the middle of my evening read."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "'410,000 tokens across six subagents' and 'the decoy and the pre-flight check below are artifact-independent' are two phrases in one piece that tell me it was written for engineers. Replace 'subagents' with 'six separate readers, each in its own session' on first use, and drop 'artifact-independent' for 'these two checks work on anything, not just prose.'"
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "Self-preference has no control here. Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 7,
+      "evidence": "",
+      "fix": "It never says what I need installed before the two commands work. Say 'this requires Claude Code installed and signed in' above the git clone block, and say how long the whole first run takes end to end including setup, not just the two minutes of scoring. I decide alone if it is under an hour and I cannot tell from this whether it is."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Four conditions are listed in one sentence but only two are explained ('one reader who hated it, one dimension everybody failed'). Put the purpose next to each one in the same list, especially the next-step floor, whose reason is buried nine paragraphs later under 'The bug it found in itself'. I could name the numbers but not say what the 9.0 next-step floor catches."
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "'410,000 tokens' is not a cost I can feel. Translate it: say what it is in dollars on a metered plan, or what share of a day's usage on the subscription plan. Also add my real cost, the time to read a scorecard of 20 questions across six personas, which is nowhere on the page."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 4,
+      "evidence": "",
+      "fix": "Mostly it reads as method, but the git clone block plus two links to the same repo plus 'What it is / Running it' headings pull it toward a launch post. Move the install commands to the very end under a single 'If you want to try it' heading, so the middle of the piece is method and the product ask is one block, once."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first thing I have read that treats my three-rounds-of-conflicting-notes problem as a measurement problem instead of a people problem, and the part where the author admits Claude grades its own writing is what made me believe the rest. But it never once tells me what an eval actually is, and by the time I hit tokens and subagents I was skimming rather than reading.",
+  "would_forward_to": "My manager, but only the top box and the 'What it does not do' section, because those two are the only parts I could defend if she asked a follow-up. I would not send the whole thing to our head of demand gen, since he would stop at 410,000 tokens and decide it is an engineering project, not a way to end the review-thread arguments.",
+  "variant": "candidate"
+}

@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "The whole frame is 'things a marketing team ships'. Add one line in 'Fixing the grader' stating that the decoy and the reachability pre-check are artifact-independent, and what changes when the thing under test is structured extraction output instead of prose (no word ceiling, decoy = field-level corruption). Right now nothing tells me the mechanism ports."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four. Here the gap was 3.77.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The '[systematic review of 182 papers]' links to a Reddit thread. Cite the actual review by authors, venue and year, or drop the '182 papers' number. A Reddit URL standing in for a systematic review is not evidence I accept, and it is the one sloppy citation in a post that is otherwise careful about where its numbers came from."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "checks before freezing the survey that a perfect draft could earn a 9 from every persona. That check catches this at round zero, for free.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 10,
+      "evidence": "I chose absolute because a per-question floor is what catches \"admired but not acted on\", and pairwise gives one number with no dimensions in it. I may have chosen wrong.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "So this ships below its own gate with every scorecard attached. A system that graded its own launch post as a pass would have told you nothing.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Four gate conditions are listed, then a single sentence gives the catch for only two of them ('one persona who hated it, one dimension everybody failed'). Map all four one-to-one, and in particular say inline that the >=9.0 action-intent floor is what catches 'admired but not acted on'. That phrase currently sits 100 lines later in the pairwise paragraph, disconnected from the gate it justifies."
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "The gate was unreachable by arithmetic before a word was written.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Cut the sentence 'If you approve rather than run, pilot it on a draft that already cleared review and see whether it finds what your reviewers found.' It is the one line addressed to a buyer segment rather than to a reader, and it is the only place the piece smells like an announcement. The install block itself is fine because it is two lines and unadorned."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This predicts nothing about conversion.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first post in a long while where the author names the judge biases out loud and then admits which one has no control, instead of pretending isolation solves it, and the paragraph on absolute versus pairwise is the tradeoff statement I have been waiting for someone to write down. It loses me on two things: position bias is named in the problem list and never appears in the fix list, and the decoy is described by what it is for but never by how it is produced or where the 2.5 threshold came from, which is exactly the detail I need to rebuild it.",
+  "would_forward_to": "The colleague who owns our extraction eval harness, the one who caught our length-proxy bug with a perturbation test. The decoy-with-minimum-separation and the pre-run check that a perfect answer can actually reach the floor are both portable into our harness this week, and he is the person who would tell me why they will not work.",
+  "variant": "candidate"
+}

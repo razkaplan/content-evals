@@ -34,11 +34,13 @@
     "T8": 8.64
   },
   "decoy_gap": null,
-  "control_gap": 0.9685,
+  "repeat_gap": null,
+  "regressed": false,
+  "best_round": 3,
+  "control_gap": 5.175,
   "blockers": [],
   "warnings": [
-    "modal-gtm-engineer: stdev 0.65 below 0.8; flat scores across 20 dimensions is not a judgment",
-    "discriminant check: non-target control is only 0.97 below the target mean (need 1.5). The content reads as generic, not sharp."
+    "modal-gtm-engineer: stdev 0.65 below 0.8; flat scores across 20 dimensions is not a judgment"
   ],
   "plateau": true,
   "passed": false

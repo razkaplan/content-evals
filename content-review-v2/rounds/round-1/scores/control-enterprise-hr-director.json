@@ -1,0 +1,128 @@
+{
+  "persona_id": "control-enterprise-hr-director",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "The title \"Evals for content\" told me nothing. I did not know what an \"eval\" was until the third paragraph. Retitle it in plain words: \"A scoring system that grades your draft before your colleagues do.\""
+    },
+    {
+      "q": "C2",
+      "score": 2,
+      "evidence": "",
+      "fix": "The scope line says \"blog posts, landing pages, launch emails, docs\" and stops. State whether internal comms - a policy update, an all-hands email, a benefits change notice - are in scope or explicitly out. I write those and cannot tell which side of the line I am on."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Even scoring those three a generous 6 and the other three a perfect 10, the ceiling is 0.48 \u00d7 6 plus 0.52 \u00d7 10, or 8.08, against a floor of 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "There is nothing here for a reader who will never install it. Add one paragraph stating the transferable idea on its own - that any scoring panel, human or not, should be checked against a deliberately worsened copy - so a reader without a terminal has something to carry away."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "It assumes I have a terminal and ship marketing prose. Put a one-line audience gate in the opening block - \"if you do not draft marketing prose from a command line, this is not for you\" - so I can stop at line four instead of at the git clone."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "My doubt was whether six invented readers say anything about real ones. It cites Nielsen Norman and concedes the point, but never shows a single case where a persona's complaint matched a complaint a real reader actually made. Give one paired example: the panel said X, a real reader later said X."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "Self-preference has no control here. Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "My next step is nothing, and this gave me no reason to change that. The piece never names a reader who should do nothing. Add a line saying who should close the tab, and what one idea they should keep - that alone would have made my reading of it a decision rather than a favour to whoever sent it."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 6,
+      "evidence": "",
+      "fix": "Four gate conditions are listed but only two catches are described - \"one reader who hated it, one dimension everybody failed.\" Attach one clause to each of the four saying what it catches, including the 9.0 mean and the next-step floor, which are left unexplained."
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Four biases are named - position, leniency, verbosity, self-preference - and only three get a control. Position bias is never returned to. Either name its control (what order the drafts and questions are presented in, and whether that order is randomised) or admit it is unhandled the way self-preference is."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "\"410,000 tokens\" is not a cost I can read. Give the figure in money or in an hour of someone's salary, and put a number on round zero instead of \"costs more.\""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 5,
+      "evidence": "",
+      "fix": "The install commands, the repo link and the product framing sit inside the argument, and the whole post is the product demonstrated on itself. Move \"Running it\" and both code blocks to the end, below \"What I have not proven\", so the method has to stand up before the install pitch arrives."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is a careful, unusually honest piece about a tool I will never touch, and I respect that it spends a third of its length listing what it cannot do. But it was written for someone with a command line and a marketing draft, and nobody thought about the reader who has neither, which is why sixty seconds in I was skimming for the exit.",
+  "would_forward_to": "Nobody. The one idea worth keeping - plant a deliberately bad version to check whether your reviewers can actually tell good from bad, which I could use on our engagement survey - I would say out loud to the person who builds that survey rather than forward a post that opens with git clone and expects them to care about token counts.",
+  "variant": "candidate"
+}

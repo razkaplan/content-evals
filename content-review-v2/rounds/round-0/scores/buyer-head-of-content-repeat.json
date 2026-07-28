@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "One scoring round is about 410,000 tokens across six subagents and roughly two minutes of wall clock, since the personas run in parallel.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Publish one scorecard from a document that is not this post. Run it on an ordinary marketing draft, name the piece type, and show the round-0 mean and the top three complaints, so the only worked example is not the tool grading its own launch post."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move the 'What one run costs' section and the pilot sentence to directly after 'What it is'. I need cost, operator, and the pilot ask before I read how the decoy works. Right now they sit after four sections of grader internals I do not need to approve a pilot."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "State the benefit in reviewer-days, not tokens. Say how many days a piece currently spends in first-round review versus after, e.g. 'replaces one review round per piece', and drop or footnote 'subagents', 'plateau rule', and 'n of 1' in the body."
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "It replaces the first review round, where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "So this ships below its own gate with every scorecard attached. A system that graded its own launch post as a pass would have told you nothing.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "If you approve rather than run, pilot it on a draft that already cleared review and see whether it finds what your reviewers found.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Say where the 2.5-point decoy threshold came from. Report the gap a normal competent draft produces against its own decoy across more than one document, otherwise 2.5 reads like a number picked because this post cleared it at 3.77."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Cut the release-note sentence 'The skill now reads each persona's own next step instead of one universal action' and collapse the two code blocks into one closing install line. Those three places are the only ones where the piece stops being a method and starts being a product changelog."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This predicts nothing about conversion.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare piece that tells me what it cannot do before I have to find out myself, and it answers the two questions I actually had: does it replace a review round, and who on my team operates it. What it does not answer is whether it works on anything other than itself, and I am not spending a writer's week to find out on faith.",
+  "would_forward_to": "My managing editor, and only her. She runs the review calendar and owns the writer who already lives in a terminal, so she is the one who can stand up the pilot on a piece that already shipped. I would not send it to the CMO yet, because the only evidence is the post grading itself and she would ask about that in the first thirty seconds.",
+  "variant": "candidate-repeat"
+}

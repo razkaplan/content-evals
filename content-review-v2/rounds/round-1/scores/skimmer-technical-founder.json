@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 9,
+      "evidence": "a Claude Code skill that scores a draft against a panel of reader personas",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Even scoring those three a generous 6 and the other three a perfect 10, the ceiling is 0.48 \u00d7 6 plus 0.52 \u00d7 10, or 8.08, against a floor of 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Every number in the post (4.42 decoy gap, 0.05 repeatability, 7.28 first draft) comes from one document graded by the instrument grading itself. Report the decoy gap across at least three unrelated drafts, so I know the separation is a property of the panel and not of this post."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "The two install lines are at roughly 70% scroll depth, behind four sections of methodology. Put the git clone and cp lines (or a bare repo link) inside the top summary box, so a phone reader can save the command without scrolling."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "It is written for someone inside a content team: 'the loudest opinion in the review thread', 'three colleagues tell you contradictory things', 'it replaces the first review round'. I have no review thread and no colleagues to argue with. Add one line in the opening box for the solo writer case: if you have no editor, this is the first reader you do not have."
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "git clone https://github.com/razkaplan/content-evals",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "The four pass conditions are one comma run-on: 'weighted mean at or above 9.0, every persona at or above 8.5, no single question below 8.0, and each persona's own next step at or above 9.0'. On a phone they blur into one number soup. Break them into four bullets, each with the failure it catches next to it."
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 9,
+      "evidence": "It runs inside Claude Code, so for most people this comes out of a subscription rather than a metered API bill.",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly disagree: a launch post does not include a 'What I have not proven' section. The one move that reads as announcement is the install block sitting mid-post, right after the cost pitch. Move the two shell commands to the very end under a plain 'If you want to run it' heading so the methodology, not the repo link, closes the piece."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The header box told me what it is, what it costs, and what it will not do before I finished my first scroll, which almost nothing on LinkedIn does, and the 8.08 ceiling arithmetic is the part that made me believe the rest. My gripe is that I had to scroll past four sections of methodology to find the two lines I actually needed, and that it keeps talking to a content team with a review thread when the people who need this most are the ones publishing with no second reader at all.",
+  "would_forward_to": "My co-founder, because the mechanism is one sentence: it scores your draft against fake readers and halts the whole thing if the panel cannot tell your draft from a deliberately sabotaged copy. That is the only part he needs to hear to get why the number means anything.",
+  "variant": "candidate"
+}

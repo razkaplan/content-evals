@@ -1,0 +1,128 @@
+{
+  "persona_id": "control-enterprise-hr-director",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 2,
+      "evidence": "",
+      "fix": "The title says \"Evals for content\" and the first paragraph says \"Content teams\" - both read as if they could include internal comms. Change the title to name the audience (\"Evals for marketing content\") and put a one-line \"who this is for / who it is not for\" under it, so a forwarded reader who writes policy updates and all-hands emails can stop after ten seconds instead of sixty."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "the bias question by 1.69 and the cost question by 0.69",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 4,
+      "evidence": "",
+      "fix": "It is a fifteen-minute read and I got one transferable idea out of it. Add a four-line box at the very top: what this is, who runs it, what one run costs, and what it does not tell you. Then the rest is optional for anyone who is not the intended reader."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "\"subagents\", \"n of 1\", \"weighted mean\", \"plateau rule\" and \"410,000 tokens\" all arrive undefined, and two terminal blocks appear on a page I am reading on a work laptop with no terminal. Define subagent and weighted mean in one clause each at first use, and say plainly in the \"What it is\" section: if you do not install software yourself, you cannot run this."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "My doubt is not whether the scores are honest, it is whether scoring prose against twenty items makes writing better or just makes it committee-shaped and average. Add a paragraph on whether rewriting to satisfy a rubric flattened the voice, using a before-and-after sentence from round 0 and round 3 of this very post."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "A system that graded its own launch post as a pass would have told you nothing.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "My next step is nothing, and nothing in here changes that: every route out of the piece is either \"git clone\" or \"pilot it on a draft that already cleared review\", and I have neither a terminal nor a marketing draft. Add one takeaway a non-user can act on without installing anything - the strongest candidate is already in the piece: before you send a survey, check that a perfect answer could actually earn full marks on every item. Say that as a standalone rule and I would use it on our engagement survey."
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "Simulated readers are not readers.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Three biases get a named control and the fourth, self-preference, gets a shrug. Say what you actually tried and rejected - for example, having a second, different model grade the rewrite - and why that was not workable, instead of only declaring that isolation cannot fix it."
+    },
+    {
+      "q": "T5",
+      "score": 6,
+      "evidence": "",
+      "fix": "410,000 tokens is not a cost to me, it is a unit I do not price. Give the dollar figure for one round at list API rates, and say how many runs a month a standard Claude Code subscription actually absorbs before it throttles."
+    },
+    {
+      "q": "T6",
+      "score": 7,
+      "evidence": "",
+      "fix": "\"Scoring and the gate are Python, so they cannot be argued out of a verdict\" is undercut two sections later when the author changes the survey after seeing the scores. State who can edit the thresholds, and whether the gate config is committed alongside each scorecard so a reader can see it was not touched mid-run."
+    },
+    {
+      "q": "T7",
+      "score": 4,
+      "evidence": "",
+      "fix": "The one passage that tips it toward an announcement is \"A writer runs it: two commands, and the scorecard lands next to the draft. If you approve rather than run, pilot it on a draft that already cleared review\" - that is a pitch sitting inside the cost section. Move both sentences down into \"Running it\" and leave the cost section as numbers only."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This predicts nothing about conversion.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "Someone sent me a fifteen-minute piece about software for marketing drafts, and the honest part is that the author publishes his own failing grade instead of burying it, which is more than I get from most vendors or most of our own internal decks. None of it applies to me - I have no terminal, no marketing drafts, and no appetite for a tool that scores prose - but the one idea I will keep is that he built a survey whose top score was mathematically unreachable and only found out after four rounds, because we do that to ourselves with engagement surveys every year.",
+  "would_forward_to": "Nobody. It needs a terminal and it is about marketing copy, so there is no one on my team who could use it, and forwarding it would just cost them the same fifteen minutes it cost me. The one thing I would say out loud, not forward, is to whoever owns our engagement survey: check that a perfect respondent could actually score full marks on every item before you field it.",
+  "variant": "candidate"
+}

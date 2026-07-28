@@ -5,47 +5,164 @@
   "constraints": {
     "max_words": 900,
     "channel": "company blog",
-    "banned": ["seamless", "revolutionary", "—"],
+    "banned": [
+      "seamless",
+      "revolutionary",
+      "\u2014"
+    ],
     "style_file": null
   },
   "research": true,
   "anti_slop": true,
   "locked": true,
   "locked_at": "2026-07-28",
-
   "personas": [
-    { "id": "skeptic-platform-lead",  "slot": "skeptic",     "weight": 0.20, "grounded": true },
-    { "id": "novice-analyst",         "slot": "novice",      "weight": 0.10, "grounded": true },
-    { "id": "expert-sre",             "slot": "expert",      "weight": 0.15, "grounded": true },
-    { "id": "buyer-vp-eng",           "slot": "buyer",       "weight": 0.05, "grounded": true },
-    { "id": "skimmer-founder",        "slot": "skimmer",     "weight": 0.25, "grounded": true },
-    { "id": "modal-data-engineer",    "slot": "archetype",   "weight": 0.25, "grounded": true },
-    { "id": "control-hr-manager",     "slot": "control",     "weight": 0.00, "grounded": true }
+    {
+      "id": "skeptic-platform-lead",
+      "slot": "skeptic",
+      "weight": 0.2,
+      "grounded": true
+    },
+    {
+      "id": "novice-analyst",
+      "slot": "novice",
+      "weight": 0.1,
+      "grounded": true
+    },
+    {
+      "id": "expert-sre",
+      "slot": "expert",
+      "weight": 0.15,
+      "grounded": true
+    },
+    {
+      "id": "buyer-vp-eng",
+      "slot": "buyer",
+      "weight": 0.05,
+      "grounded": true
+    },
+    {
+      "id": "skimmer-founder",
+      "slot": "skimmer",
+      "weight": 0.25,
+      "grounded": true
+    },
+    {
+      "id": "modal-data-engineer",
+      "slot": "archetype",
+      "weight": 0.25,
+      "grounded": true
+    },
+    {
+      "id": "control-hr-manager",
+      "slot": "control",
+      "weight": 0.0,
+      "grounded": true
+    }
   ],
-
   "questions": [
-    { "id": "C1",  "kind": "core",   "dimension": "clarity" },
-    { "id": "C2",  "kind": "core",   "dimension": "relevance" },
-    { "id": "C3",  "kind": "core",   "dimension": "specificity" },
-    { "id": "C4",  "kind": "core",   "dimension": "credibility" },
-    { "id": "C5",  "kind": "core",   "dimension": "novelty" },
-    { "id": "C6",  "kind": "core",   "dimension": "effort" },
-    { "id": "C7",  "kind": "core",   "dimension": "structure" },
-    { "id": "C8",  "kind": "core",   "dimension": "voice_fit" },
-    { "id": "C9",  "kind": "core",   "dimension": "objection_handling" },
-    { "id": "C10", "kind": "core",   "dimension": "honesty" },
-    { "id": "C11", "kind": "core",   "dimension": "memorability" },
-    { "id": "C12", "kind": "core",   "dimension": "action_intent" },
-    { "id": "T1",  "kind": "custom", "dimension": "comprehension" },
-    { "id": "T2",  "kind": "custom", "dimension": "comprehension" },
-    { "id": "T3",  "kind": "custom", "dimension": "objection" },
-    { "id": "T4",  "kind": "custom", "dimension": "objection" },
-    { "id": "T5",  "kind": "custom", "dimension": "topic" },
-    { "id": "T6",  "kind": "custom", "dimension": "topic" },
-    { "id": "T7",  "kind": "custom", "dimension": "trust", "reverse": true },
-    { "id": "T8",  "kind": "custom", "dimension": "topic" }
+    {
+      "id": "C1",
+      "kind": "core",
+      "dimension": "clarity"
+    },
+    {
+      "id": "C2",
+      "kind": "core",
+      "dimension": "relevance"
+    },
+    {
+      "id": "C3",
+      "kind": "core",
+      "dimension": "specificity"
+    },
+    {
+      "id": "C4",
+      "kind": "core",
+      "dimension": "credibility"
+    },
+    {
+      "id": "C5",
+      "kind": "core",
+      "dimension": "novelty"
+    },
+    {
+      "id": "C6",
+      "kind": "core",
+      "dimension": "effort"
+    },
+    {
+      "id": "C7",
+      "kind": "core",
+      "dimension": "structure"
+    },
+    {
+      "id": "C8",
+      "kind": "core",
+      "dimension": "voice_fit"
+    },
+    {
+      "id": "C9",
+      "kind": "core",
+      "dimension": "objection_handling"
+    },
+    {
+      "id": "C10",
+      "kind": "core",
+      "dimension": "honesty"
+    },
+    {
+      "id": "C11",
+      "kind": "core",
+      "dimension": "memorability"
+    },
+    {
+      "id": "C12",
+      "kind": "core",
+      "dimension": "action_intent"
+    },
+    {
+      "id": "T1",
+      "kind": "custom",
+      "dimension": "comprehension"
+    },
+    {
+      "id": "T2",
+      "kind": "custom",
+      "dimension": "comprehension"
+    },
+    {
+      "id": "T3",
+      "kind": "custom",
+      "dimension": "objection"
+    },
+    {
+      "id": "T4",
+      "kind": "custom",
+      "dimension": "objection"
+    },
+    {
+      "id": "T5",
+      "kind": "custom",
+      "dimension": "topic"
+    },
+    {
+      "id": "T6",
+      "kind": "custom",
+      "dimension": "topic"
+    },
+    {
+      "id": "T7",
+      "kind": "custom",
+      "dimension": "trust",
+      "reverse": true
+    },
+    {
+      "id": "T8",
+      "kind": "custom",
+      "dimension": "topic"
+    }
   ],
-
   "thresholds": {
     "weighted_mean": 9.0,
     "persona_floor": 8.5,
@@ -56,6 +173,11 @@
     "control_gap": 1.5,
     "persona_stdev_floor": 0.8,
     "max_rounds": 5,
-    "plateau_delta": 0.3
+    "plateau_delta": 0.3,
+    "fit_items": [
+      "C2",
+      "C12"
+    ],
+    "repeat_max": 0.5
   }
 }

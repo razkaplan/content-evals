@@ -1,0 +1,128 @@
+{
+  "persona_id": "modal-gtm-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "Content teams never made that move. We still ship on the loudest opinion in the review thread.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "the bias question by 1.69 and the cost question by 0.69",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Rerunning under a corrected survey would produce a higher number I would not trust, because I would have changed the instrument after seeing the scores.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "The gate was unreachable by arithmetic before a word was written.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "The skill now reads each persona's own next step instead of one universal action, and checks before freezing the survey that a perfect draft could earn a 9 from every persona.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "The sentence carrying the whole concession, 'A systematic review of 182 papers reached the same conclusion,' links to a reddit.com/r/userexperience thread, not the review. Cite the actual paper by title, authors and venue, and say what the 182 papers were reviewing, so the one citation doing the objection-handling work is checkable."
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Four biases are named in 'Why the obvious version fails' (position, leniency, verbosity, self-preference) but only three are dispositioned: leniency gets the decoy, verbosity gets the word ceiling, self-preference gets an explicit 'no control here'. Position bias is named and then never mentioned again. Either state the control (e.g. the order in which the decoy and real draft reach each subagent is randomized per persona) or give it the same one-line 'uncontrolled' treatment self-preference gets."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Two passages are the only places this tips toward launch copy: the 'Running it' git clone / cp block, and the future-tense product update 'The skill now reads each persona's own next step instead of one universal action.' Move the install block to the repo README and rewrite that sentence as what the run taught (a reachability precheck before the survey freezes), so the post stays a mechanism and the tool stays a link."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "It replaces the first review round, where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare methodology post where the interesting part is the part that failed, and the author put it in the headline section instead of a footnote: the gate was arithmetically unreachable and he shipped below it rather than re-scoring under a survey he fixed after seeing the numbers. The mechanism I actually want, the decoy in round zero plus the pre-freeze reachability check, is described tightly enough that I can rebuild it without installing anything, which is exactly why I trust it.",
+  "would_forward_to": "My AI engineering Slack, where I post mechanisms I plan to rebuild. It clears my bar because it pairs a liftable trick (score a deliberately degraded decoy first and halt if the panel cannot separate it by 2.5 points) with evidence it survived contact with reality (four rounds, ~2M tokens, a self-inflicted TODO that cratered credibility to 4.62, and a gate the author could not reach). I would forward it with a caveat that the position-bias control is missing and the 182-paper citation points at a Reddit thread.",
+  "variant": "candidate-repeat"
+}

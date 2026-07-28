@@ -40,6 +40,11 @@ burns rounds and converges at 8.6 forever.
   round 2.
 - **One change per complaint.** Traceable edits. Rewriting wholesale destroys the ability to tell
   which change moved which score.
+- **Cap the round at convergent plus high-weight fixes.** Applying every complaint at once is how a
+  round regresses: each fix is locally correct, the sum is longer and muddier, and you cannot tell
+  which one cost you the half point. Bucket 3 waits for a later round.
+- **Net word count must not rise** unless the ceiling has room and a convergent fix genuinely needs
+  the space. Pay for new material by cutting elsewhere in the same round.
 - **Fix causes, not symptoms.** "Add a source for the 40% number" means find the source or drop the
   number. It does not mean adding the word "roughly".
 - **Do not add length to solve a clarity problem.** C6 (effort) falls when C1 (clarity) is bought

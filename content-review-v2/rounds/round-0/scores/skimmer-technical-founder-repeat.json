@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "It replaces the first review round, where three colleagues tell you contradictory things.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move the two-line install block and the '410,000 tokens, roughly two minutes, comes out of a subscription' line into a box directly under 'What it is'. Right now I scroll past roughly 1,200 words before I learn it is a git clone plus a cp, and that is the only fact that decides whether I save it on a train."
+    },
+    {
+      "q": "C7",
+      "score": 9,
+      "evidence": "## What one run costs",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "The setup addresses 'Content teams' and 'the things a marketing team ships'. Name the founder or solo writer with no editor in those first two paragraphs. 'A writer runs it' is the sentence that fits me and it does not appear until the cost section near the bottom."
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "Self-preference has no control here. Claude writes the rewrite and Claude grades it.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "So this ships below its own gate with every scorecard attached.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "A writer runs it: two commands, and the scorecard lands next to the draft.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 9,
+      "evidence": "One scoring round is about 410,000 tokens across six subagents and roughly two minutes of wall clock, since the personas run in parallel.",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "The gate was unreachable by arithmetic before a word was written.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Cut or move to the repo the sentence 'The skill now reads each persona's own next step instead of one universal action, and checks before freezing the survey that a perfect draft could earn a 9 from every persona.' That is release notes for a product I have not adopted yet, and it is the one passage that makes an otherwise honest method piece smell like a launch."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This predicts nothing about conversion.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "It shipped a post that failed its own gate and showed me the arithmetic proving the gate was impossible, which is the only reason I believe any of the other numbers. My complaint is purely mechanical: the two commands and the token cost are the facts that decide this for me and both sit past the fold on a phone.",
+  "would_forward_to": "My co-founder, because I can describe the mechanism in one sentence: it grades your draft against fake readers and slips a deliberately sabotaged copy into the same batch, so if the panel cannot tell the sabotage from your draft the run halts instead of flattering you.",
+  "variant": "candidate-repeat"
+}

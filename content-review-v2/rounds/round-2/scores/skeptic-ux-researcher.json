@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "The one line that speaks to my work, \"The decoy and the pre-flight check below are artifact-independent. The rest assumes prose,\" is asserted and wrong on its face: blind isolated scoring, the frozen question order and the evidence obligation are obviously artifact-independent too. Go control by control and mark each one transfers / does not transfer, with the reason. That is the paragraph that decides whether a researcher has any use for this."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Even scoring those three a generous 6 and the other three a perfect 10, the ceiling is 0.48 \u00d7 6 plus 0.52 \u00d7 10, or 8.08, against a floor of 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "\"It went from 5.81 to 8.15 on the same draft\" is doing heavy lifting as proof the survey fix worked, but by the document's own repeatability section the instrument has been re-run exactly once, on one pair. Mark that delta as unreplicated the same way \"All figures are n of 1\" marks the rest, or re-score that item three times and give the spread."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 7,
+      "evidence": "",
+      "fix": "\"What it found in this post\" and \"The bug it found in itself\" are the same category of finding, split by a \"Running it\" install block wedged between them. Move \"Running it\" below both findings sections so the results read as one block."
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "\"All figures are n of 1\" is in my dialect; nothing else is. Name the constructs: call the repeatability pass test-retest reliability, call the golden set criterion validity, and call the unreachable-ceiling bug what it was, a construct validity failure in the instrument. Then I can map your claims onto the literature instead of translating them first."
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "My biggest doubt is not the premise, it is the contradiction between the NN/g citation and the gate. You quote NN/g permitting synthetic users for hypothesis generation and forbidding them for final decisions, then build four hard floors that \"cannot be argued out of a verdict.\" A pass/fail gate is a final decision. Say in one sentence exactly which decision the 9.0 gate is authorised to make, and who is allowed to override it. Related: naming the skeptic's success state as \"the skeptic stops objecting\" makes silencing dissent the target variable; name that action as something observable instead."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Self-preference has no control here. Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. Nielsen Norman Group has it right: synthetic users are useful for desk research and hypothesis generation, not for final decisions.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists. If the real draft does not beat the decoy by 2.5 points the loop halts",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "What it will not tell you: anything about conversion. Simulated readers are not readers. If you do not draft prose for readers who can close the tab, this is not for you.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "The decoy proves the panel can separate a gutted draft from a real one at a 4.42 gap, but the gate lives in the 8.5 to 9.5 band, where nothing has been shown about resolution. Add a near-decoy, a copy degraded by one specific edit rather than stripped, and report the gap; and say where the 2.5 threshold came from, because right now it is a number with no derivation."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "You cost one round. Every worked example in the piece takes several, including \"Four rounds to find that.\" Give the cost of a complete loop to a verdict: median rounds to pass across the runs done so far, times 410k tokens, plus the round-zero surcharge for the decoy and repeat pass."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 4,
+      "evidence": "",
+      "fix": "Mostly disagree, but the shape is there: a git clone and a cp block sit in the middle of the argument, and the whole piece is the tool run on itself. Move the install block and the repo link to the very end alongside the scorecards link, so nothing between the lede and \"What I have not proven\" asks me to install anything."
+    },
+    {
+      "q": "T8",
+      "score": 7,
+      "evidence": "",
+      "fix": "One sentence undoes the rest: \"What it does is catch, in minutes, the failure modes a real review cycle catches in a week\" asserts agreement with human reviewers, which \"What I have not proven\" says has never been tested. That is the sentence a colleague will quote at me. Replace it with the failure modes it actually caught here: a stale TODO read as a results claim, a buried point, an arithmetically unreachable gate."
+    }
+  ],
+  "verbatim_reaction": "This is the first piece in this category I have read where the limit is stated in the first paragraph rather than extracted from the author on page four, and where an uncontrolled confound is volunteered instead of hidden, so I will stop treating the whole category as unserious. It still has the contradiction I would flag in review: it cites NN/g saying synthetic users are for hypothesis generation and not final decisions, and then builds a pass/fail gate that is a final decision, and it claims to catch the failure modes a human review catches while admitting three sections later that human agreement is untested.",
+  "would_forward_to": "The two researchers on my team and, with an explicit caveat, the VP who sent me the synthetic-user deck last quarter, as the honest end of this category: this is what it looks like when someone actually knows what they have not proven. I would not forward it to our content team as a thing to adopt, because the cost of a full loop and the human-agreement question are both still open.",
+  "variant": "candidate"
+}

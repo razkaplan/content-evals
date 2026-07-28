@@ -1,0 +1,128 @@
+{
+  "persona_id": "control-enterprise-hr-director",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 2,
+      "evidence": "",
+      "fix": "Say in the summary box whether internal communication counts as a supported artifact. The list is 'blog posts, landing pages, launch emails, docs' and 'launch emails' is close enough to my all-hands email that I cannot tell if a policy update to 2,000 employees is in scope or out, and whether the six personas can be employee segments instead of buyers."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Even scoring those three a generous 6 and the other three a perfect 10, the ceiling is 0.48 \u00d7 6 plus 0.52 \u00d7 10, or 8.08, against a floor of 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Name one artifact outside marketing that this was actually pointed at, and what it caught there. Right now every example is the author's own blog post about his own tool, so I have no way to tell whether the method transfers to anything I write."
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move 'If you do not draft prose for readers who can close the tab, this is not for you' to the first line of the summary box instead of the fourth, so the wrong reader can stop before spending the other 1,500 words."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "State the prerequisites in plain words at the top: a terminal, Claude Code, and a subscription. Right now the only signal is a 'git clone' block two thirds of the way down, so I read half the piece before learning I could not run it on a work laptop."
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "Put a before-number next to the two minutes. It claims to replace 'the first review round, where three colleagues tell you contradictory things' but never says how long that round took, so I cannot judge whether this removes work or adds a new ritual."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "**Self-preference has no control here.** Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 8,
+      "evidence": "If you do not draft prose for readers who can close the tab, this is not for you.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Break the four pass conditions out of the single run-on sentence into four lines, each with the failure it catches written beside it. As written, two of the four get a named failure ('one reader who hated it, one dimension everybody failed') and the other two get none, so I could only repeat one back."
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Put a currency figure next to '410,000 tokens'. 'This comes out of a subscription rather than a metered API bill' tells me nothing about whether that is five dollars or fifty, and the setup effort is never stated at all."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Move the 'git clone' and 'cp -R' install block out of the middle of the argument and into a linked README or a footer. It is the one passage that reads like a product page, and it interrupts the methodology sections that are doing the real work."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "**What it will not tell you:** anything about conversion. Simulated readers are not readers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "Whoever sent me this did not check what I do, and to the author's credit the piece told me in four lines that it was not written for me, which is more than most forwarded links manage. I respect that it spends more space on what it has not proven than on what it can do, but I write policy updates and all-hands emails, I have no terminal on this laptop, and nothing here changes a sentence I will write this week.",
+  "would_forward_to": "Nobody. The only part that travels outside marketing is the idea of grading a draft against a fixed rubric with floors instead of arguing about it in a review thread, and I would say that to my comms manager in one sentence rather than send her 1,500 words with install commands in the middle.",
+  "variant": "candidate"
+}

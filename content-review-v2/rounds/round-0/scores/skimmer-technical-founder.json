@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "We still ship on the loudest opinion in the review thread.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Round 2 is instructive. The two items the panel complained loudest about both jumped, the bias question by 1.69 and the cost question by 0.69.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move 'What one run costs' and the 'Running it' command block above 'Where this post landed, and the bug it found'. Right now the panel-weight arithmetic (48% of weight, ceiling of 8.1) sits between me and the two install commands, and on a phone that is the section where I stop scrolling."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "So this ships below its own gate with every scorecard attached.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "A writer runs it: two commands, and the scorecard lands next to the draft.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "Simulated readers are not readers.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Show one draft that actually cleared the 9.0 gate. The only run reported here failed, and it failed because the survey ceiling was 8.1 by arithmetic, so nothing in the post demonstrates the loop can pass a good draft, only that it can fail one for a reason that turned out to be a bug."
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Cut the sentence 'The skill now reads each persona's own next step instead of one universal action, and checks before freezing the survey that a perfect draft could earn a 9 from every persona' or push it to the repo README. It is the one place the post stops being a post-mortem and turns into release notes."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "It replaces the first review round, where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "I knew what this was by the second paragraph and I knew what it cost me by the end, which almost nothing I open from LinkedIn manages, and the fact that he published the run where his own tool failed him is why I did not close the tab. Two things bug me: the link labelled a systematic review of 182 papers goes to a Reddit thread, and every number here comes from a loop that has apparently never once passed anything, so I am saving a mechanism I like on the strength of one failed run.",
+  "would_forward_to": "My co-founder, because the mechanism survives one sentence: it grades your draft with six blind fake readers and plants a deliberately worsened copy in the panel, and if the panel cannot rank the real one higher the whole run halts. That decoy trick is worth stealing for our CI eval harness even if we never touch the content side.",
+  "variant": "candidate"
+}

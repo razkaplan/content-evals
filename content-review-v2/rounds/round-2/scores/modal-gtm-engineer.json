@@ -1,0 +1,128 @@
+{
+  "persona_id": "modal-gtm-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "In 'The bug it found in itself', 0.48 shows up already computed. Write it as '0.10 + 0.20 + 0.18 = 0.48 of the panel' in that sentence so I am not summing three weights from the previous paragraph mid-argument. That was the one place I had to go back."
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "We still ship on the loudest opinion in the review thread.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 10,
+      "evidence": "Even scoring those three a generous 6 and the other three a perfect 10, the ceiling is 0.48 \u00d7 6 plus 0.52 \u00d7 10, or 8.08, against a floor of 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 9,
+      "evidence": "An eval that always passes is a compliance ritual with a number attached.",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "My biggest doubt was never the grader, it was the personas. 'It researches your audience, builds six reader personas plus a control' is the whole method. Add a paragraph saying which sources the research step actually reads (site analytics, sales calls, subreddits, the author's own subscriber list) and how a weight like the ML engineer's 0.20 was derived rather than guessed. Right now the entire measurement rests on an unvalidated step the post does not open."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "Self-preference has no control here. Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "A pre-flight check now confirms a perfect draft could earn a 9 from every persona, catching this at round zero.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. ... It does not replace talking to customers.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 10,
+      "evidence": "No agent ever sees two drafts, so there is no A/B order to prefer, and the question order is frozen with the survey so it cannot shift between rounds.",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "One round is priced, a real session is not. The post itself says 'Four rounds to find that', so a working session is roughly 1.7M tokens and closer to fifteen minutes, and round zero is only described as costing 'more' with no number. State the token and wall-clock total for a full run to a passing gate, and say which Claude plan tier absorbs that without hitting usage limits."
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "The first run stalled at 8.02 and never cleared the bar.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly disagree, but the packaging leans that way in two places: the blockquote header reads like a product spec sheet, and the git clone block sits between the mechanism sections and the results. Move the install block and both repo links into a single footer line so the argument runs uninterrupted."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "What it does is catch, in minutes, the failure modes a real review cycle catches in a week. It replaces the first review round, where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare GTM post where the mechanism survives being separated from the tool: the decoy control and the reachability pre-flight are both things I can rebuild on Saturday without cloning anything, and the ceiling arithmetic showing a gate that was unreachable before a word was written is the best failure writeup I have read this year. What stops it short is that the whole apparatus sits on top of persona construction, which gets one clause, so I am being shown a very carefully calibrated grader pointed at readers whose provenance I have to take on faith.",
+  "would_forward_to": "My AI engineering Slack, where I post mechanisms I intend to rebuild. It clears my bar because it has a loop plus numbers from actually running it, including a round that made the draft worse. I will frame it as 'steal the decoy control and the reachability pre-flight', not as a tool to install, and I will flag that the persona-generation step is undocumented so nobody in that channel reads the panel scores as measurement.",
+  "variant": "candidate"
+}

@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "\"The decoy and the reachability check are artifact-independent\" uses \"reachability check\" three sections before the concept is introduced (it only gets explained as the \"pre-flight check\" under \"The bug it found in itself\"). Either define it in one clause where it first appears or cut the term from that sentence and say \"the decoy and the pre-flight ceiling check\" only after the bug section."
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "The piece explicitly rules me out as a user (\"Do not point it at a research readout or an interview guide\") and then never says what, if anything, a research function does with it. Add one line stating whether the persona-construction step can be seeded from real interview transcripts or research artifacts rather than desk research, because that is the only version of this a research team would touch, and if the answer is no, say so."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Even scoring those three a generous 6 and the other three a perfect 10, the ceiling is 0.48 \u00d7 6 plus 0.52 \u00d7 10, or 8.08, against a floor of 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 6,
+      "evidence": "",
+      "fix": "\"Two identical runs of the same draft, scored independently, came out 0.05 apart. That is the noise floor\" is n of 2 on an aggregate mean, and an aggregate can hold still while individual items swing hard in opposite directions. Report the per-question spread across those two runs (max absolute item delta, not just the weighted-mean delta) before calling anything a noise floor."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "It was unreachable before a word was written.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "\"the UX researcher is defending a budget against this category\" attributes a motive instead of naming a position, and it is the wrong motive: I have no budget authority. Replace it with the actual objection, that the personas' construct validity against real readers is unestablished, which is also what the golden-set section later concedes."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "My biggest doubt reading this was construct validity, and \"It researches your audience, builds six reader personas plus a control\" is the one load-bearing step in the whole pipeline that gets no mechanism at all. Say what sources the research step pulls from and what stops a persona from being a stereotype the model already held, at the same level of detail you gave the decoy."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Self-preference has no control here. Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "**What it will not tell you:** anything about conversion. Simulated readers are not readers.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Four biases are named (\"position bias, leniency bias, verbosity bias, and self-preference bias\") and only three get a control: decoy for leniency, word ceiling for verbosity, an open admission for self-preference. Position bias is dropped and never returns. Say whether the decoy and the real draft are scored in randomized order, or cut position bias from the list."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "The 410,000 tokens and two minutes are for one scoring round, but the piece elsewhere says \"Four rounds to find that,\" so the number I actually need is never given. State the total tokens and wall clock for a complete run to a pass or a halt, including round zero's decoy and repeat pass and the rewrites in between."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "Mostly not a tool announcement, but the git clone block sits in the middle and interrupts the methodology arc right before the two strongest failure sections. Move \"Running it\" to the end, after \"What I have not proven,\" so the install instructions are the exit and not the pivot."
+    },
+    {
+      "q": "T8",
+      "score": 7,
+      "evidence": "",
+      "fix": "\"What it does is catch, in minutes, the failure modes a real review cycle catches in a week\" is an equivalence claim with no comparison behind it: no real review cycle was run against the same draft. Cut it or replace it with the three failures it actually caught in this post (the TODO note, the wrong objection, the regression on rewrite), which are documented and do not require the comparison."
+    }
+  ],
+  "verbatim_reaction": "This is the first piece in this category where the author says the limit out loud in the opening box instead of burying it under ten paragraphs of enthusiasm, and then goes further and names a bias his own design cannot control. It still never explains how the personas are built, which is the whole construct-validity question, and it quotes scores to two decimals off a two-run reliability check, so I would keep it as the honest example rather than as evidence that any of the numbers mean anything.",
+  "would_forward_to": "The two researchers on my team, and I would hold it for the VP who sent me the synthetic-user vendor deck. Not to forward as an endorsement, but because it is the cleanest example I have of what an honest version of this argument looks like, and it makes the vendor decks look evasive by comparison. I would not send it to the wider network without a note that the persona-construction step is undocumented and none of the reported scores have human agreement behind them.",
+  "variant": "candidate"
+}

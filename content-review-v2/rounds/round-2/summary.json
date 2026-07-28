@@ -1,0 +1,47 @@
+{
+  "round": 2,
+  "variant": "candidate",
+  "weighted_mean": 8.006,
+  "persona_mean": {
+    "buyer-head-of-content": 7.85,
+    "control-enterprise-hr-director": 7.3,
+    "expert-ml-engineer": 8.1,
+    "modal-gtm-engineer": 8.45,
+    "novice-content-marketer": 7.65,
+    "skeptic-ux-researcher": 7.75,
+    "skimmer-technical-founder": 8.05
+  },
+  "question_mean": {
+    "C1": 7.47,
+    "C2": 7.52,
+    "C3": 9.05,
+    "C4": 7.42,
+    "C5": 8.57,
+    "C6": 7.33,
+    "C7": 7.82,
+    "C8": 7.55,
+    "C9": 7.17,
+    "C10": 9.65,
+    "C11": 8.0,
+    "C12": 8.13,
+    "T1": 9.0,
+    "T2": 7.85,
+    "T3": 8.38,
+    "T4": 8.02,
+    "T5": 7.2,
+    "T6": 7.93,
+    "T7": 7.67,
+    "T8": 8.39
+  },
+  "decoy_gap": null,
+  "repeat_gap": null,
+  "regressed": true,
+  "best_round": 0,
+  "control_gap": 2.825,
+  "blockers": [],
+  "warnings": [
+    "REGRESSION: round 2 (8.01) scores below round 0 (8.19). Roll back to round 0's draft and apply a different set of fixes. Do not build the next rewrite on this one."
+  ],
+  "plateau": true,
+  "passed": false
+}

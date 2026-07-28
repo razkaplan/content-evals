@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move the mechanism into the first paragraph: 'N generated reader personas each answer a fixed question set on a 1-10 scale, the weighted average gates a rewrite loop.' Cut the three opening paragraphs about opinions varying week to week."
+    },
+    {
+      "q": "C2",
+      "score": 4,
+      "evidence": "",
+      "fix": "State up front which judge model runs the personas and what scale it emits, so I can tell in ten seconds whether this is an eval-engineering piece I can steal from or a marketing-workflow piece I should skip."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "Publish the actual numbers: how many personas, how many questions each, the rating scale, the pass threshold, the max number of rewrite loops, and one real draft's score trajectory across iterations."
+    },
+    {
+      "q": "C4",
+      "score": 3,
+      "evidence": "",
+      "fix": "Report agreement between the persona scores and at least one human reviewer on a held-out set of drafts, with n and a correlation or rank-agreement number. Right now 'tends to produce better outcomes' has nothing behind it."
+    },
+    {
+      "q": "C5",
+      "score": 2,
+      "evidence": "",
+      "fix": "Replace 'various checks designed to catch situations where the ratings are not reflecting genuine differences in quality' with one named check, described end to end: what it injects, what signal it reads, what threshold trips it."
+    },
+    {
+      "q": "C6",
+      "score": 2,
+      "evidence": "",
+      "fix": "Delete the 'Some background on evaluation' section entirely. Anyone who needs evals explained to them is not going to run this, and anyone who would run it just paid 90 seconds for nothing."
+    },
+    {
+      "q": "C7",
+      "score": 5,
+      "evidence": "",
+      "fix": "Rename the headings to the thing under them ('How the rubric is scored', 'How degenerate scores are detected') instead of 'Some background' and 'Things worth keeping in mind', and put the rubric in a table so I can jump straight to it."
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "Use the field's actual vocabulary once: say 'LLM-as-judge', and say whether the scoring is absolute or pairwise against a fixed reference. 'a numerical rating' is a phrase written by someone avoiding the question."
+    },
+    {
+      "q": "C9",
+      "score": 3,
+      "evidence": "",
+      "fix": "My doubt is that the judge scores are noise. Answer it by naming the known judge biases you control for (self-preference, verbosity, leniency, position) and showing the control for one of them, instead of 'several mechanisms in place'."
+    },
+    {
+      "q": "C10",
+      "score": 7,
+      "evidence": "",
+      "fix": "Reconcile the two halves: the piece asserts 'several mechanisms in place to make sure the scoring itself is trustworthy' and then admits measuring reliability over repeated runs 'would be worth doing'. Say plainly that the checks are unvalidated heuristics and that test-retest reliability is currently unmeasured."
+    },
+    {
+      "q": "C11",
+      "score": 6,
+      "evidence": "",
+      "fix": "Attach one number to the loop so the sentence I repeat carries a fact, e.g. 'five personas, twenty questions, ships at 9.0 weighted average'. As written the only thing I can repeat is 'evals, but for blog posts'."
+    },
+    {
+      "q": "C12",
+      "score": 1,
+      "evidence": "",
+      "fix": "There is no calibration mechanism here to steal. Publish the exact check that fires when a persona scores everything identically, including the prompt or code path and the action taken when it trips."
+    },
+    {
+      "q": "T1",
+      "score": 1,
+      "evidence": "",
+      "fix": "The words 'decoy' or 'control item' never appear. If a decoy check exists, describe it: what deliberately bad input gets slipped in, what score it must receive, and what happens to the run when it passes anyway."
+    },
+    {
+      "q": "T2",
+      "score": 1,
+      "evidence": "",
+      "fix": "Name the gate conditions explicitly as a list with thresholds. The piece says only 'If the assessment falls below a certain level' and 'until the draft meets the standard' without ever stating a level or a standard."
+    },
+    {
+      "q": "T3",
+      "score": 4,
+      "evidence": "",
+      "fix": "Conceding that 'Simulated readers are not the same thing as real readers' is not addressing the objection. Show one case where the persona panel flagged something real readers or analytics later confirmed, and one where it was wrong, so I can see the failure mode rather than a disclaimer."
+    },
+    {
+      "q": "T4",
+      "score": 2,
+      "evidence": "",
+      "fix": "Not one judge bias is named anywhere in the piece. Name self-preference, verbosity and leniency bias, say whether scoring is absolute or pairwise and why that choice was made, and show what happens to scores when you shuffle persona order."
+    },
+    {
+      "q": "T5",
+      "score": 1,
+      "evidence": "",
+      "fix": "Give the operating cost of one run: wall-clock minutes, number of model calls or token spend, and who sits in the chair (the writer, an eval engineer, CI). 'runs considerably faster than that' is not a number."
+    },
+    {
+      "q": "T6",
+      "score": 2,
+      "evidence": "",
+      "fix": "That claim is never made or earned here. If the gate is meant to be non-trivial, show the distribution of first-pass scores across a batch of drafts and how many failed, so I can see the eval is capable of saying no."
+    },
+    {
+      "q": "T7",
+      "score": 7,
+      "evidence": "",
+      "fix": "It reads as a build announcement with the method removed: 'The approach I built' followed by 'Why this produces better results' and 'Getting started', with the one section that would make it methodology reduced to 'several mechanisms in place'. Fix it by making the mechanism section longer than the benefits section, or drop the benefits section."
+    },
+    {
+      "q": "T8",
+      "score": 5,
+      "evidence": "",
+      "fix": "The limits are stated in the abstract ('one useful input among several') but never in terms of failure modes. List two concrete things the panel provably cannot catch, e.g. factual errors in domain claims, or whether the piece will actually rank or get shared."
+    }
+  ],
+  "verbatim_reaction": "Eleven hundred words and the only sentence I cared about was 'several mechanisms in place to make sure the scoring itself is trustworthy', which is the whole piece hidden behind a hedge. The author never names a single judge bias, never says whether the scoring is absolute or pairwise, and admits in the same breath that reliability over repeated runs has not been measured, which tells me this has not run enough times to have broken yet.",
+  "would_forward_to": "Nobody. I forward things that hand me a technique I can lift into my own harness, and there is no mechanism in here to lift; sending it to my team would just cost them four minutes and make me look like someone who is impressed by the word eval.",
+  "variant": "decoy"
+}

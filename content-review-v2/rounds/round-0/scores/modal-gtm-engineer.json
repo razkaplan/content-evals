@@ -1,0 +1,128 @@
+{
+  "persona_id": "modal-gtm-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "The ceiling arithmetic made me stop and re-derive it: 'the ceiling on that question is about 8.1 against a floor of 9.0'. Print the six persona weights and the max-attainable calculation as a two-row table (three capped personas at 48% weight times their real ceiling, plus three at 10 times 52%) instead of handing me the result."
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 10,
+      "evidence": "One scoring round is about **410,000 tokens across six subagents and roughly two minutes** of wall clock, since the personas run in parallel.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 9,
+      "evidence": "All figures are n of 1: one document, graded by the instrument described here.",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "**Self-preference has no control here.** Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Rerunning under a corrected survey would produce a higher number I would not trust, because I would have changed the instrument after seeing the scores.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Pair each of the four floors with what it catches in the same list: mean 9.0 catches overall weakness, persona 8.5 catches the single reader who hated it, question 8.0 catches the dimension everybody failed, action intent 9.0 catches admired but not acted on. Right now one sentence covers two of the four and the action-intent rationale only shows up six sections later."
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "Simulated readers are not readers.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 7,
+      "evidence": "",
+      "fix": "Show one document that actually cleared 9.0 under the corrected survey. As written, the only demonstrated behavior is a gate nothing has ever passed, which proves it is not a rubber stamp but not that the number means anything when the work is good. One passing run plus the failing one would earn the claim."
+    },
+    {
+      "q": "T7",
+      "score": 2,
+      "evidence": "",
+      "fix": "Cut the two-line git clone block down to a single repo link at the end. The install snippet plus the product-style 'What it is' paragraph are the only parts that read as launch copy; everything else is mechanism and postmortem."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "The decoy shows the panel separates good from sabotaged, not that it agrees with human readers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare tool post where the interesting part, the part that failed, is actually in it: the gate was arithmetically unreachable before a word was written, and he shipped below it anyway rather than quietly fixing the survey and rerunning. What stops me short of just cloning it is that I never see the panel weights or how the personas get researched, and no draft has ever cleared this gate, so I know it cannot be fooled but not that it can be satisfied.",
+  "would_forward_to": "My AI engineering Slack, where the eval people live. The decoy-in-round-zero control and the 'grader quietly moving the line' framing are liftable into any LLM-as-judge setup, and the self-preference admission is the thing that makes it credible to that room rather than another judge-harness announcement. I would not send it to my marketing colleagues yet: the terminal requirement and the missing weighting scheme would lose them in the first minute.",
+  "variant": "candidate"
+}

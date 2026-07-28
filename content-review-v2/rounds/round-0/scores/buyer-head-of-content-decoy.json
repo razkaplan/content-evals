@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "Put the operational claim in the first paragraph instead of paragraph nine: 'a panel of generated reader personas scores your draft in X minutes before it reaches human reviewers.' I got the idea on one read but only after wading through four paragraphs of preamble about how quality is subjective."
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Reframe the problem statement from 'is this draft any good' to 'how many review rounds does this draft need.' My bottleneck is rounds and days-in-review, not uncertainty about quality. Say explicitly whether this replaces a review round or sits before it."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "There is not one number in this piece. Give me: how many personas per panel, how many questions each answers, the passing threshold on the scale, minutes per run, and one before/after score on a real draft with the sentence that changed."
+    },
+    {
+      "q": "C4",
+      "score": 4,
+      "evidence": "",
+      "fix": "'This approach runs considerably faster' is asserted with nothing behind it. Replace with a measured comparison: N drafts, average human review cycle of X days versus Y minutes per run, and say who measured it."
+    },
+    {
+      "q": "C5",
+      "score": 5,
+      "evidence": "",
+      "fix": "The only idea here is 'apply AI evals to content,' which I can get from the title. Teach me one non-obvious thing, for example which persona archetype most often catches the failure a human editor misses, with the example."
+    },
+    {
+      "q": "C6",
+      "score": 3,
+      "evidence": "",
+      "fix": "Cut this to roughly a third. Delete the entire 'Some background on evaluation' section and the paragraph about the psychological benefit of a number; neither tells me anything I can act on. I gave this 90 seconds and got one sentence of payload."
+    },
+    {
+      "q": "C7",
+      "score": 6,
+      "evidence": "",
+      "fix": "The headings are generic ('The approach I built', 'Why this produces better results') so skimming gives me nothing. Make them answer my questions: 'What one run costs you', 'Who operates it', 'What it will not catch.'"
+    },
+    {
+      "q": "C8",
+      "score": 4,
+      "evidence": "",
+      "fix": "Nothing here is written in my vocabulary. Use cycle time, rounds of rework, and throughput at least once each, and state the effect in those terms: 'cuts a typical three-round review to one.'"
+    },
+    {
+      "q": "C9",
+      "score": 3,
+      "evidence": "",
+      "fix": "My biggest doubt while reading was 'does this add a step or remove one, and which of my eight people runs it.' Neither is addressed anywhere. Add a paragraph naming the operator role (writer? editor? someone technical?) and stating whether a review round goes away."
+    },
+    {
+      "q": "C10",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 7,
+      "evidence": "",
+      "fix": "Give me one repeatable sentence I can say in a staff meeting. Right now the most memorable line is 'quality can be measured rather than debated around a table,' which is a slogan, not something I can defend when my CMO pushes back. Coin a name for the thing and attach a number to it."
+    },
+    {
+      "q": "C12",
+      "score": 3,
+      "evidence": "",
+      "fix": "I will not approve a pilot on this. 'Can be set up fairly quickly by anyone who is comfortable with the basic tooling' tells me my writers cannot run it, and I have no idea what one run costs in minutes. Add a concrete pilot recipe: one writer, one already-approved draft, this command or interface, this many minutes, here is what a passing result looks like."
+    },
+    {
+      "q": "T1",
+      "score": 2,
+      "evidence": "",
+      "fix": "A decoy check is never named or described. The closest the piece gets is 'various checks designed to catch situations where the ratings are not reflecting genuine differences in quality,' which I could not repeat to a colleague. Name the check, say what it plants in the panel, and say what happens when it fails."
+    },
+    {
+      "q": "T2",
+      "score": 2,
+      "evidence": "",
+      "fix": "'If the assessment falls below a certain level' is the only gate description in the piece. State the actual gate conditions and thresholds: the average score required, any per-persona floor, any per-question floor, and what each one is there to catch."
+    },
+    {
+      "q": "T3",
+      "score": 6,
+      "evidence": "",
+      "fix": "It concedes 'Simulated readers are not the same thing as real readers' and moves on, which is acknowledgement rather than an argument. Say what synthetic readers demonstrably do catch (structural confusion, missing objection handling) versus what only a real interview surfaces (whether they would actually buy), so I can repeat the line to my CMO when she asks if we can skip customer interviews."
+    },
+    {
+      "q": "T4",
+      "score": 2,
+      "evidence": "",
+      "fix": "Judge bias is never named. Name the specific failure modes you guard against (score compression, leniency, verbosity preference, position effects) and the mechanism for each, for example forced anchor definitions and a cap on how many top scores a persona may award."
+    },
+    {
+      "q": "T5",
+      "score": 2,
+      "evidence": "",
+      "fix": "Total failure on my main question. State minutes and API cost for one run at the default panel size, and name the role that operates it. 'Anyone who is comfortable with the basic tooling' is the exact phrase that ends the conversation for a team of writers."
+    },
+    {
+      "q": "T6",
+      "score": 2,
+      "evidence": "",
+      "fix": "The piece never shows the eval can fail. Include a run where the draft did not clear the gate, with the score and the specific complaint that held it back, so I can see the standard has teeth."
+    },
+    {
+      "q": "T7",
+      "score": 6,
+      "evidence": "",
+      "fix": "The methodology sections describe no actual mechanism, then the piece closes with 'available as an open source project' and an invitation to try it, which reads as a soft pitch carrying the weight the method should carry. Replace the abstract description of 'a structured set of criteria' with the real criteria list and thresholds so the methodology stands on its own."
+    },
+    {
+      "q": "T8",
+      "score": 7,
+      "evidence": "",
+      "fix": "The limits paragraph is good on what this is not, but never says what it reliably is. Add a short 'catches / does not catch' list, for example catches: an unaddressed objection, a buried main point; does not catch: whether the claim is factually true, whether this audience would pay. Without the left column I cannot describe the tool to my team without overselling it."
+    }
+  ],
+  "verbatim_reaction": "This is a thoughtful essay about a problem I already know I have, and after 90 seconds I still cannot tell you how long one run takes or which of my eight people would run it. The honesty section is the only part I would keep, and 'anyone who is comfortable with the basic tooling' is the phrase that tells me this is not ready for my writers.",
+  "would_forward_to": "Nobody. If I send this to my CMO she will ask what it costs us per piece and whether it replaces a review round, and there is nothing in here I could point at to answer her; forwarding it would just create a meeting I would then have to prepare for.",
+  "variant": "decoy"
+}

@@ -1,0 +1,47 @@
+{
+  "round": 0,
+  "variant": "candidate",
+  "weighted_mean": 8.189,
+  "persona_mean": {
+    "buyer-head-of-content": 8.0,
+    "control-enterprise-hr-director": 6.9,
+    "expert-ml-engineer": 8.3,
+    "modal-gtm-engineer": 8.4,
+    "novice-content-marketer": 7.75,
+    "skeptic-ux-researcher": 8.15,
+    "skimmer-technical-founder": 8.35
+  },
+  "question_mean": {
+    "C1": 7.47,
+    "C2": 7.86,
+    "C3": 8.95,
+    "C4": 7.64,
+    "C5": 8.47,
+    "C6": 7.43,
+    "C7": 8.0,
+    "C8": 7.75,
+    "C9": 8.53,
+    "C10": 9.85,
+    "C11": 8.0,
+    "C12": 8.15,
+    "T1": 9.0,
+    "T2": 7.45,
+    "T3": 8.55,
+    "T4": 7.9,
+    "T5": 7.57,
+    "T6": 8.01,
+    "T7": 8.2,
+    "T8": 9.0
+  },
+  "decoy_gap": 4.4175,
+  "repeat_gap": 0.0515,
+  "regressed": false,
+  "best_round": 0,
+  "control_gap": 6.005,
+  "blockers": [],
+  "warnings": [
+    "skimmer-technical-founder: stdev 0.73 below 0.8; flat scores across 20 dimensions is not a judgment"
+  ],
+  "plateau": false,
+  "passed": false
+}

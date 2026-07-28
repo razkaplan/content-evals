@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "Define 'weighted mean' and 'persona weight' in one plain sentence before the round table. I hit 'Those three hold 48% of the panel weight' and had to scroll back twice to work out that personas carry different amounts of vote, which is never stated anywhere before that line."
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "It replaces the first review round, where three colleagues tell you contradictory things.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "Cut 'Where this post landed, and the bug it found' down to two sentences, or move it after 'Running it'. The panel-weight arithmetic about the ceiling being 8.1 is the author debugging his own survey, and it cost me a third of my reading time before I knew whether the thing works on a landing page."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "Replace the raw JSON block with the same complaint written as a sentence, for example: one persona scored credibility 4 and said 'report how many runs that claim came from'. A JSON blob on my phone screen tells me this was written for engineers, and 'six subagents' is never explained in words I could repeat to my manager."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "Answer what I actually say in the review thread. Show one sentence of how a writer used a scorecard to settle a disagreement, for example 'four of six personas flagged the same missing number, so we added it and dropped the founder's quote request'. Right now the scorecards only ever settle arguments the author was having with himself."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "**Self-preference has no control here.** Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 6,
+      "evidence": "",
+      "fix": "Show the command that actually runs it on my draft. It says 'A writer runs it: two commands', then the code block only clones the repo and copies a folder, and the other two commands are a linter and a scorer. It also never says I need Claude Code installed first, which I do not have, so I cannot start this on my own draft this week from what is on the page."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Give each of the four conditions its own clause saying what it catches. The sentence 'Each floor catches something an average hides: one persona who hated it, one dimension everybody failed' covers two of the four and leaves me unable to say what the 9.0 mean or the 9.0 action-intent floor are for."
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Translate 410,000 tokens into something I can budget. Say what one round costs against a normal Claude subscription limit, for example 'about a third of a five hour usage window on Pro', because I have no idea whether running this twice locks me out for the afternoon."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "It mostly does not read as an announcement, but the only draft it is ever shown grading is this post about itself, which leaves a faint pitch smell. Add one scorecard line from an unrelated marketing draft, a landing page or a launch email, so the method is visible working on something other than the tool's own story."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "What it does is catch, in minutes, the failure modes a real review cycle catches in a week. It replaces the first review round, where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "The opening is the first time anyone has described my actual week back to me, and the fact that the author's own post failed his own bar is the reason I believe the rest of it. But by the halfway mark I was reading a man debug his survey design instead of learning how to point this at the post I have due Thursday, and the install block does not include the command that actually runs the thing.",
+  "would_forward_to": "My manager, but only after I have run it once on a draft myself. She approves work rather than runs tools, so if I send her a piece whose setup step is a git clone she will file it as an AI thing and nothing happens. If I can show her one scorecard on a real post of ours, the four pass conditions become something I can hold up in a review thread, which is the whole reason I read to the end.",
+  "variant": "candidate"
+}

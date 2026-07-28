@@ -1,0 +1,128 @@
+{
+  "persona_id": "expert-ml-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 7,
+      "evidence": "",
+      "fix": "Show the decoy control applied once outside the content domain. One paragraph: 'on an extraction task, the decoy is a document where three fields are swapped; if the judge does not separate it by X, the judge is measuring formatting.' Right now I have to port the whole mechanism out of marketing prose myself."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four. Here the gap was 3.77.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Publish the six persona weights. The punchline claim, 'the ceiling on that question is about 8.1 against a floor of 9.0', cannot be recomputed from the post: I get 48% of weight held by three personas and nothing else. Give the weight vector and the per-persona action-intent ceiling that produce 8.1."
+    },
+    {
+      "q": "C5",
+      "score": 9,
+      "evidence": "The skill now reads each persona's own next step instead of one universal action, and checks before freezing the survey that a perfect draft could earn a 9 from every persona.",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 9,
+      "evidence": "These failures have names: position bias, leniency bias, verbosity bias, and self-preference bias, the tendency to rate your own output higher.",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "I chose absolute because a per-question floor is what catches \"admired but not acted on\", and pairwise gives one number with no dimensions in it. I may have chosen wrong.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "**Self-preference has no control here.** Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "**The gate was unreachable by arithmetic before a word was written.** Four rounds and roughly 2 million tokens to find that.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 6,
+      "evidence": "",
+      "fix": "Specify how the decoy is generated and where 2.5 came from. 'A deliberately degraded copy with the specifics stripped and the point buried' is not a procedure I can reimplement: say which degradations, applied by a model or by hand, deterministic or sampled per run, and whether 2.5 is a measured spread over N pairs or a guess. That is the one thing in the post I want to lift into my own harness and it is the one thing I cannot lift from the post."
+    },
+    {
+      "q": "T1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 7,
+      "evidence": "",
+      "fix": "Cite the systematic review itself, not a Reddit thread about it. 'A systematic review of 182 papers' linking to r/userexperience is the same defect as the TODO note the post confesses to: an asserted result with no reachable source. Give title, authors, venue, and link the NN/g article that 'has it right' as well."
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "Say whether the real draft and the decoy are presented in randomized order in round zero. Position bias is named in the bias list and is the only one of the four with no control paragraph, and round zero is the single round where the panel sees two documents. Also state plainly that verbosity is currently uncontrolled in practice, since the post already reports the word ceiling failing at round 2."
+    },
+    {
+      "q": "T5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "The residual announcement smell is that 'What it is' opens with packaging, 'A Claude Code skill, so it needs a terminal', before any mechanism. Move the runtime and terminal requirement down into 'Running it' and open that section with the panel-and-gate mechanism instead."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "What it does is catch, in minutes, the failure modes a real review cycle catches in a week. It replaces the first review round, where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the rare post where the author knows the judge biases by name, names the absolute-versus-pairwise tradeoff instead of pretending it does not exist, and then admits the one bias he has no control for, which buys him more credibility than any of his numbers do. What stops me short is that the decoy check, the only thing here I actually want to steal, is described as a result and not as a procedure: I get the 3.77 gap and the 2.5 threshold but not how the degraded copy is built or where 2.5 came from, so I have to go read the repo to do the thing the post made me want to do.",
+  "would_forward_to": "The colleague who caught my length-measuring judge with a perturbation test, and anyone on the team about to stand up a new judge harness. Not for the content-marketing use case, which is irrelevant to us, but for the negative-control idea and the reachability precheck: 'could a perfect answer even score full marks under this rubric' is a bug class I have shipped and never had a name for.",
+  "variant": "candidate-repeat"
+}

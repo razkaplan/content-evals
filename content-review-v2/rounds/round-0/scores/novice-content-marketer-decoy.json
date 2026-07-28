@@ -1,0 +1,128 @@
+{
+  "persona_id": "novice-content-marketer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "Move the how-it-works sentence ('you provide a draft along with some information about who you are writing for') into the first paragraph and delete the 'I have been thinking about this problem for a while' paragraph, so I know what the thing is before paragraph nine."
+    },
+    {
+      "q": "C2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 3,
+      "evidence": "",
+      "fix": "Show one real run: paste the actual output for one 700-word post, with the persona's name, the number it gave, and one sentence of its complaint word for word."
+    },
+    {
+      "q": "C4",
+      "score": 4,
+      "evidence": "",
+      "fix": "Back 'runs considerably faster' with a real pair of numbers: our review cycle took nine days, one run of this took X minutes on this post."
+    },
+    {
+      "q": "C5",
+      "score": 6,
+      "evidence": "",
+      "fix": "List the actual questions the personas are asked. Right now I learned that criteria exist, not a single criterion I could copy into my own review doc tomorrow."
+    },
+    {
+      "q": "C6",
+      "score": 4,
+      "evidence": "",
+      "fix": "Delete the entire 'Some background on evaluation' section. Three paragraphs to tell me opinions differ between reviewers, which I already knew before I opened this, and I was reading on my phone."
+    },
+    {
+      "q": "C7",
+      "score": 5,
+      "evidence": "",
+      "fix": "Rewrite 'The approach I built' as a numbered four-step list (1. give it your draft and audience, 2. it builds personas, 3. each scores it, 4. revise and rerun). Right now every section is unbroken paragraphs and skimming gets me nothing."
+    },
+    {
+      "q": "C8",
+      "score": 7,
+      "evidence": "",
+      "fix": "Replace 'very few organizations have a reliable way of knowing whether a particular draft is any good' with the actual scene: one writer, three reviewers, three conflicting notes, nobody able to say if the post got better. It talks about organizations, never to me."
+    },
+    {
+      "q": "C9",
+      "score": 5,
+      "evidence": "",
+      "fix": "My doubt was 'does the fake feedback actually match what a real person would say'. Answer it with one example where a persona's complaint later showed up from a real reader or a real reviewer, instead of only conceding that simulated readers are not real readers."
+    },
+    {
+      "q": "C10",
+      "score": 9,
+      "evidence": "Measuring how reliable the instrument is over repeated runs is something that would be worth doing. Comparing the results against human judgment on the same material would also be informative.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 7,
+      "evidence": "",
+      "fix": "Give the thing a name and one number I can repeat in standup, like 'it scores the draft against eight reader personas and will not pass it under 9 out of 10'. Right now I have a concept and nothing quotable."
+    },
+    {
+      "q": "C12",
+      "score": 3,
+      "evidence": "",
+      "fix": "Put the repo link and the literal commands to run it on one draft, plus how many minutes it takes end to end. 'Available as an open source project and can be set up fairly quickly by anyone who is comfortable with the basic tooling' is a link I do not have and a hint that I am not the one meant to run it."
+    },
+    {
+      "q": "T1",
+      "score": 2,
+      "evidence": "",
+      "fix": "Name the decoy check and say in one sentence what it does, for example: it slips a deliberately weak draft past the same panel and the run is thrown out if that draft scores well. The piece only says 'various checks' and I could not describe one."
+    },
+    {
+      "q": "T2",
+      "score": 2,
+      "evidence": "",
+      "fix": "Replace 'If the assessment falls below a certain level' with the actual gate numbers: the average it must clear, the minimum any single persona may give, and the minimum any single question may score, and one line on what each of those three catches."
+    },
+    {
+      "q": "T3",
+      "score": 6,
+      "evidence": "",
+      "fix": "Split the disclaimer into two lists: what a simulated reader can genuinely tell you (I bounced at this word, I could not find the point) versus what it cannot (whether anyone would share this, whether they would buy). Saying it is 'one useful input among several' concedes the point without engaging it."
+    },
+    {
+      "q": "T4",
+      "score": 2,
+      "evidence": "",
+      "fix": "Name the specific ways an AI grader cheats (it flatters itself, it rewards longer answers, it scores everything a 7) and the specific control for each. 'Several mechanisms in place to make sure the scoring itself is trustworthy' is the sentence I would get caught on if my manager asked a follow-up."
+    },
+    {
+      "q": "T5",
+      "score": 1,
+      "evidence": "",
+      "fix": "State minutes and money per run and who pushes the button: 'one run takes about N minutes and costs about $X in API calls, and the writer runs it themselves, no engineer needed.' None of the three appear anywhere."
+    },
+    {
+      "q": "T6",
+      "score": 2,
+      "evidence": "",
+      "fix": "Show a draft that actually failed, with the score it got and the complaint that failed it. Nothing in the piece demonstrates the scoring can come back negative, so I have no reason to believe it ever does."
+    },
+    {
+      "q": "T7",
+      "score": 7,
+      "evidence": "",
+      "fix": "It closes with 'this is probably worth a look' and an invitation to try it, but never publishes the method, so it functions as an announcement. Publish the persona list and the question set inline so the piece stands on its own even for someone who never installs it."
+    },
+    {
+      "q": "T8",
+      "score": 6,
+      "evidence": "",
+      "fix": "Name two things it reliably catches and two it is blind to, in plain words. The limits section is honest in tone but so general that I could still walk into a meeting and oversell it by accident."
+    }
+  ],
+  "verbatim_reaction": "The honest part near the end genuinely surprised me, because it admits it has not been checked against real human judgment yet, and almost nothing I read about AI writing tools admits that. But I got to the end and still could not tell you what one run costs, how long it takes, what score counts as passing, or how to start, so I have a nice idea and nothing to do with it on Tuesday.",
+  "would_forward_to": "Nobody yet. I would want to send it to my manager as cover for the next round of conflicting notes, but there is no link, no run time, and no example output, so the first thing she would ask is 'what does it actually say about our posts' and I would have no answer. Send me the version with one real scored draft in it and I will forward that one.",
+  "variant": "decoy"
+}

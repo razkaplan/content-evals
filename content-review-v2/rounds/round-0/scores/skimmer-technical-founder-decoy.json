@@ -1,0 +1,128 @@
+{
+  "persona_id": "skimmer-technical-founder",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 5,
+      "evidence": "",
+      "fix": "The mechanism does not appear until line 33, under a heading called 'The approach I built', after two full sections of throat-clearing. Move the one-sentence version to the first line: 'You point this at a draft, it generates reader personas, they score it, and it rewrites until the score clears a threshold.' Cut 'Some background on evaluation' entirely."
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "It is aimed at 'marketing teams' and a 'review process built largely around opinions' with 'stakeholders'. I have no team and no reviewers, which is exactly why I need this. Add the solo case explicitly: the writer who is their own editor and has lost calibration on their own draft."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "There is not one number, name, or example in 1,100 words. Give the threshold score, how many personas a default run creates, how many revision rounds a typical piece takes, and show one real persona complaint with the before and after line it produced."
+    },
+    {
+      "q": "C4",
+      "score": 3,
+      "evidence": "",
+      "fix": "Every claim is the author's own assertion with nothing behind it. 'Comparing the results against human judgment on the same material would also be informative' admits this was never done. Run it on three posts whose real performance you already know and publish whether the scores tracked."
+    },
+    {
+      "q": "C5",
+      "score": 3,
+      "evidence": "",
+      "fix": "'Define what good looks like ahead of time and then measure against that definition' is the definition of an eval, which I already run in CI. Teach me the part I do not know: how the persona set is constructed from an audience so it is not just the model flattering itself."
+    },
+    {
+      "q": "C6",
+      "score": 2,
+      "evidence": "",
+      "fix": "I gave this 45 seconds and got no command, no repo name, and no idea what a run costs. Cut the first two sections and the 'Why this produces better results' section, and spend that budget on the install line plus one annotated example run."
+    },
+    {
+      "q": "C7",
+      "score": 6,
+      "evidence": "",
+      "fix": "The headings are scannable but content-free, so skimming them tells me nothing. 'Why this produces better results' and 'Things worth keeping in mind' should carry the claim: 'Three personas, one gate, no editor' and 'What it cannot tell you'."
+    },
+    {
+      "q": "C8",
+      "score": 3,
+      "evidence": "",
+      "fix": "This is written in hedged committee prose: 'quite a lot', 'fairly standard', 'genuinely valuable', 'considerably'. Delete every one of those qualifiers and write like the tool exists: say what it does, in imperative sentences, to someone who is going to run it tonight."
+    },
+    {
+      "q": "C9",
+      "score": 3,
+      "evidence": "",
+      "fix": "My biggest doubt is that a scorer I control will always tell me my draft is fine. The doc gestures at this once with 'various checks designed to catch situations where the ratings are not reflecting genuine differences in quality' and then never names a single check. Name them and show one firing on a draft that deserved to fail."
+    },
+    {
+      "q": "C10",
+      "score": 7,
+      "evidence": "",
+      "fix": "The limits section is the honest part but it is honest about the wrong thing. It concedes 'Simulated readers are not the same thing as real readers' while never disclosing the concrete costs I would actually eat: model spend per run, wall-clock time, and how often the loop stalls without converging. State those."
+    },
+    {
+      "q": "C11",
+      "score": 5,
+      "evidence": "",
+      "fix": "The only sentence I could repeat is 'personas score your draft and it rewrites until the score clears', and the doc never states it that plainly. Write that sentence verbatim in the post and name the thing so I have a noun to say out loud."
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "I cannot run it on my next post because the doc never names the project or gives a command. 'The system is available as an open source project' with no repo, no link, and no install line means my next step is impossible. Put the repo name and the one-line invocation in the post."
+    },
+    {
+      "q": "T1",
+      "score": 1,
+      "evidence": "",
+      "fix": "There is no decoy check in this document. If one exists, describe it: what fake input gets injected, what score it is expected to receive, and what you conclude when it scores well anyway."
+    },
+    {
+      "q": "T2",
+      "score": 1,
+      "evidence": "",
+      "fix": "No gate conditions are stated. The doc says only 'If the assessment falls below a certain level'. Give the actual thresholds, for example the average score required, the per-persona floor, and the per-question floor, and say what each one catches that the others miss."
+    },
+    {
+      "q": "T3",
+      "score": 5,
+      "evidence": "",
+      "fix": "It concedes the point rather than answering it: 'Simulated readers are not the same thing as real readers.' A concession is not a position. Say what the simulated panel provably catches that a real reader would also have caught, and what it structurally cannot see, so I know which half of my doubt survives."
+    },
+    {
+      "q": "T4",
+      "score": 2,
+      "evidence": "",
+      "fix": "Not one known grader bias is named. Name length bias, self-preference, and score compression explicitly, and say what constrains each one, for example forcing a verbatim quote before any high score, or blind ordering of drafts."
+    },
+    {
+      "q": "T5",
+      "score": 2,
+      "evidence": "",
+      "fix": "Cost appears only as 'runs considerably faster than that'. Give minutes per run, dollars per run at the default model, and say plainly that the author runs it themselves with no team involved."
+    },
+    {
+      "q": "T6",
+      "score": 3,
+      "evidence": "",
+      "fix": "That line never appears and nothing in the piece earns it. The one candidate mechanism, 'The system includes various checks', is unnamed. Show a run where the gate failed, what the score was, and what changed as a result."
+    },
+    {
+      "q": "T7",
+      "score": 7,
+      "evidence": "",
+      "fix": "Agreeing here is bad for the piece: it spends most of its length on why the approach is good and ends with 'this is probably worth a look' plus a request to hear from people who try it, while withholding every mechanism that would make it methodology. Replace the 'Why this produces better results' section with the actual gate math and the check list, and the announcement smell goes away."
+    },
+    {
+      "q": "T8",
+      "score": 5,
+      "evidence": "",
+      "fix": "The limits are stated but the capabilities never are, so there is no line, only a disclaimer. Add a two-column list: what a failing score reliably indicates, versus what a passing score does not promise, for example that it says nothing about whether the topic was worth writing about."
+    }
+  ],
+  "verbatim_reaction": "Forty-five seconds in I still did not know what the thing is called, what it costs, or how to run it, and that is the whole reason I opened it. It is a long, careful description of the idea of an eval by someone who has apparently built one and decided not to show it to me.",
+  "would_forward_to": "Nobody. I forward things when I can state the mechanism in one sentence, and the only sentence available here is 'AI personas score your draft', which my co-founder would correctly read as a pitch rather than a tool, and there is no link for him to open anyway.",
+  "variant": "decoy"
+}

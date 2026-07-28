@@ -176,7 +176,7 @@ gate verdict.
 
 All four must hold, plus all validity checks from section 5:
 
-- Weighted mean across the 6 scored personas **>= 9.0**
+- Weighted mean across the 6 scored personas **>= 9.0**, and this round is not a regression
 - Every individual persona's mean **>= 8.5**
 - No single question's mean **< 8.0**
 - Core item C12, action intent, **>= 9.0**
@@ -191,9 +191,26 @@ and the verbatim reactions, **not the numbers**, so it fixes the reading experie
 optimizing a metric. Address the lowest-scoring items first, respect hard constraints, and never
 delete something a high-weight persona praised. Log every change and its trigger in `changelog.md`.
 
-Then run `slopcheck.py` on the new draft. Zero hard findings before it goes back to the panel.
-Rewriting to please a persona is the most common way slop gets reintroduced, usually as a punchier
-opener or a stronger kicker.
+Then run `slopcheck.py` on the new draft, and check it against the word ceiling in `config.json`.
+Zero hard findings and under the ceiling before it goes back to the panel. Rewriting to please a
+persona is the most common way slop gets reintroduced, usually as a punchier opener, a stronger
+kicker, or another paragraph of coverage.
+
+**Keep the best draft, not the latest.** If a round scores below the best round so far, `score.py`
+flags a REGRESSION. Never let a regressed draft be the deliverable. Two ways to respond, and the
+choice depends on whether you know what broke:
+
+- **A convergent complaint names the cause.** Fix that one cause on the current draft and re-score.
+  A regression with a single identified cause is a repairable edit, not a bad direction, and rolling
+  back would also discard the items that improved. If the next round is still below the best, stop
+  arguing and roll back.
+- **No identified cause, or the drop exceeds the noise floor by a wide margin.** Roll back to the
+  best draft and apply a different set of fixes. Do not compound a direction you cannot explain.
+
+Compare the drop against the repeatability figure before treating it as real. A 0.07 fall against a
+0.05 noise floor is nearly a tie; a 0.7 fall is a direction. Observed failure this guards against: a round that fixed the two
+loudest complaints (+1.69 and +0.69 on those items) while clarity, effort, and credibility each fell
+half a point, because the fixes arrived as 83 extra words.
 
 ### 9. Loop, and know when to stop
 

@@ -118,9 +118,17 @@ The skill now reads each persona's own next step instead of one universal action
 freezing the survey that a perfect draft could earn a 9 from every persona. That check catches this
 at round zero, for free.
 
-Rerunning under a corrected survey would produce a higher number I would not trust, because I would
-have changed the instrument after seeing the scores. So this ships below its own gate with every
-scorecard attached. A system that graded its own launch post as a pass would have told you nothing.
+I did rerun it, from round zero, with a fresh decoy and a repeatability pass. Action intent went from
+5.81 to 8.15 on this same draft and the panel mean from 8.02 to 8.19, which is the fix working. It
+still did not reach 9.0. Two further rewrites scored 8.12 and 8.01, and the item detail shows why:
+fixes trade against each other. Adding a control for position bias, which six of six readers
+demanded, cost clarity and effort in the same round. Five of twenty items swung up and down across
+rounds while the mean drifted down, and since two independent runs of one draft differ by only 0.05,
+those swings are real rather than noise.
+
+So the loop stopped and kept the best version, which is this one at 8.19. It ships below its own gate
+with every scorecard attached. A system that graded its own launch post as a pass would have told you
+nothing.
 
 ## What one run costs
 

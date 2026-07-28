@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "Show the ceiling arithmetic instead of making me reconstruct it. Replace 'Those three hold 48% of the panel weight. With the other three at 10, the ceiling on that question is about 8.1' with the actual line: the three capped personas' max score x 0.48 + 10 x 0.52 = 8.1. I re-read that paragraph twice to check whether 8.1 was computed or asserted."
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "State the artifact scope in the 'What it does not do' section, not just the audience scope. Say explicitly that this is for prose a reader reads, and that it must not be pointed at anything a user interacts with: no discussion guides, no usability task wording, no survey instruments, no UI copy evaluated as an experience. This is arriving in UX threads via LinkedIn and the current text only rules out 'talking to customers', which does not rule out the misuse I will actually have to argue against."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "The two items the panel complained loudest about both jumped, the bias question by 1.69 and the cost question by 0.69.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Cite the systematic review, not a Reddit thread about it. The link on 'systematic review of 182 papers' goes to r/userexperience; give the authors, year, and venue and link the paper itself. Same for Nielsen Norman Group, which is named with no link at all. Citing a forum post as the evidence for the one claim that carries the whole caveat is exactly the tell I look for."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 9,
+      "evidence": "The decoy shows the panel separates good from sabotaged, not that it agrees with human readers.",
+      "fix": ""
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "A system that graded its own launch post as a pass would have told you nothing.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "Simulated readers are not readers.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 9,
+      "evidence": "It replaces the first review round, where three colleagues tell you contradictory things. It does not replace talking to customers.",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Give the whole-loop figure, not the per-round one. State wall-clock minutes and token total for a complete four-round run including the rewrites between rounds, and name which Claude Code plan absorbs roughly 2 million tokens per document without hitting a usage limit. 'Comes out of a subscription' tells me nothing about whether I could run this twice in a week."
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "It never cleared 9.0. After round 3 the loop hit its plateau rule, two rounds gaining less than 0.3, and stopped.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "To make it read even less like an announcement, cut the 'Running it' section to a single sentence with the repo link and drop the two shell blocks. The install snippet and the clone command are the only things in the piece that read as product; the bias taxonomy and the decoy control would stand on their own without them."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "This predicts nothing about conversion.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first thing in this category that concedes the limit before I have to drag the author to it, and then goes further and ships a post that failed its own gate with the scorecards attached. It loses me on evidence hygiene, citing a Reddit thread as the source for the 182-paper review and naming NN/g with no link, which is careless in exactly the place where care would have cost nothing.",
+  "would_forward_to": "The VP who forwarded me the synthetic-user vendor deck last quarter, and my research guild channel, with a one-line note that this is the honest version of the pitch and to read 'What it does not do' before the rest. I would not forward it as literature support, because the citations point at forum threads rather than the papers.",
+  "variant": "candidate"
+}

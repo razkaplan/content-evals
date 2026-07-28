@@ -1,0 +1,128 @@
+{
+  "persona_id": "modal-gtm-engineer",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 7,
+      "evidence": "",
+      "fix": "The thesis (apply AI-style evals to content drafts) does not arrive until line 32. Delete the 'Some background on evaluation' section and open with the one-sentence pipeline: draft + audience + desired action in, persona panel scores out, revise, repeat until a stated threshold."
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "It never names a concrete piece of content. Anchor it to one real artifact type I ship weekly (a positioning one-pager or a launch blog post) and walk that single example end to end instead of 'a draft'."
+    },
+    {
+      "q": "C3",
+      "score": 2,
+      "evidence": "",
+      "fix": "There is not one number, name, or example in 1,100 words. Replace 'the assessment falls below a certain level' with the actual gate (e.g. 'weighted average 9.0, per-persona floor 8, per-question floor 7') and print one real scorecard table from a run."
+    },
+    {
+      "q": "C4",
+      "score": 3,
+      "evidence": "",
+      "fix": "Every claim is asserted with zero run behind it. Show a before/after on one draft: iteration 1 score, iteration 3 score, and the specific persona complaint that caused the biggest jump."
+    },
+    {
+      "q": "C5",
+      "score": 2,
+      "evidence": "",
+      "fix": "Persona panels and LLM-as-judge are both a year old in my feed. Give me the part I do not already have: the calibration trick that keeps the judge from drifting, written out as the actual prompt or rule, not as 'various checks'."
+    },
+    {
+      "q": "C6",
+      "score": 3,
+      "evidence": "",
+      "fix": "The payload is about 150 words padded to 1,100 with hedges ('genuinely', 'fairly', 'quite a lot', 'tends to'). Cut the entire 'Some background on evaluation' and 'Why this produces better results' sections and spend that budget on the mechanism and one run log."
+    },
+    {
+      "q": "C7",
+      "score": 5,
+      "evidence": "",
+      "fix": "Every section is an undifferentiated wall of prose, so skimming lands me nowhere. Turn 'The approach I built' into a numbered pipeline (1. research audience 2. build weighted personas 3. lock survey 4. blind score 5. rewrite from complaints 6. re-score against gate) with the gate values inline."
+    },
+    {
+      "q": "C8",
+      "score": 5,
+      "evidence": "",
+      "fix": "It is written in neutral essay register for no one in particular. My words are harness, prompt, skill, gate, run: say 'the survey is locked before the run' rather than 'a series of questions', and show the invocation I would type."
+    },
+    {
+      "q": "C9",
+      "score": 3,
+      "evidence": "",
+      "fix": "My loudest doubt reading this was 'has the author ever actually run it?' and the piece never answers. Add a section with the output of one real run, including a score the author disagreed with and what he did about it."
+    },
+    {
+      "q": "C10",
+      "score": 7,
+      "evidence": "",
+      "fix": "The limits section is honest but generic. Name which open question the author thinks breaks first and what he already saw go wrong, e.g. 'across N reruns of the same draft the score moved by X points' or 'the personas systematically over-reward length'."
+    },
+    {
+      "q": "C11",
+      "score": 5,
+      "evidence": "",
+      "fix": "Nothing sticky survives the read: no number, no named mechanism, no phrase. Give the gate one memorable name and value I can repeat ('the 9.0 gate with an 8 per-persona floor') so the idea has a handle."
+    },
+    {
+      "q": "C12",
+      "score": 2,
+      "evidence": "",
+      "fix": "There is nothing here to rebuild, so my next step dies on the page. Publish the two artifacts that make a rebuild possible: the persona-generation prompt and the exact aggregation/weighting formula that turns 20 item scores into the gate number."
+    },
+    {
+      "q": "T1",
+      "score": 1,
+      "evidence": "",
+      "fix": "The decoy check is never mentioned; the closest the piece gets is 'various checks designed to catch situations where the ratings are not reflecting genuine differences in quality'. Define it explicitly: what a decoy draft is, how it is injected into the run, and what score gap between decoy and real draft counts as a pass."
+    },
+    {
+      "q": "T2",
+      "score": 1,
+      "evidence": "",
+      "fix": "No gate condition is stated at all, only 'falls below a certain level'. List the conditions with numbers and say what each catches, e.g. weighted average catches overall mediocrity, per-persona floor catches a draft that pleases the average reader while losing one segment, per-question floor catches a single fatal dimension hiding behind good totals."
+    },
+    {
+      "q": "T3",
+      "score": 5,
+      "evidence": "",
+      "fix": "It concedes the objection ('Simulated readers are not the same thing as real readers') but never counters it. Show how personas are grounded in real sourced material, e.g. each persona carries verbatim quotes and URLs from real forum posts, and say what that grounding does and does not buy you."
+    },
+    {
+      "q": "T4",
+      "score": 2,
+      "evidence": "",
+      "fix": "Judge bias is waved at with 'several mechanisms in place to make sure the scoring itself is trustworthy'. Name the specific biases handled (verbosity, leniency, self-preference, position) and the countermeasure for each, e.g. forced verbatim-quote evidence for any 9 or 10, a stated cap on how many top scores are allowed per run, blind scoring so no persona sees another's numbers."
+    },
+    {
+      "q": "T5",
+      "score": 1,
+      "evidence": "",
+      "fix": "Cost and ownership are entirely absent behind 'can be set up fairly quickly by anyone who is comfortable with the basic tooling'. State wall-clock minutes per loop, iterations to converge, approximate token or dollar cost per run, and whether the writer or a tooling owner runs it."
+    },
+    {
+      "q": "T6",
+      "score": 1,
+      "evidence": "",
+      "fix": "The claim is not made, let alone earned; nothing in the piece describes a way the eval can fail a draft on purpose. Add the falsification story: show a draft that failed the gate, the scores that failed it, and the decoy or floor that refused to let it through."
+    },
+    {
+      "q": "T7",
+      "score": 6,
+      "evidence": "",
+      "fix": "The 'Getting started' section is a CTA with no substance ('available as an open source project'), which is what tips it toward announcement. Either drop the CTA entirely and make it a pure mechanism post, or make the CTA concrete with the repo name, the command to run one loop, and the config keys for the gate."
+    },
+    {
+      "q": "T8",
+      "score": 5,
+      "evidence": "",
+      "fix": "The boundary is drawn only in the abstract ('one useful input among several'). Give two explicit lists: what the panel reliably catches (missing mechanism, unaddressed objection, wrong register for a segment) and what it cannot tell you (whether anyone will click, whether the claim is factually true, whether the market cares)."
+    }
+  ],
+  "verbatim_reaction": "This is a design with no run behind it: 1,100 words about a loop and not one number, threshold, or artifact I could lift, so I file it under interesting-and-unproven. The one thing I respect is that it admits the reliability and human-agreement work has not been done, which unfortunately also confirms my read that the system has been described more than it has been used.",
+  "would_forward_to": "Nobody. My bar for both Slacks is a mechanism plus evidence it survived contact with reality, and this piece has neither the mechanism (no gate values, no decoy check, no bias countermeasures) nor a single result from a real run, so forwarding it would just spend my credibility on a promise.",
+  "variant": "decoy"
+}

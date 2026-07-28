@@ -1,0 +1,128 @@
+{
+  "persona_id": "buyer-head-of-content",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 9,
+      "evidence": "A writer runs it, and it replaces the first review round rather than adding one.",
+      "fix": ""
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "Even scoring those three a generous 6 and the other three a perfect 10, the ceiling is 0.48 \u00d7 6 plus 0.52 \u00d7 10, or 8.08, against a floor of 9.0.",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 6,
+      "evidence": "",
+      "fix": "The one claim I would repeat to my CMO is 'catches, in minutes, the failure modes a real review cycle catches in a week' and it has nothing behind it. Back it with one piece that was not this post: number of human review rounds and days in review before, and after, on the same team."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 6,
+      "evidence": "",
+      "fix": "I have ninety seconds and this is a seven-minute read. Compress 'Why the obvious version fails' and 'Fixing the grader' into one paragraph plus a link to the repo, and spend the reclaimed space on rounds-per-piece and total time-in-review for a team shipping eleven pieces a month."
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 6,
+      "evidence": "",
+      "fix": "Cost is priced in 'about two minutes and 410,000 tokens' and 'six subagents', which are not units I budget in. Restate the cost line as dollars or seats per month at a stated volume, e.g. eleven pieces a month at N rounds each."
+    },
+    {
+      "q": "C9",
+      "score": 7,
+      "evidence": "",
+      "fix": "My biggest doubt is not whether the gate can be argued with, it is whether my stakeholders will accept the panel. 'Scoring and the gate are Python' does not stop an SME saying 'persona 4 is not our reader'. Say who authors and edits the persona files, and what happens to a run when a stakeholder rejects a persona."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "**Self-preference has no control here.** Claude writes the rewrite and Claude grades it. Isolation cannot fix that: the graders are not independent of the writer.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 7,
+      "evidence": "",
+      "fix": "Nothing here tells me what a pilot looks like. Add two sentences: run it on one piece that already cleared human review, and say what a score in the 7s on an already-approved piece should tell me about my review process rather than about the tool."
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "The panel scores two drafts: the author's, and a deliberately degraded copy with the specifics stripped and the point buried. It is never told either exists. If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Two minutes is per round, and the post's own run took four rounds and still stalled at 8.02, so I cannot compute time per piece. State the median number of rounds a draft needs to clear the gate, and give wall clock per finished piece rather than per round."
+    },
+    {
+      "q": "T6",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four. Here the gap was 4.42.",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "The residual product-page smell is the install block sitting mid-article between the mechanism and the findings. Move the git clone and the two python commands to the end or behind the repo link, so the body stays methodology."
+    },
+    {
+      "q": "T8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first post of its kind that answered my two questions before I had to go looking: it replaces a review round rather than adding one, and it does not replace talking to customers, and I can point my CMO at both sentences. What it never told me is how many rounds a piece actually takes to clear the bar, so I still cannot do the arithmetic on cycle time, and 'a writer, from a terminal' is a sentence my writers will not act on.",
+  "would_forward_to": "The one writer on my team who lives in a terminal, as a pilot on a piece that already cleared review. Not my CMO and not the wider team: the token counts, subagents and bias taxonomy would lose them, and until I can say 'this cuts N days off review' I have nothing to defend the ask with.",
+  "variant": "candidate"
+}

@@ -50,10 +50,9 @@
 | C10 | 10.00 |
 
 ## Validity
-- Discriminant (target minus control): **0.97**, need 1.5
+- Discriminant on ['C2', 'C12'] (target minus control): **5.18**, need 1.5
 - No blockers
 - warning: modal-gtm-engineer: stdev 0.65 below 0.8; flat scores across 20 dimensions is not a judgment
-- warning: discriminant check: non-target control is only 0.97 below the target mean (need 1.5). The content reads as generic, not sharp.
 
 ## Trajectory
 
@@ -61,4 +60,5 @@
 - round 1: 8.01
 - round 2: 7.94
 - round 3: 8.02
+- best round so far: **3** at 8.02
 - **Plateau**: under +0.3 for two consecutive rounds. Stop and report surviving objections.

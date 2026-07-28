@@ -1,0 +1,128 @@
+{
+  "persona_id": "skeptic-ux-researcher",
+  "scores": [
+    {
+      "q": "C1",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C2",
+      "score": 6,
+      "evidence": "",
+      "fix": "Say in the first two paragraphs that the unit of analysis is a document, not a product or a user, and that nothing here transfers to usability or need-finding research. Right now I have to infer that boundary myself, and the people who forward me this kind of link will not."
+    },
+    {
+      "q": "C3",
+      "score": 9,
+      "evidence": "the bias question by 1.69 and the cost question by 0.69",
+      "fix": ""
+    },
+    {
+      "q": "C4",
+      "score": 6,
+      "evidence": "",
+      "fix": "Link the actual NN/g article you are agreeing with, and cite the 182-paper review by its authors and venue instead of linking a Reddit thread about it. You are asking a research audience to accept a secondhand link to a systematic review while making a validity argument."
+    },
+    {
+      "q": "C5",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C7",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C8",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "C9",
+      "score": 6,
+      "evidence": "",
+      "fix": "The sentence \"It replaces the first review round, where three colleagues tell you contradictory things\" is an equivalence claim with nothing behind it, and it sits four lines after you said simulated readers are not readers. Either mark it as an untested hypothesis pending the golden-set study you describe later, or cut it. Colleagues in a review round are real readers, so as written the caveat is stated and then quietly walked back."
+    },
+    {
+      "q": "C10",
+      "score": 10,
+      "evidence": "Rerunning under a corrected survey would produce a higher number I would not trust, because I would have changed the instrument after seeing the scores.",
+      "fix": ""
+    },
+    {
+      "q": "C11",
+      "score": 9,
+      "evidence": "The gate was unreachable by arithmetic before a word was written.",
+      "fix": ""
+    },
+    {
+      "q": "C12",
+      "score": 9,
+      "evidence": "Simulated readers are not readers. Nielsen Norman Group has it right: synthetic users are useful for desk research and hypothesis generation, not for final decisions.",
+      "fix": ""
+    },
+    {
+      "q": "T1",
+      "score": 9,
+      "evidence": "If the real draft does not beat the decoy by 2.5 points the loop halts, because a panel that cannot tell good from bad cannot tell round three from round four.",
+      "fix": ""
+    },
+    {
+      "q": "T2",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T3",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T4",
+      "score": 7,
+      "evidence": "",
+      "fix": "You name four biases and then supply three controls plus one honest admission, which leaves position bias named and silently unmatched. Say what controls item and option order inside a single persona's 20-question pass, or drop position from the list so the reader can count controls against failures."
+    },
+    {
+      "q": "T5",
+      "score": 7,
+      "evidence": "",
+      "fix": "Token counts are not a cost I can convert. Give the four-round total in dollars at published API rates and say what roughly 2 million tokens does to a Claude Pro or Max weekly limit, plus wall clock for the whole loop rather than for one round."
+    },
+    {
+      "q": "T6",
+      "score": 8,
+      "evidence": "",
+      "fix": ""
+    },
+    {
+      "q": "T7",
+      "score": 3,
+      "evidence": "",
+      "fix": "I mostly disagree, but the last third reads like a README: move the git clone block and the two standalone script invocations behind a single repo link so the piece ends on the validity limits rather than on install instructions."
+    },
+    {
+      "q": "T8",
+      "score": 9,
+      "evidence": "All figures are n of 1: one document, graded by the instrument described here.",
+      "fix": ""
+    }
+  ],
+  "verbatim_reaction": "This is the first piece in this category I have read where the author states the limit early, in his own words, and then publishes the run that failed his own gate rather than the one that passed, and refusing to rerun after changing the instrument is a discipline I do not usually see from people selling something. What stops me short of endorsing it is citation hygiene that would not survive a lit review, a Reddit thread standing in for a systematic review and no link to the NN/g article he leans on, plus one unearned sentence claiming this replaces the first human review round, which is exactly the substitution he had just disowned.",
+  "would_forward_to": "The VP who sent me the synthetic-user vendor deck last quarter, and my research guild channel, framed as what an honest version of this argument looks like rather than as an endorsement of the tool. I would keep the link for the next time the synthetic-users question comes up, with a note that the numbers in it are self-generated and n of 1.",
+  "variant": "candidate-repeat"
+}

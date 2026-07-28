@@ -1,0 +1,48 @@
+{
+  "round": 1,
+  "variant": "candidate",
+  "weighted_mean": 8.1185,
+  "persona_mean": {
+    "buyer-head-of-content": 7.75,
+    "control-enterprise-hr-director": 6.8,
+    "expert-ml-engineer": 8.25,
+    "modal-gtm-engineer": 8.6,
+    "novice-content-marketer": 7.95,
+    "skeptic-ux-researcher": 7.8,
+    "skimmer-technical-founder": 8.1
+  },
+  "question_mean": {
+    "C1": 7.99,
+    "C2": 7.99,
+    "C3": 9.2,
+    "C4": 7.27,
+    "C5": 8.58,
+    "C6": 7.58,
+    "C7": 8.0,
+    "C8": 7.5,
+    "C9": 7.92,
+    "C10": 9.83,
+    "C11": 8.4,
+    "C12": 8.2,
+    "T1": 9.0,
+    "T2": 7.68,
+    "T3": 7.9,
+    "T4": 6.97,
+    "T5": 7.64,
+    "T6": 8.55,
+    "T7": 7.85,
+    "T8": 8.32
+  },
+  "decoy_gap": null,
+  "repeat_gap": null,
+  "regressed": true,
+  "best_round": 0,
+  "control_gap": 6.095,
+  "blockers": [],
+  "warnings": [
+    "skimmer-technical-founder: stdev 0.70 below 0.8; flat scores across 20 dimensions is not a judgment",
+    "REGRESSION: round 1 (8.12) scores below round 0 (8.19). Roll back to round 0's draft and apply a different set of fixes. Do not build the next rewrite on this one."
+  ],
+  "plateau": false,
+  "passed": false
+}
